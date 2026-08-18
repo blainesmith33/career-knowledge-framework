@@ -1,0 +1,129 @@
+{
+  "action_outcomes": {
+    "commit": "performed",
+    "push": "performed-and-verified",
+    "stage": "performed"
+  },
+  "changed_files": [
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    "applications/README.md",
+    "applications/active/.gitkeep",
+    "applications/archive/.gitkeep",
+    "applications/templates/application_record.template.md",
+    "coordination/PROMPT_RECEIPT.json",
+    "evidence/applications-backend-bootstrap.json",
+    "governance/APPLICATION_ARTIFACT_POLICY.md",
+    "governance/GACP_APPLICATIONS_WORKFLOW.md",
+    "personal/README.md",
+    "personal/authoritative/.gitkeep"
+  ],
+  "created_at": "2026-08-18T23:23:24.234078Z",
+  "exceptions": [],
+  "implemented": [
+    "manifest-authorized candidate staging",
+    "explicit implementation commit",
+    "normal non-force publication",
+    "post-publication remote verification"
+  ],
+  "manifest_path": "../../../../../../tmp/gacp-career-applications-corrected-20260818/operations/2026-08-18/career-applications-backend-bootstrap-corrected.json",
+  "next_gate": "acceptance",
+  "operation_id": "career-applications-backend-bootstrap-corrected-20260818",
+  "preflight": {
+    "artifacts": [
+      "coordination/CURRENT_TASK.md"
+    ],
+    "base_commit": "1fa26b23086cdda05177b18c13350beabbd32364",
+    "branch": "agent/applications-governance-bootstrap-20260818",
+    "head": "1fa26b23086cdda05177b18c13350beabbd32364",
+    "protected_files": [
+      {
+        "path": "coordination/CURRENT_TASK.md",
+        "sha256": "7d2c0c67be6035ea7ebb00bfcf7c56e7bd765a87cc349da67d958996e71c5aa4"
+      }
+    ],
+    "repository": "blainesmith33/career-knowledge-framework",
+    "untracked_allowed": [
+      ".gitignore",
+      "AGENTS.md",
+      "applications/README.md",
+      "applications/active/.gitkeep",
+      "applications/archive/.gitkeep",
+      "applications/templates/application_record.template.md",
+      "coordination/PROMPT_RECEIPT.json",
+      "evidence/applications-backend-bootstrap.json",
+      "governance/APPLICATION_ARTIFACT_POLICY.md",
+      "governance/GACP_APPLICATIONS_WORKFLOW.md",
+      "personal/README.md",
+      "personal/authoritative/.gitkeep"
+    ],
+    "upstream": "origin/agent/applications-governance-bootstrap-20260818"
+  },
+  "protocol": "GACP",
+  "publication": {
+    "implementation_push": "verified:fa7ffd5cb302ea1a71b438d0fd30e7ac2cf9006d",
+    "receipt_publication": "commit-containing-this-receipt"
+  },
+  "ready_for_real_migration": false,
+  "receipt_version": "1.0",
+  "repository": {
+    "base_commit": "1fa26b23086cdda05177b18c13350beabbd32364",
+    "branch": "agent/applications-governance-bootstrap-20260818",
+    "implementation_commit": "fa7ffd5cb302ea1a71b438d0fd30e7ac2cf9006d",
+    "implementation_parent": "1fa26b23086cdda05177b18c13350beabbd32364",
+    "name": "blainesmith33/career-knowledge-framework"
+  },
+  "scope": {
+    "base_commit": "1fa26b23086cdda05177b18c13350beabbd32364",
+    "changed_files": [
+      ".gitignore",
+      "AGENTS.md",
+      "README.md",
+      "applications/README.md",
+      "applications/active/.gitkeep",
+      "applications/archive/.gitkeep",
+      "applications/templates/application_record.template.md",
+      "coordination/PROMPT_RECEIPT.json",
+      "evidence/applications-backend-bootstrap.json",
+      "governance/APPLICATION_ARTIFACT_POLICY.md",
+      "governance/GACP_APPLICATIONS_WORKFLOW.md",
+      "personal/README.md",
+      "personal/authoritative/.gitkeep"
+    ],
+    "head": "1fa26b23086cdda05177b18c13350beabbd32364",
+    "public_safety": "PASS",
+    "scope": "PASS"
+  },
+  "status": "PASS",
+  "validation": [
+    {
+      "name": "manifest",
+      "status": "PASS"
+    },
+    {
+      "name": "preflight",
+      "status": "PASS"
+    },
+    {
+      "name": "scope",
+      "status": "PASS"
+    },
+    {
+      "name": "public-safety",
+      "status": "PASS"
+    },
+    {
+      "name": "staged-scope",
+      "status": "PASS"
+    },
+    {
+      "name": "commit-lineage",
+      "status": "PASS"
+    },
+    {
+      "name": "remote-publication",
+      "status": "PASS"
+    }
+  ]
+}
