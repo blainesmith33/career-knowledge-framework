@@ -1,0 +1,59 @@
+{
+  "protocol": "GACP",
+  "evidence_version": "1.0",
+  "operation_id": "career-applications-backend-bootstrap-corrected-20260818",
+  "status": "candidate-validated",
+  "target": {
+    "repository": "blainesmith33/career-knowledge-framework",
+    "remote": "origin",
+    "local_path": "/run/media/deck/WD5T_ARC/Repositories/career-knowledge-framework",
+    "canonical_branch": "main",
+    "canonical_commit": "a8f0cfc0df5902364e53c73ead0240ae75e69001",
+    "working_branch": "agent/applications-governance-bootstrap-20260818",
+    "bootstrap_pointer_commit": "1fa26b23086cdda05177b18c13350beabbd32364"
+  },
+  "gacp": {
+    "repository": "blainesmith33/governed_artifact_continuity_protocol",
+    "handoff_branch": "gacp/career-applications-backend-bootstrap-corrected-20260818",
+    "operation_commit": "53b045c88b56283678c548be9cfe71520ffbfb28",
+    "handoff_commit": "2c5d361a9f9cfad3d2cd053bd2a5d2a6c909b3ef",
+    "handoff_sha256": "c59bf4323560abb7a7849944916c6a775cfd26c18f90b730567bd29009bf47dc",
+    "manifest_path": "operations/2026-08-18/career-applications-backend-bootstrap-corrected.json"
+  },
+  "candidate_paths": [
+    ".gitignore",
+    "AGENTS.md",
+    "README.md",
+    "applications/README.md",
+    "applications/active/.gitkeep",
+    "applications/archive/.gitkeep",
+    "applications/templates/application_record.template.md",
+    "coordination/PROMPT_RECEIPT.json",
+    "evidence/applications-backend-bootstrap.json",
+    "governance/APPLICATION_ARTIFACT_POLICY.md",
+    "governance/GACP_APPLICATIONS_WORKFLOW.md",
+    "personal/README.md",
+    "personal/authoritative/.gitkeep"
+  ],
+  "validation": {
+    "gacp_manifest": "PASS",
+    "handoff_integrity": "PASS",
+    "repository_identity": "PASS",
+    "branch_and_lineage": "PASS",
+    "protected_current_task": "PASS",
+    "candidate_scope": "PASS",
+    "json": "PASS",
+    "utf8_and_final_newline": "PASS",
+    "diff_check": "PASS",
+    "sensitive_content_scan": "PASS",
+    "controller_publication": "PENDING"
+  },
+  "exceptions": [],
+  "exclusions_confirmed": [
+    "No CKF or GACP main branch change",
+    "No personal authority artifact migration",
+    "No external application submission or third-party communication",
+    "No force push, history rewrite, branch deletion, or destructive action"
+  ],
+  "next_gate": "Trusted controller validates and publishes the scoped CKF commits; ChatGPT then retrieves the CKF branch and corrected durable GACP result for independent review and owner acceptance."
+}

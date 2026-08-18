@@ -1,0 +1,15 @@
+{
+  "protocol": "GACP",
+  "receipt_version": "1.0",
+  "operation_id": "career-applications-backend-bootstrap-corrected-20260818",
+  "gacp_repository": "blainesmith33/governed_artifact_continuity_protocol",
+  "handoff_branch": "gacp/career-applications-backend-bootstrap-corrected-20260818",
+  "operation_commit": "53b045c88b56283678c548be9cfe71520ffbfb28",
+  "handoff_commit": "2c5d361a9f9cfad3d2cd053bd2a5d2a6c909b3ef",
+  "handoff_path": "handoffs/chatgpt/2026-08-18/Career_Applications_Backend_Bootstrap_Authorization_2026-08-18.json",
+  "manifest_path": "operations/2026-08-18/career-applications-backend-bootstrap-corrected.json",
+  "handoff_bytes": 13380,
+  "handoff_sha256": "c59bf4323560abb7a7849944916c6a775cfd26c18f90b730567bd29009bf47dc",
+  "retrieved_at": "2026-08-18T23:20:12Z",
+  "status": "verified"
+}

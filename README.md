@@ -129,6 +129,23 @@ The RGF answers:
 
 ---
 
+# Governed Personal and Application Work
+
+This repository also provides private, governed locations for applying CKF without changing the framework specifications:
+
+- `personal/authoritative/` — governed personal MEL, CPIL, CCA, RGF, evidence indexes, and approved successors.
+- `applications/active/` — in-progress opportunity records, source job descriptions, analysis, presentation variants, and submission or follow-up state.
+- `applications/archive/` — completed opportunity workspaces retained with their history.
+- `coordination/` — current governed task and exact GACP retrieval receipts.
+- `governance/` — application-specific workflow and artifact policy.
+- `evidence/` — bounded execution and validation evidence.
+
+Personal instances and application outputs are downstream uses of CKF. They do not redefine the framework or silently update the MEL, CPIL, CCA, or RGF authority chain.
+
+See `applications/README.md` before starting opportunity work and `personal/README.md` before adding authoritative personal artifacts.
+
+---
+
 # Current Status
 
 The framework is actively under development.
