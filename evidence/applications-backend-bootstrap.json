@@ -2,7 +2,7 @@
   "protocol": "GACP",
   "evidence_version": "1.0",
   "operation_id": "career-applications-backend-bootstrap-corrected-20260818",
-  "status": "complete-pending-owner-acceptance",
+  "status": "accepted-and-integrated",
   "target": {
     "repository": "blainesmith33/career-knowledge-framework",
     "remote": "origin",
@@ -39,6 +39,27 @@
     "manifest_path": "operations/2026-08-18/career-applications-backend-bootstrap-closeout.json",
     "owner_authorized": true
   },
+  "owner_acceptance": {
+    "status": "ACCEPTED",
+    "accepted_by": "Blaine Smith",
+    "date": "2026-08-18",
+    "authorization_statement": "I accept the corrected Applications backend bootstrap and authorize its governed merge into CKF main.",
+    "accepted_ckf_tip": "f4f9b454ba244dff105dd3f3e37cb4c8770575e3",
+    "reviewed_gacp_result": "1e78d3393f47037efabd95c7d99ef92d0e3f40b6"
+  },
+  "canonical_integration": {
+    "status": "integrated",
+    "canonical_branch": "main",
+    "preintegration_main_commit": "a8f0cfc0df5902364e53c73ead0240ae75e69001",
+    "method": "normal non-force fast-forward only",
+    "accepted_working_branch_tip": "f4f9b454ba244dff105dd3f3e37cb4c8770575e3",
+    "final_commit_source": {
+      "runner_receipt_path": "evidence/gacp-applications-backend-main-integration-receipt.json",
+      "durable_gacp_result_branch": "gacp/career-applications-backend-main-integration-result-20260818",
+      "durable_gacp_result_json": "handoffs/codex/2026-08-18/Career_Applications_Backend_Main_Integration_Result_2026-08-18.json",
+      "durable_gacp_result_markdown": "handoffs/codex/2026-08-18/Career_Applications_Backend_Main_Integration_Result_2026-08-18.md"
+    }
+  },
   "candidate_paths": [
     ".gitignore",
     "AGENTS.md",
@@ -70,7 +91,7 @@
   "review": {
     "chatgpt_independent_substantive_review": "PASS_WITH_CLOSEOUT_CORRECTION_REQUIRED",
     "closeout_correction": "OWNER_AUTHORIZED",
-    "final_corrected_state_review": "PENDING"
+    "final_corrected_state_review": "PASS"
   },
   "exceptions": [],
   "exclusions_confirmed": [
@@ -79,5 +100,5 @@
     "No external application submission or third-party communication",
     "No force push, history rewrite, branch deletion, or destructive action"
   ],
-  "next_gate": "ChatGPT reviews the published close-out result, then Blaine explicitly decides whether to accept and merge the bootstrap into CKF main. Artifact inventory and the MEL-first accuracy audit require a later governed start authorization."
+  "next_gate": "Separate owner authorization is required to begin the career artifact inventory and MEL-first accuracy audit."
 }

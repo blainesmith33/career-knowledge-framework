@@ -1,8 +1,8 @@
 # Current Governed Task
 
 - Protocol: GACP
-- Completed operation: `career-applications-backend-bootstrap-corrected-20260818`
-- Status: complete pending owner acceptance
+- Completed operation: `career-applications-backend-main-integration-20260818`
+- Status: owner accepted and integrated into CKF `main`
 - Target repository: `blainesmith33/career-knowledge-framework`
 - Target working branch: `agent/applications-governance-bootstrap-20260818`
 - Target framework baseline: `a8f0cfc0df5902364e53c73ead0240ae75e69001`
@@ -12,21 +12,35 @@
 - Durable result JSON: `handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Corrected_Result_2026-08-18.json`
 - Durable result Markdown: `handoffs/codex/2026-08-18/Career_Applications_Backend_Bootstrap_Corrected_Result_2026-08-18.md`
 
-## Close-out authority
+## Final review and owner acceptance
 
-- Close-out operation: `career-applications-backend-bootstrap-closeout-20260818`
-- Authorization branch: `gacp/career-applications-backend-bootstrap-closeout-20260818`
-- Authorization commit: `f29a38f7eb84ed11c40cb6f780999f0201f4e689`
-- Manifest: `operations/2026-08-18/career-applications-backend-bootstrap-closeout.json`
+- ChatGPT final corrected-state review: `PASS`
+- Owner acceptance: `ACCEPTED`
+- Accepted by: Blaine Smith
+- Acceptance date: `2026-08-18`
+- Authorization statement: "I accept the corrected Applications backend bootstrap and authorize its governed merge into CKF main."
+- Accepted working-branch tip: `f4f9b454ba244dff105dd3f3e37cb4c8770575e3`
+- Reviewed GACP close-out result: `1e78d3393f47037efabd95c7d99ef92d0e3f40b6`
 
-This record closes the stale pending-execution state. The Applications backend bootstrap has already been implemented, published, and recorded through GACP. It must not be repeated.
+## Main-integration authority
+
+- Operation: `career-applications-backend-main-integration-20260818`
+- Authorization branch: `gacp/career-applications-backend-main-integration-20260818`
+- Authorization commit: `c6a52679b23f98480932e67685346cdd73550756`
+- Manifest commit: `ca5779f10897839c2ef98047f3b2acf4757e437e`
+- Manifest: `operations/2026-08-18/career-applications-backend-main-integration.json`
+- Integration method: normal non-force fast-forward only
+- Pre-integration CKF `main`: `a8f0cfc0df5902364e53c73ead0240ae75e69001`
+- Final commit evidence: `evidence/gacp-applications-backend-main-integration-receipt.json` and the durable GACP main-integration result
+
+The corrected Applications backend bootstrap has been finally reviewed, accepted by the owner, and integrated into CKF `main`. Its prior implementation, close-out evidence, final acceptance record, main-integration runner receipt, and durable GACP result preserve the complete governed history. The bootstrap must not be repeated.
 
 ## Next gate
 
-ChatGPT must retrieve and independently review the close-out result. Blaine must then explicitly accept the corrected bootstrap state before any merge to CKF `main`.
+The next planned governed task is the career artifact inventory and MEL-first accuracy audit. It remains unstarted and requires separate owner authorization.
 
 ## Planned work not yet authorized
 
-The next planned governed task is a career artifact inventory and MEL-first accuracy audit. It requires a separate owner start authorization after merge acceptance. This close-out does not authorize inventory, personal artifact migration, application creation, or other substantive career-artifact work.
+This main-integration operation does not authorize inventory, personal artifact migration, application creation, or other substantive career-artifact work.
 
 After the personal workflow is proven, the owner intends a sanitized free and open-source self-service distribution with appropriate README documentation. This deferred direction does not authorize a public release, repository visibility change, or open-source publication in the current operation.
