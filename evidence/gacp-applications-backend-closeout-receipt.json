@@ -1,0 +1,94 @@
+{
+  "action_outcomes": {
+    "commit": "performed",
+    "push": "performed-and-verified",
+    "stage": "performed"
+  },
+  "changed_files": [
+    "coordination/CURRENT_TASK.md",
+    "evidence/applications-backend-bootstrap.json"
+  ],
+  "created_at": "2026-08-18T23:43:28.326041Z",
+  "exceptions": [],
+  "implemented": [
+    "manifest-authorized candidate staging",
+    "explicit implementation commit",
+    "normal non-force publication",
+    "post-publication remote verification"
+  ],
+  "manifest_path": "../../../../../../tmp/gacp-career-applications-closeout-20260818/operations/2026-08-18/career-applications-backend-bootstrap-closeout.json",
+  "next_gate": "acceptance",
+  "operation_id": "career-applications-backend-bootstrap-closeout-20260818",
+  "preflight": {
+    "artifacts": [
+      "AGENTS.md"
+    ],
+    "base_commit": "a118047952e5f2afad8a88afc0cc2186320fd849",
+    "branch": "agent/applications-governance-bootstrap-20260818",
+    "head": "a118047952e5f2afad8a88afc0cc2186320fd849",
+    "protected_files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "fa63492cc3e2dea0ac406430970e07f5d8ca0182ea91179967ab7fc465c5557e"
+      }
+    ],
+    "repository": "blainesmith33/career-knowledge-framework",
+    "untracked_allowed": [],
+    "upstream": "origin/agent/applications-governance-bootstrap-20260818"
+  },
+  "protocol": "GACP",
+  "publication": {
+    "implementation_push": "verified:fd9ff6b7f977eff1b28d7d73ef2d332fe22da248",
+    "receipt_publication": "commit-containing-this-receipt"
+  },
+  "ready_for_real_migration": false,
+  "receipt_version": "1.0",
+  "repository": {
+    "base_commit": "a118047952e5f2afad8a88afc0cc2186320fd849",
+    "branch": "agent/applications-governance-bootstrap-20260818",
+    "implementation_commit": "fd9ff6b7f977eff1b28d7d73ef2d332fe22da248",
+    "implementation_parent": "a118047952e5f2afad8a88afc0cc2186320fd849",
+    "name": "blainesmith33/career-knowledge-framework"
+  },
+  "scope": {
+    "base_commit": "a118047952e5f2afad8a88afc0cc2186320fd849",
+    "changed_files": [
+      "coordination/CURRENT_TASK.md",
+      "evidence/applications-backend-bootstrap.json"
+    ],
+    "head": "a118047952e5f2afad8a88afc0cc2186320fd849",
+    "public_safety": "PASS",
+    "scope": "PASS"
+  },
+  "status": "PASS",
+  "validation": [
+    {
+      "name": "manifest",
+      "status": "PASS"
+    },
+    {
+      "name": "preflight",
+      "status": "PASS"
+    },
+    {
+      "name": "scope",
+      "status": "PASS"
+    },
+    {
+      "name": "public-safety",
+      "status": "PASS"
+    },
+    {
+      "name": "staged-scope",
+      "status": "PASS"
+    },
+    {
+      "name": "commit-lineage",
+      "status": "PASS"
+    },
+    {
+      "name": "remote-publication",
+      "status": "PASS"
+    }
+  ]
+}
