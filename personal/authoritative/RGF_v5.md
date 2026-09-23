@@ -296,21 +296,37 @@ Primary upstream support:
 
 # Resume Structure
 
-The default targeted resume should normally use:
+Every standard targeted resume generated under this RGF must use a deliberately constrained experience structure.
+
+## Required Experience Density
+
+The resume must contain:
+
+- **Exactly 2 fully developed job/experience histories** selected for strongest relevance to the target opportunity.
+- **Exactly 3 additional summarized job/experience entries** selected to provide supporting breadth, continuity, or adjacent capability.
+- No other job histories as normal experience entries unless the user explicitly overrides this rule for a specific resume.
+
+The two full entries are the primary evidence layer. They should receive the strongest bullet development and should be selected according to direct relevance, recency, depth, and CCA-supported alignment.
+
+The three summarized entries are the secondary evidence layer. Each should remain concise and should normally contain title, organization, dates, and a short role summary or limited high-value bullets.
+
+This **2 full + 3 summarized** structure is a hard default presentation constraint.
+
+The default targeted resume should therefore normally use:
 
 1. Name and contact information.
 2. Targeted professional summary.
 3. Relevant capability/skills section.
-4. Relevant professional experience.
-5. Independent R&D / projects when materially relevant.
+4. Two fully developed experience entries.
+5. Three summarized experience entries.
 6. Education.
-7. Optional additional experience when it strengthens the target narrative.
+7. Projects or supplemental material only when materially relevant and only in a form that does not silently expand the normal job-history count beyond the 2 + 3 rule.
 
-Section order may change based on the target.
+Section order may change based on the target, but the experience-density rule remains in force.
 
-For technical roles, Independent R&D may appear before older unrelated employment.
+For technical roles, blAIne Independent Systems Research & Development may count as one of the two full experience histories when it is among the strongest matches.
 
-For manufacturing, construction, pest-control, or human-services roles, direct employment experience should normally precede independent R&D unless the posting materially values the technical work.
+For manufacturing, construction, pest-control, or human-services roles, direct employment experience should normally be favored for the two full entries when it provides stronger direct evidence.
 
 ---
 
@@ -809,7 +825,7 @@ When the user supplies a job posting and requests a resume, the default CKF work
 3. Map job requirements to authoritative support.
 4. Select the most relevant career narrative.
 5. Build a targeted summary and capability set.
-6. Select and order the most relevant experience.
+6. Select exactly 2 full experience histories and exactly 3 summarized experience histories, unless the user explicitly overrides the 2 + 3 rule.
 7. Derive bullets from authoritative MEL content.
 8. Apply CCA-supported transferability where useful without converting it into direct experience.
 9. Preserve all material boundaries.
@@ -840,6 +856,7 @@ For recent technical opportunities, the RGF should recognize the legitimate prog
 - Added explicit target-to-authority mapping using Direct, Supported Transferable, Adjacent, and Unsupported classifications.
 - Added role-family presentation strategies for technical systems, software/AI, manufacturing, heavy equipment, pest/cultivation, human services, and customer/operations work.
 - Added explicit rules for blAIne independent R&D, Apollo DevOps mentorship, education, certifications, supplemental experience, career gaps, titles, technical seniority, leadership, metrics, transferability, ATS terminology, and resume length.
+- Established the hard default resume experience structure of exactly 2 fully developed job/experience histories plus exactly 3 summarized job/experience entries unless explicitly overridden by the user.
 - Added validation and upstream-feedback procedures.
 - Updated software/AI presentation policy to reflect the now-authoritative engineering capability established in CPIL V5 and CCA V5.
 - Preserved non-inflation boundaries around enterprise production ownership, formal software employment, Kubernetes depth, executive leadership, client consulting, and current credentials.
