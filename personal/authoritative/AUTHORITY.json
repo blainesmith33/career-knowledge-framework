@@ -50,8 +50,8 @@
       "version": "5.0",
       "status": "authoritative",
       "path": "personal/authoritative/RGF_v5.md",
-      "commit": "e396c65f6c916ed53374cf67710c39db4eb13c1a",
-      "blob_sha": "45a9489cafcd06680feaedf082dfe8e465111e62",
+      "commit": "5e3a88e858687a913122ab22a64432a640070f01",
+      "blob_sha": "1f2eff35fb87710ad7b9ab24efa419984160c0dd",
       "upstream": [
         "CCA",
         "CPIL",
