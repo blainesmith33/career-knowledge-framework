@@ -5,7 +5,7 @@
   "repository": "blainesmith33/career-knowledge-framework",
   "branch": "main",
   "status": "authoritative",
-  "updated_date": "2026-09-23",
+  "updated_date": "2026-10-01",
   "authority_chain": [
     "MEL",
     "CPIL",
@@ -15,11 +15,11 @@
   "current": {
     "MEL": {
       "artifact": "Master Experience Ledger",
-      "version": "5.0",
+      "version": "6.0",
       "status": "authoritative",
-      "path": "personal/authoritative/MEL_v5.md",
-      "commit": "4a0c50d202ce3cabe212a7ba7c4cf69a2c45c65b",
-      "blob_sha": "b352c1fbcde1fb4d2751fe6931e0c470777398af",
+      "path": "personal/authoritative/MEL_v6.md",
+      "commit": "458567da31bd3c0a1c9b99917292ea4625d2a460",
+      "blob_sha": "c22f6ce9ff6d8936f8b6a1e8cd4ccc21372758dc",
       "upstream": []
     },
     "CPIL": {
