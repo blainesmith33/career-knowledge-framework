@@ -873,6 +873,8 @@ Targeting changes emphasis, not truth. Any later implementation or publication m
 - Derived from corrected authoritative MEL V6 and the current upstream CKF chain.
 - Incorporated repository-backed project-purpose and maturity distinctions, including the GFOS intended scope, unfinished LinkedIn Services-section objective, Townstar optimization objective, and explicit implementation limits for projects still at concept, scaffold, or architecture stage.
 - Preserved material capability boundaries and prohibited representing intended or planned features as completed work.
+- Corrected human-services presentation guidance so medication administration may be stated only as a documented R.I.S.E. duty within assigned responsibilities, not as a credential or generalized duty across roles.
+- Added explicit CICS, KGI, and Engineering RAG maturity guardrails for targeted resume claims.
 
 
 ## Version 5.0 — 2026-09-23
