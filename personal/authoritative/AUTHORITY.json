@@ -27,8 +27,8 @@
       "version": "6.0",
       "status": "authoritative",
       "path": "personal/authoritative/CPIL_v6.md",
-      "commit": "4b37fe3b50c36fe33945f8541a085bb5209dcea1",
-      "blob_sha": "d98024d613baa5ef99775bbeec675f33b9238898",
+      "commit": "c65678d1e8ff6dd4af987290b0a2118187c47f73",
+      "blob_sha": "d2b097c38b5bbe3ce48cbaa326a88b658f828a01",
       "upstream": [
         "MEL"
       ]
@@ -38,8 +38,8 @@
       "version": "6.0",
       "status": "authoritative",
       "path": "personal/authoritative/CCA_v6.md",
-      "commit": "434d9fdefc070184367354136fb0fc3f4c63a209",
-      "blob_sha": "a86732fbbb46602816f0e49cbf7e4ec1792a7dfc",
+      "commit": "37dad36bcf3bcbd9f361ea51c25f845e3496ba69",
+      "blob_sha": "073118e54453b7c121b4848a35b837fcba4e1c23",
       "upstream": [
         "CPIL",
         "MEL"
@@ -50,8 +50,8 @@
       "version": "6.0",
       "status": "authoritative",
       "path": "personal/authoritative/RGF_v6.md",
-      "commit": "928aa04703b0ce843c7a2dbbf88a1246317ccd4f",
-      "blob_sha": "9cb8f128bd751156a3d0a5150a50b3bab6a260db",
+      "commit": "d810aade421e25e4a85be6ef93eac9d3678f1be0",
+      "blob_sha": "ea71e202229c8d55d52bf7320204f096ad97100e",
       "upstream": [
         "CCA",
         "CPIL",
