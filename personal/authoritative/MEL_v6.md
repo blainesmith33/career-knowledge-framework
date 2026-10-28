@@ -1148,6 +1148,9 @@ No active certifications or licenses are currently recorded as authoritative CKF
 
 ## Version 6.0 — 2026-10-28
 
+- Cross-checked the reviewed portfolio entries against available GitHub READMEs and corrected GFOS intended scope, the original LinkedIn Services-section objective, Townstar Console's AI build-order optimization goal, THCP's collaborative-research-guild purpose, and implementation/maturity limits for the gameplay-media, Chat Archive Extractor, CompAInion Control, KAPPS, blAIne AV Studio, and Gods and Men projects.
+- Kept owner-confirmed product intent distinct from repository-verified implementation and future roadmap; did not represent planned investment advice, broker trading, gameplay automation, game optimization advice, or multimedia/card-game products as implemented.
+
 - Corrected the first published V6 after a preservation audit identified dropped V5 experience and an incorrectly reintroduced Home Depot September–November 2013 entry.
 - Preserved the authoritative Home Depot record as Merchandiser (Lumber Department), October 2015–January 2016; retained the explicit exclusion of the superseded 2013 record.
 - Restored all valid V5 employment, education, supplemental experience, certifications/licensing status, explicit corrections, and revision history rather than treating the abbreviated first V6 as a complete replacement.
