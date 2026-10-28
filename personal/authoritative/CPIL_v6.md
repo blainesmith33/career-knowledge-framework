@@ -634,6 +634,8 @@ These maturity boundaries constrain capability inference. A project's intended s
 - Derived from corrected authoritative MEL V6 and the current upstream CKF chain.
 - Incorporated repository-backed project-purpose and maturity distinctions, including the GFOS intended scope, unfinished LinkedIn Services-section objective, Townstar optimization objective, and explicit implementation limits for projects still at concept, scaffold, or architecture stage.
 - Preserved material capability boundaries and prohibited representing intended or planned features as completed work.
+- Reconciled R.I.S.E. capability records with MEL V6's explicit medication-administration-within-assigned-responsibilities, personal-vehicle transportation, Personal Care Plan, and communication-advocacy evidence; removed the contradictory blanket exclusion for medication administration.
+- Clarified implementation maturity for CICS, KGI, and Engineering RAG so working components/workflows are distinguished from ongoing consolidation, design concepts, and unfinished system scope.
 
 
 ## Version 5.0 — 2026-09-23
