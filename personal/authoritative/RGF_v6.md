@@ -270,7 +270,7 @@ Primary upstream support:
 - R.I.S.E.
 - CCA CA-005, CA-006, CA-018, CA-026.
 
-Do not claim medication-administration experience.
+Medication administration may be included only as a documented R.I.S.E. duty performed within assigned responsibilities and according to care plans, medication instructions, and agency procedures. Do not generalize it to Meaningful Life or present it as a separate credential.
 
 ### Customer / Service / Operations
 
