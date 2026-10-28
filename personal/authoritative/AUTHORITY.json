@@ -5,7 +5,7 @@
   "repository": "blainesmith33/career-knowledge-framework",
   "branch": "main",
   "status": "authoritative",
-  "updated_date": "2026-10-01",
+  "updated_date": "2026-10-28",
   "authority_chain": [
     "MEL",
     "CPIL",
@@ -18,8 +18,8 @@
       "version": "6.0",
       "status": "authoritative",
       "path": "personal/authoritative/MEL_v6.md",
-      "commit": "458567da31bd3c0a1c9b99917292ea4625d2a460",
-      "blob_sha": "c22f6ce9ff6d8936f8b6a1e8cd4ccc21372758dc",
+      "commit": "b22a233ee3461d57fd74d6216cebab721dcf8b83",
+      "blob_sha": "bfa7c1db6c3e2842efa4cdb6078b71e457ccf372",
       "upstream": []
     },
     "CPIL": {
