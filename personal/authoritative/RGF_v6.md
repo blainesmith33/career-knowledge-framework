@@ -861,6 +861,9 @@ Do not present:
 - Townstar Console's future AI build-order optimization as already operational; the tested spatial foundation is implemented, while verified mechanics and optimization/advisor capabilities remain future work.
 - Gameplay Media Production and Control as an implemented application; its current status is scaffolding and workstation preparation.
 - KAPPS as a production application, Gods and Men as a playable game, blAIne AV Studio as an accepted architecture or implemented multimedia product, or Chat Archive Extractor as a complete product.
+- CICS as a completed continuity platform: ingestion/processing workflows have been developed and a substantial archive processed, but canonical repository consolidation and the broader continuity system remain ongoing; planned structural-intelligence functions are not all implemented.
+- KGI as a fully implemented governance platform: the Chat Sorter is an early working component, while additional governed-record and staged-approval mechanisms include design concepts.
+- Engineering RAG's built/evaluated ingestion, retrieval, and evaluation workflows may be described as such without implying that all future retrieval-system goals are complete.
 - Authoritative companion state or settings synchronization in blAIne CompAInion Control.
 
 Targeting changes emphasis, not truth. Any later implementation or publication must be supported by updated upstream authority before it appears as a completed accomplishment.
