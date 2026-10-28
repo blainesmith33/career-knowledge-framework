@@ -27,8 +27,8 @@
       "version": "6.0",
       "status": "authoritative",
       "path": "personal/authoritative/CPIL_v6.md",
-      "commit": "3b0a8f383551db1f5d7bca01e898c2a60d4cc9d6",
-      "blob_sha": "e1158f597df600e2894dd81d8c420b68a79ab514",
+      "commit": "4b37fe3b50c36fe33945f8541a085bb5209dcea1",
+      "blob_sha": "d98024d613baa5ef99775bbeec675f33b9238898",
       "upstream": [
         "MEL"
       ]
