@@ -491,7 +491,7 @@ When relevant, selected projects may be named under blAIne:
 - blaineai.me.
 - Kimbers Kreations.
 
-Project selection should depend on the target role.
+Project selection should depend on the target role. Describe each selected project at its actual maturity; a project name alone must not imply a complete or operational product.
 
 Do not attempt to include all projects on every resume.
 
