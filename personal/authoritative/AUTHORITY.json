@@ -38,8 +38,8 @@
       "version": "6.0",
       "status": "authoritative",
       "path": "personal/authoritative/CCA_v6.md",
-      "commit": "070b1e5ad0772e307b0097312123219bd584debb",
-      "blob_sha": "940f1b64e3f10cda1572c063b1bb7edb4ae51d5d",
+      "commit": "434d9fdefc070184367354136fb0fc3f4c63a209",
+      "blob_sha": "a86732fbbb46602816f0e49cbf7e4ec1792a7dfc",
       "upstream": [
         "CPIL",
         "MEL"
