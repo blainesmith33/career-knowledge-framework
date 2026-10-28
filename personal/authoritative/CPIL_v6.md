@@ -253,6 +253,7 @@ This pattern is not an industry-specific claim. It describes a repeated mode of 
 - Translated field findings and lender requirements into valuation workflow and status actions at CoreLogic.
 - Translated customer pest reports into inspection, treatment, and prevention recommendations at Patriot.
 - Translated member/client needs, plans, communication cues, provider instructions, and community requirements into direct-support action at R.I.S.E. and Meaningful Life.
+- At R.I.S.E., helped clarify or interpret the communication of a client with cerebral palsy so other people could better understand the client's speech and intent.
 - Translates conceptual requirements into architecture, governance, acceptance criteria, implementation instructions, tests, and revisions across blAIne projects.
 
 **Confidence:** High
@@ -270,7 +271,7 @@ This pattern is not an industry-specific claim. It describes a repeated mode of 
 - High-volume account/customer service at ACS Xerox.
 - Guest-facing maintenance work at Value Place.
 - Lender/client and field-professional communication at CoreLogic.
-- Individualized disability support at R.I.S.E.
+- Individualized disability support at R.I.S.E., including community transportation, appointment support, medication administration within assigned responsibilities, and communication advocacy., including Personal Care Plan execution, medication administration within assigned responsibilities, personal-vehicle transportation, and communication support.
 - Residential behavioral-health support at Meaningful Life.
 - Residential/commercial pest customer communication, callbacks, education, and follow-up at Patriot.
 
@@ -306,7 +307,7 @@ This pattern is not an industry-specific claim. It describes a repeated mode of 
 - Coordinated multi-machine scraper flow and informally coached less-experienced operators at Salt Lake General Contracting.
 - Coordinated production state and shift handoffs across manufacturing environments.
 - Prioritized assigned machines and competing technical issues at BD.
-- Worked independently with assigned individuals and coordinated with support networks at R.I.S.E.
+- Worked independently with assigned individuals, followed PCPs/Personal Care Plans and other support plans, administered medication within assigned responsibilities, transported individuals in a personal vehicle, and coordinated with support networks at R.I.S.E.
 - Maintained individual/member responsibility in Meaningful Life group-home work.
 - Originates project direction, requirements, architecture, acceptance criteria, and final approval across independent blAIne work.
 
@@ -359,8 +360,8 @@ This pattern is not an industry-specific claim. It describes a repeated mode of 
 **Capability:** Define requirements and architecture, implement or direct implementation, integrate components, test behavior, debug failures, and iteratively refine working software systems.
 
 **MEL-derived basis:**
-- blAIne projects include PEIS, DAIDP/DAIRP, CICS, KGI, Engineering RAG, AzerothCore multi-realm infrastructure, blAIne Realm Control, the C++ compAInion module, companion addon/UI, BGO, blaineai.me, and Kimbers Kreations.
-- Uses Python, C++, Bash, FastAPI, Django, PostgreSQL, Docker, systemd, Git/GitHub, JSON, YAML, Markdown, Linux, and related tooling.
+- Demonstrated engineering work spans multiple maturity levels. Implemented and tested examples include PEIS (149 passing automated tests in the recorded state), the early working KGI Chat Sorter component, Engineering RAG ingestion/retrieval/evaluation workflows, a multi-realm AzerothCore environment and Realm Control, and the C++ compAInion module/basic addon functions. Other work includes architecture, specifications, prototypes, or ongoing consolidation; those stages are not treated as completed products.
+- Uses Python, C++, Bash, FastAPI, Django, PostgreSQL, Docker, systemd, Git/GitHub, JSON, YAML, Markdown, Linux, and related tooling across the portfolio. Specific implementation status remains project-dependent.
 - Reviews generated implementations, diffs, logs, tests, contracts, and system behavior.
 - Rejects or revises implementation that violates architecture or acceptance criteria.
 - Maintains automated tests and repeatable setup/validation/recovery workflows.
@@ -396,11 +397,10 @@ This pattern is not an industry-specific claim. It describes a repeated mode of 
 **Capability:** Build systems that ingest, structure, retrieve, govern, and preserve knowledge or historical context across large information sets.
 
 **MEL-derived basis:**
-- CICS transcript ingestion, parsing, normalization, chunking, staging, review, approval, and continuity workflows.
-- CICS expansion toward decisions, unresolved work, contradictions, relationships, and timelines.
-- Engineering RAG corpus ingestion, Markdown parsing, chunking, embeddings, BM25/semantic/hybrid retrieval evaluation, and abstention.
-- KGI review/promotion concepts and governed records.
-- Repository consolidation and separation of generic retrieval infrastructure from continuity intelligence.
+- Developed CICS ingestion and processing workflows and processed a substantial archive, while canonical repository consolidation and the broader continuity system remain ongoing work; do not infer that every planned workflow or structural-intelligence feature is complete.
+- Engineering RAG corpus ingestion, Markdown parsing, chunking, embeddings, BM25/semantic/hybrid retrieval evaluation, and abstention workflows have been built and evaluated.
+- KGI includes an early working Chat Sorter component; additional governed-record and staged-approval mechanisms include design concepts and are not all asserted as implemented.
+- Generic retrieval infrastructure is being separated from continuity intelligence.
 
 **Confidence:** High
 
@@ -569,7 +569,7 @@ The following boundaries are authoritative for CPIL V6 unless a later MEL revisi
 - **College education:** No college attendance is recorded.
 - **Active certifications/licenses:** None are currently recorded as authoritative.
 - **Sales-centered professional capability:** Some selling/upselling and retail customer interaction are supported, but sales is not a dominant or deeply evidenced capability pattern. Brief Cutco activity is intentionally excluded from MEL V6.
-- **Medication administration:** Not established in the recorded Direct Support Professional roles.
+- **Medication administration:** Explicitly supported at R.I.S.E. within assigned responsibilities and according to individual care plans, medication instructions, and agency procedures. Do not generalize this to Meaningful Life or other roles unless separately evidenced.
 - **Independent pesticide-product selection at Mohave Farms:** Not established; management selected the treatment products/plans there.
 - **Formal horticulture/plant-science credential:** Not established despite substantial practical plant/cultivation experience.
 
