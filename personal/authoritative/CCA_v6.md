@@ -135,9 +135,10 @@ CCA V6 also identifies a material change from earlier versions: the record now s
 **Evidence pattern:**
 - Machine setup and manufacturing changeovers.
 - Computer-lab deployment.
-- Azure automation project.
-- Local AI infrastructure.
-- PEIS, DAIDP/DAIRP, CICS, KGI, RAG, AzerothCore tooling, BGO, websites, and application work.
+- An end-to-end Azure automation project.
+- Local AI infrastructure and implemented/tested systems such as PEIS.
+- An early working KGI Chat Sorter component, built/evaluated Engineering RAG workflows, a working multi-realm AzerothCore environment and Realm Control, and specific compAInion functions.
+- CICS ingestion/processing workflows and other projects at differing stages of consolidation, design, prototype, scaffold, or roadmap; these are not all treated as completed systems.
 - Construction, fabrication, maintenance, and creative making.
 
 **Strength assessment:** High.
@@ -295,7 +296,7 @@ CCA V6 also identifies a material change from earlier versions: the record now s
 - Architecture and requirements definition.
 - Python/C++/web/backend work.
 - FastAPI, Django, PostgreSQL, Docker, systemd, Git/GitHub, JSON/YAML, Linux.
-- Working systems including PEIS, CICS, KGI, RAG, game-server infrastructure, Realm Control, compAInion, websites, and related tooling.
+- Implemented/tested examples include PEIS, the early working KGI Chat Sorter component, Engineering RAG ingestion/retrieval/evaluation workflows, a multi-realm AzerothCore environment and Realm Control, and specific compAInion module/addon functions. CICS includes developed ingestion/processing workflows but remains under broader consolidation and development; website and other application work must be described according to each project's actual maturity.
 - Automated tests, debugging, integration, repository consolidation, deployment/configuration, and acceptance review.
 
 **Strength assessment:** Substantial independent/project-based capability.
@@ -346,8 +347,9 @@ CCA V6 also identifies a material change from earlier versions: the record now s
 **Evidence pattern:**
 - PEIS authority/determinism concepts and execution controls.
 - DAIDP/DAIRP dry-run, allow/deny, evidence, and remediation boundaries.
-- KGI governed knowledge promotion.
-- CICS/RAG provenance and abstention concepts.
+- KGI's early working Chat Sorter component and further governed-knowledge promotion design.
+- CICS processing/provenance work and ongoing continuity-system design; do not imply that the full continuity platform is complete.
+- Built/evaluated Engineering RAG retrieval workflows and abstention behavior.
 - CKF authority-chain thinking and artifact governance.
 
 **Strength assessment:** High within the user's own architecture and project ecosystem.
@@ -367,13 +369,10 @@ CCA V6 also identifies a material change from earlier versions: the record now s
 **Supporting CPIL records:** CP-018, CP-017, CP-009.
 
 **Strengths supported:**
-- Parsing and ingestion.
-- Chunking/indexing concepts.
-- Semantic, BM25, and hybrid retrieval evaluation.
-- Abstention behavior.
-- Provenance and authority-state concepts.
-- Review/promotion workflows.
-- Structural continuity concepts such as decisions, unresolved work, contradictions, and timelines.
+- Built ingestion/parsing/chunking and retrieval-evaluation workflows for Engineering RAG, including semantic, BM25, and hybrid retrieval comparisons and abstention behavior.
+- Developed CICS archive-processing workflows and separation of raw source material from reviewed/promoted knowledge; broader consolidation and continuity features remain ongoing.
+- Developed an early working KGI Chat Sorter component; some governed-record, review/promotion, and staged-approval mechanisms remain design concepts rather than fully implemented features.
+- Structural continuity concepts include decisions, unresolved work, contradictions, relationships, and timelines, but should not be presented as a completed CICS capability.
 
 **Strength assessment:** High for independent applied R&D.
 
@@ -422,12 +421,12 @@ CCA V6 also identifies a material change from earlier versions: the record now s
 **Supporting CPIL records:** CP-011, CP-012, CP-009, CP-013.
 
 **Progression:**
-- R.I.S.E.: predominantly individual direct support with ADLs, independence development, community participation, documentation, funds, providers, and behavioral support.
+- R.I.S.E.: predominantly individual direct support with ADLs, independence development, personal-vehicle transportation for community needs, medication administration within assigned responsibilities, Personal Care Plans, communication advocacy, documentation, funds, providers, and behavioral support.
 - Meaningful Life: more group-based residential work with stronger behavioral-health, aggression/self-injury/elopement risks, behavioral plans, structured documentation, and higher-needs members.
 
 **Strength assessment:** High.
 
-**Boundary:** Medication administration is not supported as a demonstrated duty in these roles.
+**Boundary:** Medication administration is explicitly supported at R.I.S.E. within assigned responsibilities and according to individual care plans, medication instructions, and agency procedures. Do not generalize this duty to Meaningful Life or other roles without separate evidence.
 
 ---
 
@@ -658,7 +657,7 @@ CCA V6 preserves the following limits:
 - No broad hiring/disciplinary authority is established.
 - No formal academic research credential is established.
 - AI governance and knowledge-system specialization are independent R&D accomplishments, not formal enterprise-title history.
-- Medication administration is not supported in the recorded DSP roles.
+- Medication administration is supported at R.I.S.E. within assigned responsibilities and procedures; it is not established for Meaningful Life or other roles unless separately evidenced.
 - Mohave Farms does not support independent pesticide-product selection authority.
 - Current equipment/pesticide/professional licensing should not be inferred.
 - Transferable capability must not be presented as direct target-domain experience when the MEL does not contain that experience.
