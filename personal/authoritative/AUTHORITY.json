@@ -24,22 +24,22 @@
     },
     "CPIL": {
       "artifact": "Capability Pattern & Insight Ledger",
-      "version": "5.0",
+      "version": "6.0",
       "status": "authoritative",
-      "path": "personal/authoritative/CPIL_v5.md",
-      "commit": "1584e817b459bedbe2d30a32320ae41be56dca01",
-      "blob_sha": "b9cfe378664ec110ba1a6641028e1e49e88ac6f8",
+      "path": "personal/authoritative/CPIL_v6.md",
+      "commit": "3b0a8f383551db1f5d7bca01e898c2a60d4cc9d6",
+      "blob_sha": "e1158f597df600e2894dd81d8c420b68a79ab514",
       "upstream": [
         "MEL"
       ]
     },
     "CCA": {
       "artifact": "Career Capability Assessment",
-      "version": "5.0",
+      "version": "6.0",
       "status": "authoritative",
-      "path": "personal/authoritative/CCA_v5.md",
-      "commit": "e2f37205e737195c8605f916c5a0ab5611f17aee",
-      "blob_sha": "e982f5e03fe5b5654caa807df7f24ed3392a82ba",
+      "path": "personal/authoritative/CCA_v6.md",
+      "commit": "070b1e5ad0772e307b0097312123219bd584debb",
+      "blob_sha": "940f1b64e3f10cda1572c063b1bb7edb4ae51d5d",
       "upstream": [
         "CPIL",
         "MEL"
@@ -47,11 +47,11 @@
     },
     "RGF": {
       "artifact": "Resume Generation Framework",
-      "version": "5.0",
+      "version": "6.0",
       "status": "authoritative",
-      "path": "personal/authoritative/RGF_v5.md",
-      "commit": "5e3a88e858687a913122ab22a64432a640070f01",
-      "blob_sha": "1f2eff35fb87710ad7b9ab24efa419984160c0dd",
+      "path": "personal/authoritative/RGF_v6.md",
+      "commit": "38b8b9dfeb9bd4fe971a6164c62ddae45bfe2fe1",
+      "blob_sha": "3ef852688959893af55e9b3957fa46545927f10e",
       "upstream": [
         "CCA",
         "CPIL",
