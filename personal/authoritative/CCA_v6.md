@@ -709,6 +709,8 @@ These distinctions affect maturity and delivery claims, not the legitimacy of th
 - Derived from corrected authoritative MEL V6 and the current upstream CKF chain.
 - Incorporated repository-backed project-purpose and maturity distinctions, including the GFOS intended scope, unfinished LinkedIn Services-section objective, Townstar optimization objective, and explicit implementation limits for projects still at concept, scaffold, or architecture stage.
 - Preserved material capability boundaries and prohibited representing intended or planned features as completed work.
+- Corrected the human-services assessment to reflect R.I.S.E. medication administration within assigned responsibilities, personal-vehicle transportation, Personal Care Plans, and communication advocacy without generalizing these duties to Meaningful Life.
+- Refined software/knowledge-system assessment language to distinguish implemented and evaluated components from ongoing CICS consolidation and KGI design concepts.
 
 
 ## Version 5.0 — 2026-09-23
