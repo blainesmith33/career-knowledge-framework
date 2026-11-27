@@ -1,0 +1,2599 @@
+{
+  "title": "Local Job Application Tips",
+  "create_time": 1781647457.662677,
+  "update_time": 1781805685.257032,
+  "moderation_results": [],
+  "plugin_ids": null,
+  "conversation_id": "6a31c835-746c-83e8-a909-0df34a66fc10",
+  "conversation_template_id": "g-p-6a221b8107548191b4e202c3e1917800",
+  "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux",
+    "https://www.progressive.com",
+    "mailto:git@github.com",
+    "https://github.com/openclaw/openclaw",
+    "https://www.openai.com",
+    "https://www.statefarm.com"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5-5",
+  "atlas_mode_enabled": null,
+  "conversation_origin": null,
+  "is_read_only": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_temporary_chat": false,
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "context_scopes": [],
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "pinned_time": null,
+  "is_study_mode": false,
+  "owner": null,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "b1979580-a856-4975-98ea-bbd3cee7f295"
+      ]
+    },
+    "b1979580-a856-4975-98ea-bbd3cee7f295": {
+      "id": "b1979580-a856-4975-98ea-bbd3cee7f295",
+      "message": {
+        "id": "b1979580-a856-4975-98ea-bbd3cee7f295",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647456.931,
+        "update_time": 1781647464.276798,
+        "content": {
+          "content_type": "multimodal_text",
+          "parts": [
+            {
+              "content_type": "image_asset_pointer",
+              "asset_pointer": "sediment://file_000000004d3071fd8aee69b51f395f90",
+              "size_bytes": 1267787,
+              "width": 1320,
+              "height": 1430,
+              "fovea": null,
+              "metadata": {
+                "dalle": null,
+                "gizmo": null,
+                "generation": null,
+                "segmentation": null,
+                "container_pixel_height": null,
+                "container_pixel_width": null,
+                "emu_omit_glimpse_image": null,
+                "emu_patches_override": null,
+                "lpe_keep_patch_ijhw": null,
+                "lpe_delta_encoding_channel": null,
+                "sanitized": false,
+                "asset_pointer_link": null,
+                "watermarked_asset_pointer": null,
+                "is_no_auth_placeholder": null
+              }
+            },
+            {
+              "content_type": "image_asset_pointer",
+              "asset_pointer": "sediment://file_00000000d07871fd9b8ee8c11f69050c",
+              "size_bytes": 489388,
+              "width": 1320,
+              "height": 1430,
+              "fovea": null,
+              "metadata": {
+                "dalle": null,
+                "gizmo": null,
+                "generation": null,
+                "segmentation": null,
+                "container_pixel_height": null,
+                "container_pixel_width": null,
+                "emu_omit_glimpse_image": null,
+                "emu_patches_override": null,
+                "lpe_keep_patch_ijhw": null,
+                "lpe_delta_encoding_channel": null,
+                "sanitized": false,
+                "asset_pointer_link": null,
+                "watermarked_asset_pointer": null,
+                "is_no_auth_placeholder": null
+              }
+            },
+            "I don't have an actual job posting, but this is a local job I wanted to apply for."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "attachments": [
+            {
+              "id": "file_000000004d3071fd8aee69b51f395f90",
+              "size": 1267787,
+              "name": "199d1f97-e09a-46e7-8a8c-f622481af99b.png",
+              "mime_type": "image/png",
+              "width": 1320,
+              "height": 1430,
+              "source": "local",
+              "is_big_paste": false
+            },
+            {
+              "id": "file_00000000d07871fd9b8ee8c11f69050c",
+              "size": 489388,
+              "name": "faa20801-036e-41f6-978c-68034074fc80.png",
+              "mime_type": "image/png",
+              "width": 1320,
+              "height": 1430,
+              "source": "local",
+              "is_big_paste": false
+            }
+          ],
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "42306793-620a-4dd1-aed9-a11f3d768445",
+          "message_source": null,
+          "turn_exchange_id": "1b2e5cd6-8560-4f88-a00c-732a8398d1d0",
+          "working_turn_id": "1b2e5cd6-8560-4f88-a00c-732a8398d1d0",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "7696cdbb-f4e9-4ee9-9840-f59948df80ff"
+      ]
+    },
+    "7696cdbb-f4e9-4ee9-9840-f59948df80ff": {
+      "id": "7696cdbb-f4e9-4ee9-9840-f59948df80ff",
+      "message": {
+        "id": "7696cdbb-f4e9-4ee9-9840-f59948df80ff",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647457.46581,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Based on the screenshots, this looks like a small local construction company focused on:\n\n- Awnings\n- Pergolas\n- Carports\n- Sun screens\n- Concrete flatwork\n\nThe website is fairly basic, which usually means one of two things:\n1. Small owner-operated business.\n2. They hire primarily through word-of-mouth, referrals, walk-ins, Facebook, or direct contact rather than formal recruiting systems.\n\nFor someone with your MEL/CPIL background, this is actually much closer to your existing experience than many of the jobs you've been looking at.\n\nRelevant transferable experience includes:\n\n- Salt Lake General Contracting (construction environment)\n- Heavy equipment operation\n- Material handling\n- Site work\n- Safety-conscious work\n- Manufacturing experience\n- Physical labor\n- Customer-facing experience\n- Assistant Manager experience (reliability, opening/closing, accountability)\n\nWhat stands out to me is that this type of employer often values:\n\n- Showing up consistently\n- Learning quickly\n- Being trustworthy\n- Being able to work outdoors\n- Having a valid driver's license\n- Being able to lift, carry, measure, and use tools\n\nfar more than they value formal credentials.\n\nIf I were applying, I would not send an AI/governance resume.\n\nI would generate a dedicated construction/trades version emphasizing:\n\n- Construction experience\n- Equipment operation\n- Concrete-related exposure\n- Physical work\n- Safety\n- Dependability\n- Teamwork\n- Customer interaction\n\nand leave most of the AI ecosystem projects off entirely or reduce them to a very small section.\n\nThe other thing I would do is physically call them.\n\nThe site lists:\n\n**(928) 757-1451**\n\nSomething as simple as:\n\n> \"Hi, my name is Blaine Smith. I live locally and was wondering if you're currently looking for any installers, laborers, helpers, or general construction personnel. I have previous construction and equipment experience and wanted to introduce myself.\"\n\ncould easily be more effective than waiting for a posting that may never appear.\n\nGiven the local labor market around Kingman, I would put this substantially higher on the probability scale than the board positions, AI policy jobs, or corporate governance roles you've been exploring.\n\nThis is the kind of company where a conversation can matter more than an application."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "42306793-620a-4dd1-aed9-a11f3d768445",
+          "message_type": "next",
+          "turn_exchange_id": "1b2e5cd6-8560-4f88-a00c-732a8398d1d0",
+          "working_turn_id": "1b2e5cd6-8560-4f88-a00c-732a8398d1d0",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "d855a0f7-eba8-4989-bdbf-757595bc3504",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "b1979580-a856-4975-98ea-bbd3cee7f295",
+      "children": [
+        "2d6e3407-ff92-4c92-808e-b9e6c59230fd"
+      ]
+    },
+    "2d6e3407-ff92-4c92-808e-b9e6c59230fd": {
+      "id": "2d6e3407-ff92-4c92-808e-b9e6c59230fd",
+      "message": {
+        "id": "2d6e3407-ff92-4c92-808e-b9e6c59230fd",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647475.243,
+        "update_time": 1781647480.32233,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "I have a paper application"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "465997ba-bd2a-440a-91ba-36fbb9bc9797",
+          "message_source": null,
+          "turn_exchange_id": "ae2394dd-b7b0-46c9-b150-2db8db30bcaf",
+          "working_turn_id": "ae2394dd-b7b0-46c9-b150-2db8db30bcaf",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "7696cdbb-f4e9-4ee9-9840-f59948df80ff",
+      "children": [
+        "95539135-951e-43db-ad2a-c63745283296"
+      ]
+    },
+    "95539135-951e-43db-ad2a-c63745283296": {
+      "id": "95539135-951e-43db-ad2a-c63745283296",
+      "message": {
+        "id": "95539135-951e-43db-ad2a-c63745283296",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647475.56046,
+        "update_time": 1781647481.853289,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "That's actually better than a lot of online applications.\n\nFor a company like this, I would approach it as:\n\n1. Fill out the application completely.\n2. Attach a construction-focused resume.\n3. Hand-deliver it if possible.\n4. Ask if the owner or hiring manager is available for a brief introduction.\n\nWhat I'd emphasize on the application:\n\n**Position Desired**\n- Construction Laborer\n- Installer\n- General Laborer\n- Construction Helper\n\n(if they don't specify a position)\n\n**Strengths**\n- Construction experience\n- Heavy equipment experience\n- Dependable attendance\n- Ability to work outdoors in Arizona conditions\n- Customer service experience\n- Leadership experience from Assistant Manager role\n- Willingness to learn specialized installation techniques\n\nFor the inevitable \"Why do you want to work here?\" question, something like:\n\n:::writing{variant=\"standard\" id=\"58142\"}\nI enjoy hands-on work and construction-related projects. I am looking for a long-term opportunity with a local company where I can contribute, continue learning, and help produce quality work for customers. My background includes construction, equipment operation, customer service, and team-oriented environments, and I believe those experiences would allow me to be a productive member of your team.\n:::\n\nOne thing I would not do is overcomplicate this application.\n\nThis employer is probably looking at questions like:\n\n- Will this person show up?\n- Can they work outside?\n- Can they be trusted around customers?\n- Can they learn the job?\n- Will they stay longer than a month?\n\nYour work history actually gives you good answers to those questions.\n\nIf you want, upload photos of the paper application and I can help you fill out each section before you submit it."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "465997ba-bd2a-440a-91ba-36fbb9bc9797",
+          "message_type": "next",
+          "turn_exchange_id": "ae2394dd-b7b0-46c9-b150-2db8db30bcaf",
+          "working_turn_id": "ae2394dd-b7b0-46c9-b150-2db8db30bcaf",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "b93fb694-f2dc-48b0-92e0-81e72bd7c653",
+          "conversation_context_citation_metadata": [
+            {
+              "citation_uuid": "88234532-fcd1-4a92-bad9-ae435f85e23f",
+              "feedback": null,
+              "deleted": false,
+              "citation": {
+                "type": "conversation_context_citation",
+                "matched_text": "",
+                "start_idx": -1,
+                "end_idx": -1,
+                "alt": null,
+                "refs": [],
+                "prompt_text": null,
+                "conversation_context_type": "general_memory",
+                "index": 0,
+                "title": "You live in a small Arizona town.",
+                "reason": "You live in a small Arizona town.",
+                "snippet": "Location: small Arizona town.",
+                "attribution": "Memory",
+                "url": "#settings/Personalization",
+                "citation_uuid": "88234532-fcd1-4a92-bad9-ae435f85e23f"
+              }
+            }
+          ],
+          "conversation_context_citation_metadata_status": "seeded",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "2d6e3407-ff92-4c92-808e-b9e6c59230fd",
+      "children": [
+        "661a0194-039b-4947-acf6-26b1ab2dfb5c"
+      ]
+    },
+    "661a0194-039b-4947-acf6-26b1ab2dfb5c": {
+      "id": "661a0194-039b-4947-acf6-26b1ab2dfb5c",
+      "message": {
+        "id": "661a0194-039b-4947-acf6-26b1ab2dfb5c",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647526.256,
+        "update_time": 1781647529.990349,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "I'm going to provide you with the MEL, CPIL, CCA, and RGF and I want to create the resume first and then I can fill out the application properly"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "2fffe8ab-890a-41c6-b331-77b261229830",
+          "message_source": null,
+          "turn_exchange_id": "2dd7e422-ccdc-476f-826b-31971004cc0d",
+          "working_turn_id": "2dd7e422-ccdc-476f-826b-31971004cc0d",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "95539135-951e-43db-ad2a-c63745283296",
+      "children": [
+        "039792f2-0d79-4e75-a34f-e36986af223c"
+      ]
+    },
+    "039792f2-0d79-4e75-a34f-e36986af223c": {
+      "id": "039792f2-0d79-4e75-a34f-e36986af223c",
+      "message": {
+        "id": "039792f2-0d79-4e75-a34f-e36986af223c",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647526.614578,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Agreed.\n\nThat is exactly what the Professional Artifact Architecture was intended to do.\n\nThe workflow should be:\n\n**MEL → CPIL → CCA → RGF → Target Resume**\n\nNot:\n\n**Job Posting → Guess What To Put On Resume**\n\nSince this company doesn't have a formal posting, we'll use the company website as the targeting information and generate a construction/trades-focused resume from the authoritative artifacts.\n\nSend me:\n\n1. Current MEL\n2. Current CPIL\n3. Current CCA\n4. Current RGF\n\nOnce I have all four artifacts, I will:\n\n- Verify artifact consistency\n- Determine which capability domains are most relevant to Mohave Shadez\n- Apply the RGF methodology\n- Produce a construction-focused resume\n- Preserve evidence traceability back to MEL\n- Ensure managerial experience (KB Toys) remains appropriately represented\n- Suppress irrelevant AI/governance content that would not help with this application\n- Produce a complete resume draft suitable for printing and attaching to the paper application\n\nSend the artifacts one at a time or all at once. Once I have the full set, I'll generate the resume."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "2fffe8ab-890a-41c6-b331-77b261229830",
+          "message_type": "next",
+          "turn_exchange_id": "2dd7e422-ccdc-476f-826b-31971004cc0d",
+          "working_turn_id": "2dd7e422-ccdc-476f-826b-31971004cc0d",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "661a0194-039b-4947-acf6-26b1ab2dfb5c",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "661a0194-039b-4947-acf6-26b1ab2dfb5c",
+      "children": [
+        "6e808d69-ef18-437f-8aca-b89dc7d88d14"
+      ]
+    },
+    "6e808d69-ef18-437f-8aca-b89dc7d88d14": {
+      "id": "6e808d69-ef18-437f-8aca-b89dc7d88d14",
+      "message": {
+        "id": "6e808d69-ef18-437f-8aca-b89dc7d88d14",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647631.393,
+        "update_time": 1781647637.431725,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "attachments": [
+            {
+              "id": "file_0000000097f871f89c1d2f2d1ec7b62e",
+              "size": 14180,
+              "name": "Pasted text.txt",
+              "source": "local",
+              "non_library_my_files_injest_upload": true,
+              "is_big_paste": true
+            }
+          ],
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "59ba6038-4764-4c95-85eb-6505818512b1",
+          "message_source": null,
+          "turn_exchange_id": "7eea0b27-68f1-4927-8d18-751ca0df49e5",
+          "working_turn_id": "7eea0b27-68f1-4927-8d18-751ca0df49e5",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "039792f2-0d79-4e75-a34f-e36986af223c",
+      "children": [
+        "dcdc117e-8a55-4e7d-89cd-f2c275d22aca"
+      ]
+    },
+    "dcdc117e-8a55-4e7d-89cd-f2c275d22aca": {
+      "id": "dcdc117e-8a55-4e7d-89cd-f2c275d22aca",
+      "message": {
+        "id": "dcdc117e-8a55-4e7d-89cd-f2c275d22aca",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781647631.698202,
+        "update_time": null,
+        "content": {
+          "content_type": "tether_browsing_display",
+          "result": "",
+          "summary": "",
+          "assets": null,
+          "tether_id": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0,
+        "metadata": {
+          "command": "spinner",
+          "status": "running",
+          "request_id": "59ba6038-4764-4c95-85eb-6505818512b1",
+          "message_type": "next",
+          "turn_exchange_id": "7eea0b27-68f1-4927-8d18-751ca0df49e5",
+          "working_turn_id": "7eea0b27-68f1-4927-8d18-751ca0df49e5",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "0deeb599-1ffb-4471-8823-de0c996f25ad",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "6e808d69-ef18-437f-8aca-b89dc7d88d14",
+      "children": [
+        "6c85961d-68d0-4b4d-8bd1-75e02a726bee"
+      ]
+    },
+    "6c85961d-68d0-4b4d-8bd1-75e02a726bee": {
+      "id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+      "message": {
+        "id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781647631.9897966,
+        "update_time": null,
+        "content": {
+          "content_type": "multimodal_text",
+          "parts": [
+            "Make sure to include fileciteturn0file0 in your response to cite this file, or to surface it as a link.",
+            "KB Toys\nPosition: Assistant Manager\nDates: Approximately 1998 – 2000\n\nDuties:\nSupervised employees during daily retail operations and assisted with maintaining store operations according to company requirements. Opened and closed the store, including unlocking and securing the facility, preparing the sales floor for daily operations, and securing the store at closing. Counted cash drawers, prepared deposits, and assisted with cash-accountability activities according to established procedures. Received inventory shipments, stocked merchandise, maintained sales-floor displays, and organized product presentation throughout the store. Monitored inventory levels and maintained accountability for higher-value merchandise including video games and electronic products. Prepared merchandise and display items for placement outside secured gate areas during operating hours and maintained product presentation standards. Assisted customers with product-related questions, addressed customer concerns, and worked to resolve customer-service issues. Tracked and reviewed store sales performance against prior-year results to monitor operational performance and business trends. Maintained keyholder responsibilities and access to secured store areas as required for opening, closing, and daily store operations.\n\nSalt Lake General Contracting\nPosition: Heavy Equipment Operator\nDates: July 2007 – June 2008\n\nDuties:\nOperated scrapers, skid steers, loaders, and compactors for a general contracting company. Performed site-preparation work on commercial construction lots, including moving material, grading surfaces, and preparing sites for construction activities. Conducted pre-operation equipment inspections and reported issues affecting equipment operation or job-site safety.\n\nSmith's Marketplace\nPosition: Freight Handler\nDates: August 2008 – November 2008\n\nDuties:\nWorked with the graveyard freight crew unloading freight deliveries, staging pallets in backroom storage areas, and moving product to the sales floor for distribution. Stocked grocery merchandise, organized inventory on store shelves, and pulled products forward to maintain shelf presentation and product availability.\n\nValue Place\nPosition: Maintenance\nDates: November 2008 – March 2009\n\nDuties:\nMaintained hotel property, performed routine facility inspections, identified and addressed safety hazards, and prepared rooms for cleaning staff. Performed minor maintenance and repairs, including basic electrical and television-related issues. Removed debris and hazardous materials from the property, maintained exterior grounds, and performed general cleaning activities including mowing and vacuuming.\n\nACS Xerox\nPosition: Customer Service Representative\nDates: May 2009 – April 2010\n\nDuties:\nHandled inbound customer service calls for multiple outsourced client organizations. Assisted customers with billing, service, and account-related inquiries, documented customer interactions, and worked toward resolving issues during the initial call. Supported Humana customers by reviewing prescription information, confirming medications and dosages, and assisting new members with understanding their prescription benefits and services.\n\nUniversity of Utah\nPosition: Gardener\nDates: May 2010 – November 2010\n\nDuties:\nMaintained university grounds and landscaped areas. Identified and removed weeds while preserving ornamental plants and maintained the appearance of campus landscaping. Mowed and fertilized lawns, removed trash and debris from campus grounds, and performed snow removal during winter conditions. Used groundskeeping equipment including blowers and weed eaters and maintained supplies and equipment stored throughout the campus groundskeeping system to support daily maintenance activities.\n\nCoreLogic\nPosition: Customer Service Representative (Client Service Specialist)\nDates: November 2010 – August 2011\n\nDuties:\nReceived calls from field valuators conducting residential property assessments and documented valuation information for financial institutions. Later worked as an intermediary between financial institutions and property valuators, coordinating valuation-related information. Reviewed surrounding property values, determined residential property valuations using available market data, and applied valuation adjustments according to established company procedures and valuation guidelines.\n\nY.E.S. (Your Employment Solutions)\nPosition: Temporary Employee\nDates: August 2011 – November 2011\n\nDuties:\n\nClassic Cabinets (CCAM): Assembled cabinets in a manufacturing environment according to company specifications and assembly procedures.\n\nProMold: Operated plastic injection molding equipment in a manufacturing environment. Removed finished parts from molds, restarted production cycles, trimmed excess material from finished products, inspected parts for defects, and performed routine product-quality checks.\n\nMerit Medical\nPosition: Machine Operator II\nDates: December 2011 – February 2012\n\nDuties:\nOperated medical manufacturing equipment in a regulated production environment. Assisted with mold changeovers, mold cleaning, equipment calibration, and production setup activities. Inspected manufactured parts for defects and verified conformance to required specifications and medical manufacturing requirements. Maintained production operations according to established procedures and quality standards.\n\nAllied Forces\nPosition: Temporary Employee\nDates: November 2012 – February 2013\n\nDuties:\n\nInsteel Wire Products: Set up and operated wire draw equipment used to reduce steel wire diameter through a series of dies. Inspected finished wire for defects and dimensional accuracy using calipers and micrometers.\n\nMcKee Foods: Loaded snack products for shipment using scanner-directed picking procedures. Retrieved required quantities of product from warehouse inventory and loaded cases for specific delivery routes. Alternated between product selection and trailer loading duties, stacking cases within trailers to maximize use of available space and maintain load organization during shipment preparation.\n\nTelling Industries\nPosition: Machine Operator\nDates: April 2013 – September 2013\n\nDuties:\nOperated rollforming equipment used to manufacture structural steel studs. Retrieved steel coils from the storage yard, loaded raw material into production equipment, and adjusted machine settings to meet required product specifications. Performed in-process inspections and dimensional checks during production runs, stacked finished product as it exited the machine, and prepared completed orders for storage and shipment.\n\nR.I.S.E.\nPosition: Direct Support Professional\nDates: November 2013 – July 2014\n\nDuties:\nProvided support to individuals with disabilities in residential, community, and group settings. Assisted with daily living activities including cleaning, toileting, shopping, transportation, meal-related activities, and community participation. Accompanied individuals to appointments, activities, and events while providing support based on individual needs and established care requirements.\n\nGranite School District\nPosition: Media Aide / IT Assistant\nDates: May 2014 – June 2014\n\nDuties:\nProvided technical support under the direction of the school's IT administrator. Cleaned and maintained computer equipment, upgraded hardware in existing systems, and replaced classroom computers as needed. Assisted with classroom technology deployments, including installation of computers and network-connected equipment. Performed operating system imaging and deployment according to established school technology standards and procedures.\n\nRogue Valley Door\nPosition: Machine Operator\nDates: July 2014 – May 2015\n\nDuties:\nOperated manufacturing equipment used in the production of residential and commercial doors. Operated machinery used to produce door components and laminate door sections with wood veneer materials. Inspected laminated products for surface defects, bonding issues, and incomplete adhesion during production. Worked with electrically cured lamination processes and performed quality inspections of finished products. Assisted in glass inventory areas by sorting, organizing, and maintaining product stock used in door manufacturing.\n\nBD\nPosition: Mold Technician / Machine Operator\nDates: May 2017 – June 2019\n\nDuties:\nOperated medical manufacturing equipment in a regulated production environment. Performed mold changeovers, mold cleaning, equipment calibration, and production setup activities. Started production following changeovers, adjusted machine settings as needed, and produced quality-approved parts prior to release into production. Inspected manufactured parts for defects and verified conformance to required specifications and medical manufacturing requirements. Maintained production equipment and processes according to established operating procedures and quality standards.\n\nApollo DevOps (through ExoDevOps LLC)\nPosition: Technical Apprenticeship / Infrastructure Study\nDates: 2019 – 2022\n\nDuties:\nParticipated in a structured DevOps apprenticeship under the mentorship of a senior DevOps engineer. Shadowed day-to-day infrastructure, operations, troubleshooting, deployment, and coordination activities within enterprise technology environments. Observed large-scale deployments, deployment-related issues, and coordination between teams during infrastructure and application changes. Completed directed learning assignments related to cloud infrastructure and automation and assisted with documentation review and configuration-related tasks. Designed and implemented an automated Azure pipeline that provisioned a virtual machine, configured networking, installed required software, and generated automated notifications through Slack when deployment and connectivity requirements were met.\n\nPatriot Environmental Services\nPosition: Pest Control Technician\nDates: January 2023 – November 2023\n\nDuties:\nObtained and maintained required state licensing for pest control operations. Mixed and prepared treatment products according to label specifications, regulatory requirements, and company procedures. Performed property inspections to identify pest activity, harborage areas, food sources, water sources, and conditions contributing to pest presence. Applied pest control treatments according to established procedures and regulatory requirements. Evaluated environmental conditions affecting treatment effectiveness, including property layout, weather conditions, wind, runoff, and other site-specific factors. Serviced a daily route of residential customers, performing inspections, treatments, documentation, and follow-up activities across multiple properties. Documented inspections, treatment activities, and observations as required for pest control services.\n\nMohave Farms\nPosition: Pest Control Technician\nDates: July 2024 – December 2024\n\nDuties:\nObtained and maintained required licensing for agricultural pest control operations. Monitored crops for pest pressure, mold pressure, and other conditions affecting agricultural production. Determined and applied appropriate treatment methods for crops intended for human consumption according to regulatory requirements and established procedures. Mixed and prepared treatment products according to label specifications and application requirements. Applied treatments, monitored treatment effectiveness, and disposed of contaminated materials according to applicable procedures and regulations. Documented inspections, treatment activities, and related observations as required for agricultural operations.\n\nMeaningful Life Behavioral Health\nPosition: Direct Support Professional\nDates: March 2025 – August 2025\n\nDuties:\nProvided support to individuals with behavioral and developmental needs in group home settings. Reviewed individual documentation to understand care requirements, behavioral triggers, developmental considerations, and established support plans. Assisted individuals with daily living activities and provided supervision, transportation, and support according to documented care requirements. Maintained required documentation and communicated observations and incidents according to organizational procedures.\n\nIndependent Research & Development (blAIne Ecosystem)\nPosition: Independent Systems Research & Development\nDates: January 2025 – Present\n\nDuties:\nConducted independent research into artificial intelligence systems, communication accessibility, human-AI collaboration, operational reliability, and ambiguity reduction. Developed governance frameworks, documentation systems, project architectures, and evaluation methodologies related to AI systems and human oversight. Evaluated AI-generated outputs, documented observations, identified inconsistencies and failure modes, and maintained research records. Authored articles and educational content related to AI systems, governance, transparency, and human-centered technology. Designed, documented, and developed projects within the blAIne ecosystem, including Knowledge Governance Infrastructure (KGI), Personal Engineering Intelligence System (PEIS), and related AI governance, communication, and knowledge-management initiatives. Built, maintained, and documented the blaineai.me website and associated project documentation.\n\nSupplemental Personal Experience\n\nCreative Arts & Crafts\nPosition: Independent Creative Practice\nDates: Ongoing\n\nDuties:\nMaintain ongoing personal creative practice involving knitting, crochet, drawing, painting, jewelry-making, woodworking, drafting tools, and craft-material selection. Create household items, blankets, bracelets, necklaces, decorative jewelry, hand-drawn artwork, painted items, miniature detail painting, and small woodcraft projects. Select and use craft materials including yarn, crochet hooks, embroidery thread, hemp cord, beads, canvases, paints, pens, markers, drafting tools, and related art and craft supplies. Purchase, evaluate, and select materials from craft retail environments for personal art, craft, decorative, jewelry-making, woodworking, and seasonal projects.\n"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "command": "context_stuff",
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "59ba6038-4764-4c95-85eb-6505818512b1",
+          "message_type": "next",
+          "turn_exchange_id": "7eea0b27-68f1-4927-8d18-751ca0df49e5",
+          "working_turn_id": "7eea0b27-68f1-4927-8d18-751ca0df49e5",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "dcdc117e-8a55-4e7d-89cd-f2c275d22aca",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "dcdc117e-8a55-4e7d-89cd-f2c275d22aca",
+      "children": [
+        "4b1e72e9-9b0c-474a-8594-87c310f87dac"
+      ]
+    },
+    "4b1e72e9-9b0c-474a-8594-87c310f87dac": {
+      "id": "4b1e72e9-9b0c-474a-8594-87c310f87dac",
+      "message": {
+        "id": "4b1e72e9-9b0c-474a-8594-87c310f87dac",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781647632.0382545,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "All the files uploaded by the user have been fully loaded. You can still search connectors to find additional information."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "59ba6038-4764-4c95-85eb-6505818512b1",
+          "message_type": "next",
+          "turn_exchange_id": "7eea0b27-68f1-4927-8d18-751ca0df49e5",
+          "working_turn_id": "7eea0b27-68f1-4927-8d18-751ca0df49e5",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+      "children": [
+        "233f1219-b89a-4ba7-bb3e-6a0dbd7d80ac"
+      ]
+    },
+    "233f1219-b89a-4ba7-bb3e-6a0dbd7d80ac": {
+      "id": "233f1219-b89a-4ba7-bb3e-6a0dbd7d80ac",
+      "message": {
+        "id": "233f1219-b89a-4ba7-bb3e-6a0dbd7d80ac",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647632.035292,
+        "update_time": 1781647663.187249,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "This appears to be the MEL only, not the CPIL, CCA, and RGF.\n\nI can already see several strengths for a Mohave Shadez resume:\n\n### High-Relevance Experience\n\n**Salt Lake General Contracting** — Heavy Equipment Operator fileciteturn0file0L10-L15\n\nThis is likely the single most relevant position because it demonstrates:\n\n- Construction environment experience\n- Site preparation\n- Material movement\n- Heavy equipment operation\n- Job-site safety awareness\n\n**Value Place** — Maintenance fileciteturn0file0L20-L24\n\nDemonstrates:\n\n- Facility maintenance\n- Minor repairs\n- Property upkeep\n- Hazard identification\n- Independent work\n\n**University of Utah** — Grounds Maintenance fileciteturn0file0L30-L34\n\nDemonstrates:\n\n- Outdoor work\n- Equipment use\n- Physical labor\n- Weather exposure\n- Property maintenance\n\n**Patriot Environmental Services** and **Mohave Farms** fileciteturn0file0L80-L92\n\nDemonstrate:\n\n- Route responsibility\n- Customer interaction\n- Independent field work\n- Regulatory compliance\n- Documentation\n- Working outdoors in Arizona conditions\n\n### Secondary Supporting Experience\n\n**KB Toys Assistant Manager** fileciteturn0file0L1-L8\n\nUseful because it demonstrates:\n\n- Reliability\n- Opening/closing responsibility\n- Inventory accountability\n- Cash accountability\n- Customer service\n- Supervisory experience\n\n### Initial Assessment\n\nFor Mohave Shadez, I would not build the resume around:\n\n- AI governance\n- DevOps apprenticeship\n- PEIS\n- KGI\n- LinkedIn articles\n\nThose may remain as a brief section if needed, but the primary narrative should be:\n\n> Construction-oriented worker with experience in heavy equipment operation, site preparation, maintenance, groundskeeping, manufacturing operations, customer service, and field-based technical work.\n\nThat is the identity I would expect the CPIL and CCA to support for this target.\n\nSend the current **CPIL** next.\n\nOnce I have:\n- MEL ✓\n- CPIL\n- CCA\n- RGF\n\nI'll generate the actual Mohave Shadez resume from the authoritative artifact chain."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [
+            {
+              "start_ix": 219,
+              "end_ix": 248,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted text.txt",
+                "id": "file_0000000097f871f89c1d2f2d1ec7b62e",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 0,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 20,
+                  "cited_message_id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+                  "search_result_idx": null,
+                  "line_range": [
+                    10,
+                    15
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 489,
+              "end_ix": 518,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted text.txt",
+                "id": "file_0000000097f871f89c1d2f2d1ec7b62e",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 0,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 20,
+                  "cited_message_id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+                  "search_result_idx": null,
+                  "line_range": [
+                    20,
+                    24
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 681,
+              "end_ix": 710,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted text.txt",
+                "id": "file_0000000097f871f89c1d2f2d1ec7b62e",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 0,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 20,
+                  "cited_message_id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+                  "search_result_idx": null,
+                  "line_range": [
+                    30,
+                    34
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 874,
+              "end_ix": 903,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted text.txt",
+                "id": "file_0000000097f871f89c1d2f2d1ec7b62e",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 0,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 20,
+                  "cited_message_id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+                  "search_result_idx": null,
+                  "line_range": [
+                    80,
+                    92
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 1139,
+              "end_ix": 1166,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted text.txt",
+                "id": "file_0000000097f871f89c1d2f2d1ec7b62e",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 0,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 20,
+                  "cited_message_id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+                  "search_result_idx": null,
+                  "line_range": [
+                    1,
+                    8
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            }
+          ],
+          "content_references": [
+            {
+              "matched_text": "fileciteturn0file0L10-L15",
+              "start_idx": 219,
+              "end_idx": 248,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted text.txt",
+              "id": "file_0000000097f871f89c1d2f2d1ec7b62e",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 0,
+                "message_id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+                "file_index": 0,
+                "line_range_start": 10,
+                "line_range_end": 15
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "fileciteturn0file0L20-L24",
+              "start_idx": 489,
+              "end_idx": 518,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted text.txt",
+              "id": "file_0000000097f871f89c1d2f2d1ec7b62e",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 0,
+                "message_id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+                "file_index": 0,
+                "line_range_start": 20,
+                "line_range_end": 24
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "fileciteturn0file0L30-L34",
+              "start_idx": 681,
+              "end_idx": 710,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted text.txt",
+              "id": "file_0000000097f871f89c1d2f2d1ec7b62e",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 0,
+                "message_id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+                "file_index": 0,
+                "line_range_start": 30,
+                "line_range_end": 34
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "fileciteturn0file0L80-L92",
+              "start_idx": 874,
+              "end_idx": 903,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted text.txt",
+              "id": "file_0000000097f871f89c1d2f2d1ec7b62e",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 0,
+                "message_id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+                "file_index": 0,
+                "line_range_start": 80,
+                "line_range_end": 92
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "fileciteturn0file0L1-L8",
+              "start_idx": 1139,
+              "end_idx": 1166,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted text.txt",
+              "id": "file_0000000097f871f89c1d2f2d1ec7b62e",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 0,
+                "message_id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+                "file_index": 0,
+                "line_range_start": 1,
+                "line_range_end": 8
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            }
+          ],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "59ba6038-4764-4c95-85eb-6505818512b1",
+          "message_type": "next",
+          "turn_exchange_id": "7eea0b27-68f1-4927-8d18-751ca0df49e5",
+          "working_turn_id": "7eea0b27-68f1-4927-8d18-751ca0df49e5",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "953cb817-b043-46b0-86f7-cf9f6fac0227",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "4b1e72e9-9b0c-474a-8594-87c310f87dac",
+      "children": [
+        "0bd679d8-b663-4850-832c-2044fd298951"
+      ]
+    },
+    "0bd679d8-b663-4850-832c-2044fd298951": {
+      "id": "0bd679d8-b663-4850-832c-2044fd298951",
+      "message": {
+        "id": "0bd679d8-b663-4850-832c-2044fd298951",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647660.453,
+        "update_time": 1781647668.318467,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "attachments": [
+            {
+              "id": "file_00000000251c71fdac0331fa30f9cc44",
+              "size": 10365,
+              "name": "Pasted text.txt",
+              "source": "local",
+              "non_library_my_files_injest_upload": true,
+              "is_big_paste": true
+            }
+          ],
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "88d667ee-e579-4e65-8856-8cb7fa457bcf",
+          "message_source": null,
+          "turn_exchange_id": "b005f654-c541-48db-b77e-3ceadef8ef41",
+          "working_turn_id": "b005f654-c541-48db-b77e-3ceadef8ef41",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "233f1219-b89a-4ba7-bb3e-6a0dbd7d80ac",
+      "children": [
+        "8372eeb9-f96a-4e64-8995-8f8544ce4572"
+      ]
+    },
+    "8372eeb9-f96a-4e64-8995-8f8544ce4572": {
+      "id": "8372eeb9-f96a-4e64-8995-8f8544ce4572",
+      "message": {
+        "id": "8372eeb9-f96a-4e64-8995-8f8544ce4572",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781647661.473203,
+        "update_time": null,
+        "content": {
+          "content_type": "tether_browsing_display",
+          "result": "",
+          "summary": "",
+          "assets": null,
+          "tether_id": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0,
+        "metadata": {
+          "command": "spinner",
+          "status": "running",
+          "request_id": "88d667ee-e579-4e65-8856-8cb7fa457bcf",
+          "message_type": "next",
+          "turn_exchange_id": "b005f654-c541-48db-b77e-3ceadef8ef41",
+          "working_turn_id": "b005f654-c541-48db-b77e-3ceadef8ef41",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "f3e8e99f-0df8-4d44-a8a7-c91eef388be7",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "0bd679d8-b663-4850-832c-2044fd298951",
+      "children": [
+        "5643296a-97bd-472a-b142-9a867a7df27b"
+      ]
+    },
+    "5643296a-97bd-472a-b142-9a867a7df27b": {
+      "id": "5643296a-97bd-472a-b142-9a867a7df27b",
+      "message": {
+        "id": "5643296a-97bd-472a-b142-9a867a7df27b",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781647661.8253584,
+        "update_time": null,
+        "content": {
+          "content_type": "multimodal_text",
+          "parts": [
+            "Make sure to include fileciteturn1file0 in your response to cite this file, or to surface it as a link.",
+            "CANONICAL PROFESSIONAL IDENTITY LAYER (CPIL)\nAUTHORITATIVE VERSION 1.2\n\nPROJECT NAME:\nProfessional Artifact Architecture\n\nARTIFACT NAME:\nCanonical Professional Identity Layer (CPIL)\n\nARTIFACT STATUS:\nAUTHORITATIVE\n\nSOURCE AUTHORITY:\nMaster Employment Library (MEL)\n\nPURPOSE:\n\nThe Canonical Professional Identity Layer exists to determine the recurring professional patterns that explain the employment history contained within the Master Employment Library.\n\nCPIL is an interpretive artifact.\n\nCPIL is not:\n\n* a resume\n* a hiring narrative\n* a capability inventory\n* a skills inventory\n* a career objective\n* a professional branding exercise\n\nCPIL exists solely to answer the question:\n\n\"What recurring professional identity best explains the employment history?\"\n\n---\n\n## EVIDENCE BASIS\n\nAll conclusions contained within this artifact are derived from the authoritative Master Employment Library.\n\nIdentity conclusions are interpretations of recurring evidence patterns.\n\nIdentity conclusions are not employment facts.\n\nEmployment facts remain authoritative only within the Master Employment Library.\n\n---\n\n## RECURRING PROFESSIONAL THEMES\n\n1. System Maintenance and Operational Continuity\n\nRecurring evidence demonstrates repeated participation in environments requiring ongoing monitoring, maintenance, inspection, adjustment, intervention, and preservation of desired operating conditions.\n\nExamples include:\n\n* retail operations\n* facilities maintenance\n* grounds maintenance\n* manufacturing operations\n* medical manufacturing\n* information technology support\n* pest management\n* direct support services\n* infrastructure operations\n* AI systems research and governance\n\n2. Observation Before Action\n\nRecurring evidence demonstrates a repeated pattern of understanding conditions prior to intervention.\n\nThe dominant sequence observed throughout the employment history is:\n\nObserve → Evaluate → Act\n\nrather than:\n\nAct → Observe\n\n3. Deviation Detection\n\nRecurring evidence demonstrates repeated involvement in identifying differences between expected and observed conditions.\n\nExamples include:\n\n* manufacturing quality inspection\n* equipment calibration verification\n* property valuation adjustment\n* pest identification\n* behavioral observation\n* infrastructure troubleshooting\n* AI failure-mode analysis\n\n4. Structured Responsibility\n\nRecurring evidence demonstrates repeated participation in environments governed by procedures, standards, regulations, documentation requirements, quality systems, support plans, licensing requirements, accountability requirements, or established operating frameworks.\n\n5. Operational Stewardship\n\nRecurring evidence demonstrates repeated responsibility for maintaining the proper operation of an environment, process, facility, inventory system, production system, support system, service environment, or governed operational process.\n\nExamples include:\n\n* retail operations\n* facilities maintenance\n* manufacturing operations\n* medical manufacturing\n* pest management\n* direct support environments\n* infrastructure environments\n* AI governance environments\n\n6. Supervisory and Operational Accountability\n\nRecurring evidence demonstrates repeated responsibility for operational outcomes, procedural compliance, asset accountability, environmental readiness, service continuity, or oversight of activities performed by others.\n\nExamples include:\n\n* employee supervision\n* keyholder responsibilities\n* cash accountability\n* inventory accountability\n* operational oversight\n* customer issue resolution\n* performance monitoring\n* process accountability\n\n7. Constructive System Engagement\n\nRecurring evidence demonstrates repeated engagement with creating, assembling, configuring, modifying, improving, or maintaining functional outcomes through the structured use of tools, materials, processes, and systems.\n\n---\n\n## RECURRING WORK ATTRACTION PATTERNS\n\n1. Operational Systems\n\nThe employment history demonstrates repeated attraction toward environments containing processes, workflows, procedures, operational requirements, and measurable outcomes.\n\n2. Real-World Consequence Environments\n\nThe employment history repeatedly places the subject within environments where errors, omissions, incorrect assessments, procedural failures, or operational breakdowns produce meaningful downstream consequences.\n\n3. Operational Support and Stewardship\n\nThe employment history repeatedly demonstrates participation in roles responsible for supporting, maintaining, coordinating, supervising, or overseeing the successful operation of broader systems.\n\n4. Build-and-Maintain Activities\n\nAcross employment, independent research, and independent creative practice, recurring evidence demonstrates attraction toward activities involving construction, assembly, configuration, maintenance, refinement, troubleshooting, and improvement.\n\n---\n\n## RECURRING ENVIRONMENTAL PATTERNS\n\n1. Procedure-Governed Environments\n\nThe employment history repeatedly occurs within environments governed by procedures, standards, regulations, licensing requirements, quality systems, support plans, accountability requirements, or operational frameworks.\n\n2. Mixed Physical and Cognitive Work\n\nThe employment history demonstrates repeated movement between physical work environments and analytical work environments while maintaining similar underlying work patterns.\n\n3. Operational Proximity\n\nThe employment history consistently places the subject near execution, implementation, maintenance, monitoring, support, supervision, construction, and operational continuity activities.\n\n4. Tool-Oriented Environments\n\nRecurring evidence demonstrates participation in environments requiring effective use of physical tools, technical tools, specialized equipment, software systems, creative tools, or combinations thereof.\n\n---\n\n## RECURRING COGNITIVE PATTERNS\n\n1. Condition Assessment\n\nRecurring evidence demonstrates repeated assessment of current conditions prior to intervention.\n\n2. Pattern Recognition Across Systems\n\nRecurring evidence demonstrates repeated identification of meaningful differences between expected and observed conditions.\n\n3. Systems Context Thinking\n\nRecurring evidence demonstrates repeated participation in environments where successful action requires understanding relationships between multiple components operating within a broader system.\n\n4. Structured Creation\n\nRecurring evidence demonstrates repeated engagement with activities requiring the transformation of materials, information, components, or ideas into completed outcomes through structured processes.\n\n---\n\n## CONTRADICTION ANALYSIS\n\nPotential outlier positions and supplemental personal experience entries were reviewed against the proposed identity conclusions.\n\nReview determined:\n\n* No employment entry directly contradicts the proposed identity.\n* No supplemental personal experience entry directly contradicts the proposed identity.\n* Retail supervisory responsibilities reinforce recurring patterns of operational accountability and stewardship.\n* Creative practice activities reinforce recurring patterns involving construction, refinement, tool utilization, and outcome creation.\n* No alternative identity pattern demonstrated stronger explanatory power than the adopted identity conclusion.\n\nResult:\n\nIDENTITY CONCLUSION SURVIVED CONTRADICTION REVIEW\n\nConfidence Level:\n\nHIGH\n\n---\n\n## IDENTITY BOUNDARY DEFINITION\n\nSUPPORTED IDENTITY CONCLUSIONS\n\n* Systems-Oriented\n* Observation-Driven\n* Operationally Focused\n* Procedure-Aware\n* Operational Stewardship\n* Supervisory and Operational Leadership Experience\n* Cross-Industry Adaptable\n* Constructive and Build-Oriented\n\nEvidence supports:\n\n* employee supervision\n* operational oversight\n* keyholder authority\n* cash accountability\n* inventory accountability\n* customer issue resolution\n* performance monitoring\n* responsibility for operational continuity\n\nUNSUPPORTED IDENTITY CONCLUSIONS\n\nThe Master Employment Library does not provide sufficient evidence to establish:\n\n* Executive Leadership\n* Organizational Leadership\n* Multi-Site Leadership\n* Departmental Leadership\n* Sales Professional\n* Research Scientist\n\nUnsupported does not mean false.\n\nUnsupported means insufficient evidence exists within the Master Employment Library to establish the conclusion.\n\n---\n\n## IDENTITY HIERARCHY\n\nTIER 1 — CORE IDENTITY\n\nSystems Steward\n\nDefinition:\n\nA professional repeatedly responsible for understanding, maintaining, monitoring, supporting, improving, and preserving the effective operation of systems across multiple domains.\n\nTIER 2 — PRIMARY SUPPORTING PATTERNS\n\n* Observation-Driven\n* Operationally Focused\n* Procedure-Aware\n* Operational Stewardship\n\nTIER 3 — SECONDARY SUPPORTING PATTERNS\n\n* Supervisory and Operational Leadership Experience\n* Cross-Industry Adaptable\n* Constructive and Build-Oriented\n\n---\n\n## CANONICAL PROFESSIONAL IDENTITY STATEMENT\n\nThe employment history is most consistently explained by a systems steward identity.\n\nAcross retail operations, construction, facilities maintenance, customer service, valuation services, manufacturing, technical support, human services, pest management, infrastructure study, independent creative practice, and independent research, the recurring pattern is responsibility for understanding, maintaining, monitoring, supporting, improving, and preserving the effective operation of systems.\n\nThe strongest recurring identity characteristic is not attachment to a specific industry, trade, or role, but repeated engagement with operational continuity, condition assessment, procedural execution, accountability, stewardship, and intervention when systems deviate from desired conditions.\n\nThis identity is consistently expressed through observation-driven work, operational responsibility, supervisory responsibility, operational stewardship, constructive engagement, accountability for outcomes, and adherence to established procedures across multiple domains.\n\n---\n\n## AUTHORITATIVE STATUS\n\nThis artifact is complete and authorized for use as an upstream input to:\n\n* Canonical Capability Architecture (CCA)\n* Resume Generation Framework (RGF)\n\nThis artifact does not supersede the Master Employment Library.\n\nThe Master Employment Library remains the authoritative source of employment facts.\n\nCPIL Version:\n1.2\n\nStatus:\nAUTHORITATIVE\n"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "command": "context_stuff",
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "88d667ee-e579-4e65-8856-8cb7fa457bcf",
+          "message_type": "next",
+          "turn_exchange_id": "b005f654-c541-48db-b77e-3ceadef8ef41",
+          "working_turn_id": "b005f654-c541-48db-b77e-3ceadef8ef41",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "8372eeb9-f96a-4e64-8995-8f8544ce4572",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "8372eeb9-f96a-4e64-8995-8f8544ce4572",
+      "children": [
+        "70fa1813-62dc-43bd-b15d-e35abbddf1b6"
+      ]
+    },
+    "70fa1813-62dc-43bd-b15d-e35abbddf1b6": {
+      "id": "70fa1813-62dc-43bd-b15d-e35abbddf1b6",
+      "message": {
+        "id": "70fa1813-62dc-43bd-b15d-e35abbddf1b6",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781647661.8352177,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "All the files uploaded by the user have been fully loaded. You can still search connectors to find additional information."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "88d667ee-e579-4e65-8856-8cb7fa457bcf",
+          "message_type": "next",
+          "turn_exchange_id": "b005f654-c541-48db-b77e-3ceadef8ef41",
+          "working_turn_id": "b005f654-c541-48db-b77e-3ceadef8ef41",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "5643296a-97bd-472a-b142-9a867a7df27b",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "5643296a-97bd-472a-b142-9a867a7df27b",
+      "children": [
+        "7dea4f2b-d3b6-4603-b3b8-17f65e694f3c"
+      ]
+    },
+    "7dea4f2b-d3b6-4603-b3b8-17f65e694f3c": {
+      "id": "7dea4f2b-d3b6-4603-b3b8-17f65e694f3c",
+      "message": {
+        "id": "7dea4f2b-d3b6-4603-b3b8-17f65e694f3c",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647661.868856,
+        "update_time": 1781647689.125367,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "CPIL received and reviewed.\n\nThe CPIL is internally consistent with the MEL and, importantly for this application, it supports a construction-oriented resume without distortion. The strongest elements for Mohave Shadez are:\n\n- Constructive and Build-Oriented fileciteturn1file0L186-L188\n- Operational Stewardship fileciteturn1file0L170-L172\n- Supervisory and Operational Leadership Experience fileciteturn1file0L173-L183\n- Tool-Oriented Environments fileciteturn1file0L122-L125\n- Mixed Physical and Cognitive Work fileciteturn1file0L114-L117\n- Systems Steward as the core identity fileciteturn1file0L208-L216\n\nFor a company that installs awnings, pergolas, carports, sunscreens, and concrete flatwork, I would expect the eventual resume narrative to emphasize:\n\n- Construction and site work\n- Equipment operation\n- Maintenance and repair\n- Physical work environments\n- Safety and procedure adherence\n- Reliability and accountability\n- Tool usage\n- Customer interaction\n- Supervisory experience where relevant\n\nI would de-emphasize the abstract \"systems steward\" language on the final resume and translate it into practical employer-facing language. The CPIL still serves as the authoritative source for why those experiences belong together.\n\nCurrent status:\n\n- MEL ✓\n- CPIL ✓\n- CCA ⬜\n- RGF ⬜\n\nSend the CCA next. Once I have the CCA and RGF, I'll build the resume from the full artifact chain rather than jumping ahead."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [
+            {
+              "matched_text": "fileciteturn1file0L",
+              "prefix": null,
+              "start_idx": 259,
+              "end_idx": 281,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn1file0L170",
+              "prefix": null,
+              "start_idx": 316,
+              "end_idx": 341,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn1file0L173-L183",
+              "prefix": null,
+              "start_idx": 399,
+              "end_idx": 429,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn1file0L122-L125\n- Mixed Physical and",
+              "prefix": null,
+              "start_idx": 459,
+              "end_idx": 510,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn1file0L114-L117\n- Systems Steward as the",
+              "prefix": null,
+              "start_idx": 526,
+              "end_idx": 581,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn1file0L208-L216\n\nFor a company that installs awnings, pergolas, carports, sunscreens, and concrete flatwork, I would expect the eventual resume narrative to emphasize:\n\n- Construction and site work\n- Equipment operation\n- Maintenance and repair\n- Physical work environments\n- Safety and procedure adherence\n- Reliability and accountability\n- Tool usage\n- Customer interaction\n- Supervisory experience where relevant\n\nI would de-emphasize the abstract \"systems steward\" language on the final resume and translate it into practical employer-facing language. The CPIL still serves as the authoritative source for why those experiences belong together.\n\nCurrent status:\n\n- MEL ✓\n- CPIL ✓\n- CCA ⬜\n- RGF ⬜\n\nSend the CCA next. Once I have the CCA and RGF, I'll build the resume from the full artifact chain rather than jumping ahead.",
+              "prefix": null,
+              "start_idx": 596,
+              "end_idx": 1437,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            }
+          ],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "88d667ee-e579-4e65-8856-8cb7fa457bcf",
+          "message_type": "next",
+          "turn_exchange_id": "b005f654-c541-48db-b77e-3ceadef8ef41",
+          "working_turn_id": "b005f654-c541-48db-b77e-3ceadef8ef41",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "92d72c0d-e666-4dc3-b6be-c85751f42975",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "70fa1813-62dc-43bd-b15d-e35abbddf1b6",
+      "children": [
+        "aaf94e82-8cc0-407f-b280-8826a27aa5bb"
+      ]
+    },
+    "aaf94e82-8cc0-407f-b280-8826a27aa5bb": {
+      "id": "aaf94e82-8cc0-407f-b280-8826a27aa5bb",
+      "message": {
+        "id": "aaf94e82-8cc0-407f-b280-8826a27aa5bb",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647687.781,
+        "update_time": 1781647691.791653,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "CANONICAL CAPABILITY ARCHITECTURE (CCA)\nAUTHORITATIVE VERSION 1.1\n\nPROJECT NAME:\nProfessional Artifact Architecture\n\nARTIFACT NAME:\nCanonical Capability Architecture (CCA)\n\nARTIFACT STATUS:\nAUTHORITATIVE\n\nSOURCE AUTHORITY:\nCanonical Professional Identity Layer (CPIL)\n\nPURPOSE:\n\nThe Canonical Capability Architecture exists to identify the recurring capabilities demonstrated throughout the employment history and supplemental experience represented by the Canonical Professional Identity Layer.\n\nThe CCA is a capability interpretation artifact.\n\nThe CCA is not:\n\n* a resume\n* a job application\n* a skills inventory\n* a competency model\n* a hiring narrative\n* a career objective\n\nThe CCA exists solely to answer the question:\n\n\"What recurring capabilities are consistently demonstrated across the professional identity?\"\n\n---\n\n## EVIDENCE BASIS\n\nAll conclusions contained within this artifact are derived from the Canonical Professional Identity Layer.\n\nCapabilities represent recurring demonstrated patterns.\n\nCapabilities are not job qualifications.\n\nCapabilities are not claims of expertise.\n\nCapabilities describe recurring demonstrated functional behaviors that appear across multiple domains.\n\n---\n\n# PRIMARY CAPABILITY DOMAINS\n\n## 1. Systems Stewardship\n\n### Description\n\nAbility to maintain, support, preserve, monitor, and improve the effective operation of systems across diverse environments.\n\n### Recurring Expressions\n\n* Maintaining operational continuity\n* Supporting system effectiveness\n* Preserving desired operating conditions\n* Managing ongoing operational requirements\n* Sustaining functionality across changing conditions\n\n### Demonstrated Across\n\n* Retail operations\n* Facilities maintenance\n* Construction environments\n* Manufacturing environments\n* Medical manufacturing\n* Human services\n* Pest management\n* Technical support\n* Infrastructure research\n* AI governance activities\n\n---\n\n## 2. Observation and Assessment\n\n### Description\n\nAbility to evaluate conditions, gather information, identify relevant factors, and establish situational understanding prior to intervention.\n\n### Recurring Expressions\n\n* Inspection\n* Monitoring\n* Assessment\n* Information gathering\n* Situational evaluation\n* Diagnostic observation\n\n### Operational Pattern\n\nObserve → Evaluate → Act\n\n### Demonstrated Across\n\n* Manufacturing inspection\n* Equipment evaluation\n* Property valuation\n* Behavioral observation\n* Technical troubleshooting\n* Infrastructure analysis\n* Governance research\n\n---\n\n## 3. Deviation Detection and Resolution\n\n### Description\n\nAbility to identify meaningful differences between expected and observed conditions and initiate appropriate corrective action.\n\n### Recurring Expressions\n\n* Quality inspection\n* Calibration verification\n* Problem identification\n* Troubleshooting\n* Failure analysis\n* Behavioral intervention\n* Governance review\n\n### Core Pattern\n\nExpected State → Observed State → Variance Detection → Response\n\n### Demonstrated Across\n\n* Manufacturing\n* Medical manufacturing\n* Technical support\n* Pest management\n* Human services\n* Infrastructure analysis\n* AI governance activities\n\n---\n\n## 4. Operational Accountability and Frontline Supervision\n\n### Description\n\nAbility to maintain accountability for operational outcomes, oversee activities performed by others, safeguard assets and resources, maintain procedural compliance, and support continuity of daily operations within established organizational frameworks.\n\n### Recurring Expressions\n\n* Employee supervision\n* Operational oversight\n* Opening and closing responsibility\n* Keyholder authority\n* Cash accountability\n* Inventory accountability\n* Customer issue resolution\n* Performance monitoring\n* Operational readiness\n\n### Capability Components\n\n#### Operational Oversight\n\nAbility to monitor ongoing activities, maintain awareness of operational status, identify emerging issues, and support continuity of operations.\n\n#### Personnel Coordination\n\nAbility to direct, supervise, support, and coordinate activities performed by employees, coworkers, participants, or team members within established operational requirements.\n\n#### Accountability Management\n\nAbility to maintain responsibility for assets, inventory, equipment, documentation, cash-handling processes, security requirements, and operational controls.\n\n#### Keyholder Responsibility\n\nAbility to operate within delegated authority structures involving facility access, opening and closing procedures, operational readiness, and procedural compliance.\n\n#### Customer and Stakeholder Resolution\n\nAbility to address operational concerns, customer issues, participant needs, and service disruptions while maintaining organizational requirements.\n\n#### Performance Monitoring\n\nAbility to review operational indicators, compare current conditions to expected conditions, and identify areas requiring intervention.\n\n#### Operational Readiness\n\nAbility to prepare facilities, equipment, inventory, personnel, materials, and supporting resources required for ongoing operations.\n\n### Demonstrated Across\n\n* Retail operations\n* Human services environments\n* Manufacturing environments\n* Customer service environments\n* Technical support environments\n\n---\n\n## 5. Structured Execution and Procedural Compliance\n\n### Description\n\nAbility to operate effectively within established procedures, standards, regulations, support plans, quality systems, policies, and operational frameworks.\n\n### Recurring Expressions\n\n* Following established procedures\n* Regulatory compliance\n* Documentation adherence\n* Process execution\n* Standardized workflow participation\n* Quality-system participation\n\n### Demonstrated Across\n\n* Manufacturing\n* Medical manufacturing\n* Human services\n* Pest management\n* Property valuation\n* Technical support\n* Retail operations\n\n---\n\n## 6. Constructive System Development\n\n### Description\n\nAbility to create, assemble, configure, modify, improve, repair, organize, or maintain functional outcomes through structured engagement with systems, tools, materials, information, or processes.\n\n### Recurring Expressions\n\n* Construction\n* Assembly\n* Configuration\n* Maintenance\n* Improvement\n* Troubleshooting\n* Creative development\n* Systems design\n\n### Demonstrated Across\n\n* Construction environments\n* Maintenance environments\n* Manufacturing environments\n* Technical support\n* Creative practice\n* Infrastructure research\n* AI system development\n\n---\n\n# SECONDARY CAPABILITY DOMAINS\n\n## Cross-Domain Adaptation\n\nAbility to transfer functional capability across multiple industries, environments, operational frameworks, and problem domains while preserving effectiveness.\n\n---\n\n## Tool Utilization\n\nAbility to effectively employ physical tools, technical tools, equipment, software systems, documentation systems, creative tools, and specialized operational resources.\n\n---\n\n## Operational Support\n\nAbility to contribute to successful operation of broader systems through maintenance, monitoring, assistance, coordination, readiness activities, and continuity preservation.\n\n---\n\n## Pattern Recognition\n\nAbility to identify recurring structures, relationships, trends, deviations, and meaningful signals across varied operational environments.\n\n---\n\n## Systems Context Thinking\n\nAbility to understand relationships between components, processes, stakeholders, constraints, and outcomes operating within larger systems.\n\n---\n\n# CAPABILITY HIERARCHY\n\n## TIER 1 — FOUNDATIONAL CAPABILITY\n\nSystems Stewardship\n\nPrimary capability explaining recurring behavior across all domains.\n\n---\n\n## TIER 2 — PRIMARY SUPPORTING CAPABILITIES\n\n* Observation and Assessment\n* Deviation Detection and Resolution\n* Operational Accountability and Frontline Supervision\n* Structured Execution and Procedural Compliance\n* Constructive System Development\n\n---\n\n## TIER 3 — SECONDARY SUPPORTING CAPABILITIES\n\n* Cross-Domain Adaptation\n* Tool Utilization\n* Operational Support\n* Pattern Recognition\n* Systems Context Thinking\n\n---\n\n# ARCHITECTURAL CONCLUSION\n\nThe strongest recurring capability pattern is not industry-specific expertise.\n\nThe strongest recurring capability pattern is the ability to understand, support, maintain, monitor, supervise, improve, and preserve the effective operation of systems.\n\nAcross multiple industries and environments, recurring evidence demonstrates a professional orientation toward:\n\n* condition assessment\n* operational continuity\n* accountability\n* supervision\n* procedural execution\n* deviation detection\n* structured problem solving\n* system improvement\n* constructive engagement\n\nOperational supervision and accountability emerge as recurring capability patterns that complement, but do not replace, the broader systems stewardship architecture.\n\nThe capability architecture is therefore most accurately explained by a systems stewardship model supported by observation, accountability, procedural execution, supervision, deviation detection, and constructive system engagement.\n\n---\n\n## AUTHORITATIVE STATUS\n\nThis artifact is complete and authorized for use as an upstream input to:\n\n* Resume Generation Framework (RGF)\n\nCCA Version:\n1.1\n\nStatus:\nAUTHORITATIVE"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "78095782-de81-44a2-82d5-f02337c9b627",
+          "message_source": null,
+          "turn_exchange_id": "708fc8f4-3112-4fa6-9a45-ba1a8372fe2c",
+          "working_turn_id": "708fc8f4-3112-4fa6-9a45-ba1a8372fe2c",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "7dea4f2b-d3b6-4603-b3b8-17f65e694f3c",
+      "children": [
+        "7db9b84a-edaf-4d4f-9a9a-bd7e5c8877ee"
+      ]
+    },
+    "7db9b84a-edaf-4d4f-9a9a-bd7e5c8877ee": {
+      "id": "7db9b84a-edaf-4d4f-9a9a-bd7e5c8877ee",
+      "message": {
+        "id": "7db9b84a-edaf-4d4f-9a9a-bd7e5c8877ee",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647688.112176,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "CCA received and reviewed.\n\nThe CCA reinforces what I was already seeing from the MEL and CPIL:\n\nFor Mohave Shadez, the most relevant capability domains are:\n\n1. **Constructive System Development**\n   - Construction\n   - Assembly\n   - Maintenance\n   - Repair\n   - Tool utilization\n   - Physical project execution\n\n2. **Operational Accountability and Frontline Supervision**\n   - Assistant Manager experience\n   - Keyholder responsibility\n   - Operational readiness\n   - Accountability\n\n3. **Structured Execution and Procedural Compliance**\n   - Following procedures\n   - Safety awareness\n   - Quality standards\n   - Consistent execution\n\n4. **Tool Utilization**\n   - Heavy equipment\n   - Grounds equipment\n   - Manufacturing equipment\n   - Maintenance tools\n   - Pest control equipment\n\n5. **Cross-Domain Adaptation**\n   - Construction\n   - Maintenance\n   - Manufacturing\n   - Field service\n   - Customer-facing work\n\nWhat I am *not* seeing is a need to emphasize:\n- AI governance\n- Research methodology\n- Systems theory\n- Infrastructure analysis\n\nThose capabilities exist, but they are not what Mohave Shadez is likely hiring for.\n\nCurrent artifact status:\n\n- MEL ✓\n- CPIL ✓\n- CCA ✓\n- RGF ⬜\n\nSend the RGF.\n\nOnce I have the RGF, I'll generate the actual resume and make sure it aligns with the artifact architecture rather than simply cherry-picking jobs."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "78095782-de81-44a2-82d5-f02337c9b627",
+          "message_type": "next",
+          "turn_exchange_id": "708fc8f4-3112-4fa6-9a45-ba1a8372fe2c",
+          "working_turn_id": "708fc8f4-3112-4fa6-9a45-ba1a8372fe2c",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "77858cf8-3999-4b22-96cd-57e490484501",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "aaf94e82-8cc0-407f-b280-8826a27aa5bb",
+      "children": [
+        "08967ff9-a14f-473c-a354-9ac12e133614"
+      ]
+    },
+    "08967ff9-a14f-473c-a354-9ac12e133614": {
+      "id": "08967ff9-a14f-473c-a354-9ac12e133614",
+      "message": {
+        "id": "08967ff9-a14f-473c-a354-9ac12e133614",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647706.154,
+        "update_time": 1781647715.776085,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "attachments": [
+            {
+              "id": "file_0000000089ac71f895a8ef4d6c5a6bdc",
+              "size": 12775,
+              "name": "Pasted markdown.md",
+              "source": "local",
+              "non_library_my_files_injest_upload": true,
+              "is_big_paste": true
+            }
+          ],
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "f1202686-286a-40d8-ad56-12ebe75f46e8",
+          "message_source": null,
+          "turn_exchange_id": "eb8e8494-0d1a-4310-aee3-36ab6ec0fc95",
+          "working_turn_id": "eb8e8494-0d1a-4310-aee3-36ab6ec0fc95",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "7db9b84a-edaf-4d4f-9a9a-bd7e5c8877ee",
+      "children": [
+        "9990b8e0-10b9-460e-94a6-922cdc864acd"
+      ]
+    },
+    "9990b8e0-10b9-460e-94a6-922cdc864acd": {
+      "id": "9990b8e0-10b9-460e-94a6-922cdc864acd",
+      "message": {
+        "id": "9990b8e0-10b9-460e-94a6-922cdc864acd",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781647706.4237542,
+        "update_time": null,
+        "content": {
+          "content_type": "tether_browsing_display",
+          "result": "",
+          "summary": "",
+          "assets": null,
+          "tether_id": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0,
+        "metadata": {
+          "command": "spinner",
+          "status": "running",
+          "request_id": "f1202686-286a-40d8-ad56-12ebe75f46e8",
+          "message_type": "next",
+          "turn_exchange_id": "eb8e8494-0d1a-4310-aee3-36ab6ec0fc95",
+          "working_turn_id": "eb8e8494-0d1a-4310-aee3-36ab6ec0fc95",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "bb904480-bf11-4304-a8b8-dabe92e1cecb",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "08967ff9-a14f-473c-a354-9ac12e133614",
+      "children": [
+        "80068228-28aa-4e16-85e2-5ced6e6873f0"
+      ]
+    },
+    "80068228-28aa-4e16-85e2-5ced6e6873f0": {
+      "id": "80068228-28aa-4e16-85e2-5ced6e6873f0",
+      "message": {
+        "id": "80068228-28aa-4e16-85e2-5ced6e6873f0",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781647706.7846253,
+        "update_time": null,
+        "content": {
+          "content_type": "multimodal_text",
+          "parts": [
+            "Make sure to include fileciteturn2file0 in your response to cite this file, or to surface it as a link.",
+            "# RESUME GENERATION FRAMEWORK (RGF)\n\nAUTHORITATIVE VERSION 1.2\n\nPROJECT NAME:\nProfessional Artifact Architecture\n\nARTIFACT NAME:\nResume Generation Framework (RGF)\n\nARTIFACT STATUS:\nAUTHORITATIVE\n\nSOURCE AUTHORITIES:\n\n* Master Employment Library (MEL)\n* Canonical Professional Identity Layer (CPIL)\n* Canonical Capability Architecture (CCA)\n\nPURPOSE:\n\nThe Resume Generation Framework exists to define how resumes are generated from authoritative professional artifacts while preserving evidence traceability, identity consistency, capability integrity, and governance compliance.\n\nRGF is a resume-generation methodology.\n\nRGF is not:\n\n* a resume\n* a hiring strategy\n* a professional identity artifact\n* a capability architecture\n* a factual employment record\n* an optimization framework\n\nRGF exists solely to answer the question:\n\n> \"How are resumes generated from authoritative professional artifacts?\"\n\n---\n\n# PHASE 1 — RESUME GENERATION PRINCIPLES\n\n## Purpose\n\nResume generation is a derivative activity.\n\nResumes exist to present selected evidence from authoritative artifacts in a format appropriate for a specific opportunity.\n\nResume generation may alter presentation.\n\nResume generation may not alter professional reality.\n\n---\n\n## Core Principles\n\n### Evidence Integrity\n\nAll resume content must remain supported by MEL.\n\n### Identity Integrity\n\nAll identity representation must remain supported by CPIL.\n\n### Capability Integrity\n\nAll capability representation must remain supported by CCA.\n\n### Traceability\n\nAll resume content must remain traceable through the authority chain.\n\n### Opportunity Relevance\n\nResume emphasis may change according to target opportunity.\n\n### Inflation Control\n\nResume generation may not create unsupported identities, capabilities, accomplishments, qualifications, or expertise claims.\n\n---\n\n# PHASE 2 — ARTIFACT INPUT REQUIREMENTS\n\n## Required Inputs\n\n### MEL\n\nAuthoritative factual employment evidence.\n\n### CPIL\n\nAuthoritative identity interpretation.\n\n### CCA\n\nAuthoritative capability interpretation.\n\n---\n\n## Authority Hierarchy\n\nMEL\n↓\nCPIL\n↓\nCCA\n↓\nRGF\n↓\nResume\n\nAuthority flows downward only.\n\nReverse authority flow is prohibited.\n\nResume content may never become authoritative.\n\n---\n\n# PHASE 3 — SOURCE-TO-RESUME MAPPING RULES\n\n## Purpose\n\nPhase 3 defines how authoritative source artifacts are translated into resume-ready material.\n\n### 3.1 Authority Order\n\n1. MEL supplies factual evidence.\n2. CPIL supplies identity interpretation.\n3. CCA supplies capability interpretation.\n4. RGF supplies generation methodology.\n5. Resumes present derivative content.\n\nNo resume may override higher-authority artifacts.\n\n---\n\n### 3.2 MEL Mapping\n\nPermitted MEL-derived material includes:\n\n* employment history\n* responsibilities\n* environments\n* tools\n* procedures\n* operational responsibilities\n* accountability responsibilities\n* supervisory activities\n* constructive activities\n\nMEL evidence may be condensed or reordered.\n\nMEL evidence may not be inflated.\n\n---\n\n### 3.3 CPIL Mapping\n\nCPIL may inform:\n\n* professional summaries\n* positioning language\n* evidence emphasis\n* resume focus\n\nPermitted CPIL themes include:\n\n* systems-oriented work\n* operational stewardship\n* constructive engagement\n* build-and-maintain activity\n* tool-oriented work\n* frontline operational leadership\n* accountable work environments\n\nCPIL does not authorize unsupported professional identities.\n\n---\n\n### 3.4 CCA Mapping\n\nCCA capability conclusions may influence emphasis.\n\nCapability conclusions do not become mandatory resume structure.\n\nPermitted capability themes include:\n\n* Systems Stewardship\n* Observation and Assessment\n* Deviation Detection and Resolution\n* Operational Accountability and Frontline Supervision\n* Structured Execution and Procedural Compliance\n* Constructive System Development\n* Cross-Domain Adaptation\n* Tool Utilization\n* Operational Support\n* Pattern Recognition\n* Systems Context Thinking\n\nResumes remain opportunity-oriented rather than capability-domain-oriented.\n\n---\n\n### 3.5 Evidence Elevation Rule\n\nEvidence may be elevated only when:\n\n1. Present in MEL.\n2. Supported by CPIL.\n3. Supported by CCA.\n4. Relevant to target opportunity.\n5. Accurately represented.\n\nEvidence may not be elevated solely for hiring attractiveness.\n\n---\n\n### 3.6 Supervisory and Accountability Mapping\n\nSupervisory and accountability evidence may be represented when relevant.\n\nExamples:\n\n* employee supervision\n* keyholder responsibility\n* inventory accountability\n* cash accountability\n* operational readiness\n* issue resolution\n* operational oversight\n\nThis evidence may not be inflated into unsupported management identities.\n\n---\n\n### 3.7 Constructive Evidence Mapping\n\nConstructive and build-oriented evidence may support:\n\n* practical problem solving\n* constructive system development\n* tool utilization\n* build-and-maintain activity\n* systems context thinking\n\nThis evidence may not be inflated into unsupported specialist identities.\n\n---\n\n### 3.8 Systems Stewardship Mapping\n\nSystems Stewardship should normally be expressed through evidence rather than abstract claims.\n\nPreferred expression:\n\n* maintaining continuity\n* supporting readiness\n* identifying issues\n* preserving function\n* supporting reliable operations\n\n---\n\n### 3.9 Target-Relevance Filter\n\nEvidence selection must consider:\n\n* relevance\n* clarity\n* representativeness\n* opportunity alignment\n\nEvidence may be omitted for focus.\n\nEvidence may not be altered.\n\n---\n\n### 3.10 Mapping Prohibitions\n\nProhibited mappings include:\n\n* duty → accomplishment\n* responsibility → achievement\n* capability → expertise claim\n* supervision → management identity\n* constructive activity → engineering identity\n\n---\n\n# PHASE 4 — RESUME ASSEMBLY METHODOLOGY\n\n## Purpose\n\nPhase 4 defines how resume content is assembled.\n\n---\n\n### 4.1 Assembly Sequence\n\n1. Identify target opportunity.\n2. Select relevant MEL evidence.\n3. Select relevant CPIL themes.\n4. Select relevant CCA themes.\n5. Construct narrative.\n6. Validate.\n\n---\n\n### 4.2 Construction Hierarchy\n\nEvidence\n↓\nIdentity\n↓\nCapability\n↓\nPresentation\n\nEvidence remains primary.\n\n---\n\n### 4.3 Professional Summary Construction\n\nProfessional summaries may emphasize:\n\n* systems orientation\n* operational stewardship\n* accountability\n* constructive engagement\n* build-and-maintain activity\n* practical problem solving\n* frontline responsibility\n\nSummaries should reflect recurring patterns rather than isolated experiences.\n\n---\n\n### 4.4 Identity Selection Rule\n\nProfessional summaries shall be constructed from the most representative combination of CPIL identity patterns relevant to the target opportunity.\n\nNo single identity pattern shall automatically dominate summary construction solely because it exists within CPIL.\n\n---\n\n### 4.5 Operational Accountability Representation\n\nOperational accountability may be represented through:\n\n* readiness responsibility\n* inventory accountability\n* cash accountability\n* procedural accountability\n* operational oversight\n\nAccountability does not automatically imply management authority.\n\n---\n\n### 4.6 Frontline Supervision Representation\n\nFrontline supervision may be represented when supported by MEL evidence.\n\nFrontline supervision and formal management shall remain distinct unless authoritative evidence supports both.\n\n---\n\n### 4.7 Constructive Representation\n\nConstructive evidence may support representation of:\n\n* building\n* maintaining\n* configuring\n* adapting\n* improving\n\nConstructive evidence shall not create unsupported specialist identities.\n\n---\n\n### 4.8 Capability Representation Rule\n\nCCA conclusions should influence presentation.\n\nCCA conclusions should not be copied directly into resumes.\n\nCapabilities should be translated into evidence-supported professional language.\n\n---\n\n### 4.9 Experience Assembly\n\nExperience sections remain primarily MEL-derived.\n\nCPIL and CCA influence emphasis.\n\nMEL remains the factual source.\n\n---\n\n### 4.10 Inflation Controls\n\nResume assembly shall not create:\n\n* management identities\n* leadership identities\n* specialist identities\n* expertise claims\n\nunless supported by authoritative evidence.\n\n---\n\n# PHASE 5 — RESUME TAILORING METHODOLOGY\n\n## Purpose\n\nTailoring changes emphasis.\n\nTailoring does not change authority.\n\n---\n\n### 5.1 Tailoring Objective\n\nTailoring answers:\n\n> \"Which supported evidence is most relevant?\"\n\nTailoring does not answer:\n\n> \"What makes the applicant appear most impressive?\"\n\n---\n\n### 5.2 Evidence Prioritization Framework\n\nEvidence may be:\n\n* Elevated\n* Standard\n* Condensed\n* Omitted\n\nAuthority remains unchanged.\n\n---\n\n### 5.3 Identity Prioritization\n\nIdentity themes may be emphasized according to opportunity relevance.\n\nExamples:\n\n* operational stewardship\n* accountability\n* frontline responsibility\n* constructive engagement\n\n---\n\n### 5.4 Capability Prioritization\n\nCapabilities may be emphasized according to relevance.\n\nCapability emphasis does not create specialization.\n\n---\n\n### 5.5 Supervisory Evidence Prioritization\n\nSupervisory evidence may be elevated for:\n\n* assistant manager\n* supervisor\n* lead worker\n* team lead\n* operations coordinator\n\nSupervisory evidence shall not automatically dominate resume construction.\n\n---\n\n### 5.6 Accountability Prioritization\n\nAccountability evidence may be elevated when operational responsibility is relevant.\n\n---\n\n### 5.7 Constructive Prioritization\n\nConstructive evidence may be elevated for:\n\n* maintenance\n* repair\n* assembly\n* installation\n* configuration\n* technical operations\n\n---\n\n### 5.8 Opportunity Alignment Rule\n\nDifferent opportunities may legitimately emphasize different evidence.\n\nThe same professional history may generate multiple valid resumes.\n\n---\n\n### 5.9 Anti-Inflation Controls\n\nTailoring shall not create:\n\n* unsupported management identities\n* unsupported leadership identities\n* unsupported specialist identities\n* unsupported expertise claims\n\n---\n\n### 5.10 Traceability Requirement\n\nAll elevated themes must remain traceable through:\n\nMEL\n↓\nCPIL\n↓\nCCA\n\n---\n\n# PHASE 6 — VALIDATION REQUIREMENTS\n\nEvery generated resume must satisfy:\n\n### Evidence Validation\n\nSupported by MEL.\n\n### Identity Validation\n\nSupported by CPIL.\n\n### Capability Validation\n\nSupported by CCA.\n\n### Traceability Validation\n\nTraceable through the authority chain.\n\n### Inflation Validation\n\nNo unsupported expansion of authority.\n\n---\n\n# PHASE 7 — RESUME VARIANT FRAMEWORK\n\n## Purpose\n\nResume variants are opportunity-oriented derivative artifacts.\n\nVariants may differ in emphasis.\n\nVariants may not differ in professional reality.\n\n---\n\n### Approved Variant Types\n\n#### General Employment Variant\n\nBroad applicability.\n\n#### Operations Variant\n\nEmphasizes:\n\n* operational stewardship\n* continuity\n* accountability\n* readiness\n\n#### Supervisory Operations Variant\n\nEmphasizes:\n\n* frontline supervision\n* accountability\n* operational oversight\n\nWithout creating management identity inflation.\n\n#### Manufacturing Variant\n\nEmphasizes:\n\n* procedural execution\n* operational continuity\n* quality awareness\n* issue resolution\n\n#### Technical Support Variant\n\nEmphasizes:\n\n* observation\n* troubleshooting\n* assessment\n* issue resolution\n\n#### Constructive Systems Variant\n\nEmphasizes:\n\n* build-and-maintain activity\n* constructive engagement\n* tool utilization\n* practical system improvement\n\nWithout creating specialist inflation.\n\n#### Customer and Stakeholder Support Variant\n\nEmphasizes:\n\n* customer interaction\n* issue resolution\n* communication\n* accountability\n\n---\n\n### Variant Generation Rule\n\nA variant may be generated only when:\n\n1. Relevant opportunity exists.\n2. Supporting evidence exists.\n3. Supporting identity exists.\n4. Supporting capability exists.\n5. Traceability is maintained.\n\n---\n\n### Variant Consistency Rule\n\nAll variants must remain recognizably derived from the same professional history.\n\n---\n\n# PHASE 8 — GOVERNANCE RULES\n\n## Immutable Rules\n\nThe following are prohibited:\n\n* Modifying MEL facts.\n* Modifying CPIL conclusions.\n* Modifying CCA conclusions.\n* Inventing experience.\n* Inventing accomplishments.\n* Inventing certifications.\n* Inventing capabilities.\n* Identity inflation.\n* Capability inflation.\n* Specialization inflation.\n* Resume-to-resume generation.\n* Reverse authority flow.\n\n---\n\n## Governance Conclusion\n\nRGF 1.2 establishes a controlled methodology for generating resumes from authoritative professional artifacts.\n\nThe framework preserves:\n\n* evidence integrity\n* identity integrity\n* capability integrity\n* traceability\n* authority hierarchy\n\nwhile allowing opportunity-specific tailoring through controlled evidence prioritization and variant generation.\n\nGenerated resumes remain derivative artifacts and never become authoritative sources.\n"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "command": "context_stuff",
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "f1202686-286a-40d8-ad56-12ebe75f46e8",
+          "message_type": "next",
+          "turn_exchange_id": "eb8e8494-0d1a-4310-aee3-36ab6ec0fc95",
+          "working_turn_id": "eb8e8494-0d1a-4310-aee3-36ab6ec0fc95",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "9990b8e0-10b9-460e-94a6-922cdc864acd",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "9990b8e0-10b9-460e-94a6-922cdc864acd",
+      "children": [
+        "bbdfccf4-3c55-443d-bd71-634dfd8a2a9c"
+      ]
+    },
+    "bbdfccf4-3c55-443d-bd71-634dfd8a2a9c": {
+      "id": "bbdfccf4-3c55-443d-bd71-634dfd8a2a9c",
+      "message": {
+        "id": "bbdfccf4-3c55-443d-bd71-634dfd8a2a9c",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781647706.789836,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "All the files uploaded by the user have been fully loaded. You can still search connectors to find additional information."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "f1202686-286a-40d8-ad56-12ebe75f46e8",
+          "message_type": "next",
+          "turn_exchange_id": "eb8e8494-0d1a-4310-aee3-36ab6ec0fc95",
+          "working_turn_id": "eb8e8494-0d1a-4310-aee3-36ab6ec0fc95",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "80068228-28aa-4e16-85e2-5ced6e6873f0",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "80068228-28aa-4e16-85e2-5ced6e6873f0",
+      "children": [
+        "456e101d-3302-43fb-bf23-44c3f8a82bc2"
+      ]
+    },
+    "456e101d-3302-43fb-bf23-44c3f8a82bc2": {
+      "id": "456e101d-3302-43fb-bf23-44c3f8a82bc2",
+      "message": {
+        "id": "456e101d-3302-43fb-bf23-44c3f8a82bc2",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647706.82622,
+        "update_time": 1781647752.545555,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "All four authoritative artifacts are now present.\n\n- MEL ✓ fileciteturn0file0L1-L110\n- CPIL ✓ fileciteturn1file0L208-L239\n- CCA ✓\n- RGF ✓ fileciteturn2file0L263-L282\n\nApplying the RGF, this opportunity most closely aligns with:\n\n- Constructive Systems Variant fileciteturn2file0L451-L458\n- Operations Variant fileciteturn2file0L426-L431\n- Selected Supervisory Operations evidence where relevant fileciteturn2file0L432-L437\n\nThe resulting resume should emphasize construction, installation, maintenance, tool use, accountability, outdoor work, and operational reliability.\n\n:::writing{variant=\"document\" id=\"48271\"}\nBLAINE SMITH\n\nPROFESSIONAL SUMMARY\n\nConstruction-oriented and operations-focused professional with experience in heavy equipment operation, site preparation, maintenance, groundskeeping, manufacturing operations, field service, customer support, and frontline operational accountability. Demonstrated history of working in procedure-driven environments requiring safety awareness, equipment operation, problem identification, physical labor, and reliable execution of daily responsibilities. Experienced working both independently and as part of a team while supporting operational continuity and maintaining readiness across construction, maintenance, manufacturing, and service environments.\n\nCORE QUALIFICATIONS\n\n• Construction site preparation\n• Heavy equipment operation\n• Material handling\n• Maintenance and repair support\n• Grounds maintenance\n• Tool and equipment utilization\n• Inventory and operational accountability\n• Safety-conscious work practices\n• Customer service and communication\n• Outdoor work environments\n• Team collaboration\n• Supervisory support experience\n\nPROFESSIONAL EXPERIENCE\n\nSALT LAKE GENERAL CONTRACTING\nHeavy Equipment Operator | July 2007 – June 2008\n\n• Operated scrapers, skid steers, loaders, and compactors on commercial construction projects.\n• Performed site preparation activities including grading, material movement, and lot preparation.\n• Conducted equipment inspections and reported operational or safety concerns.\n• Supported construction operations in active job-site environments.\n\nPATRIOT ENVIRONMENTAL SERVICES\nPest Control Technician | January 2023 – November 2023\n\n• Performed inspections and service activities across residential properties.\n• Identified site conditions requiring corrective action and applied approved treatments.\n• Maintained required documentation and regulatory compliance.\n• Managed daily service routes while working independently in outdoor environments.\n\nMOHAVE FARMS\nAgricultural Pest Control Technician | July 2024 – December 2024\n\n• Monitored crop conditions and evaluated environmental factors affecting production.\n• Mixed, prepared, and applied treatments according to established procedures.\n• Maintained compliance with operational and regulatory requirements.\n• Performed field-based work in outdoor agricultural environments.\n\nVALUE PLACE\nMaintenance Technician | November 2008 – March 2009\n\n• Performed routine maintenance, inspections, and minor repairs.\n• Identified and addressed safety concerns throughout the property.\n• Maintained grounds and facility readiness.\n• Supported daily operational needs of the hotel property.\n\nUNIVERSITY OF UTAH\nGardener | May 2010 – November 2010\n\n• Maintained landscaped grounds and campus facilities.\n• Operated groundskeeping equipment including blowers and weed eaters.\n• Performed mowing, debris removal, fertilization, and snow removal.\n• Maintained equipment and supplies used in daily operations.\n\nKB TOYS\nAssistant Manager | Approximately 1998 – 2000\n\n• Assisted with daily retail operations and employee supervision.\n• Opened and closed the facility and maintained operational readiness.\n• Maintained inventory accountability and monitored higher-value merchandise.\n• Assisted customers and resolved service-related issues.\n• Supported cash-handling and deposit preparation procedures.\n\nADDITIONAL EXPERIENCE\n\nExperience includes manufacturing operations, machine operation, medical manufacturing, facilities support, technical support, customer service, inventory handling, freight operations, direct support services, and independent construction-oriented creative projects involving woodworking, drafting tools, and hands-on fabrication activities.\n\nEDUCATION\n\nGED\n\nCERTIFICATIONS\n\nArizona Pest Control Licensing (Previous Professional Licensing Experience)\n\nREFERENCES\n\nAvailable upon request\n:::\n\nThis version is intentionally built for a local construction/installations employer. It keeps faith with the MEL, follows the CPIL and CCA, and complies with the anti-inflation requirements of the RGF while highlighting the experiences most relevant to awnings, pergolas, carports, sunscreens, and concrete-related work."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [
+            {
+              "start_ix": 59,
+              "end_ix": 88,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted text.txt",
+                "id": "file_0000000097f871f89c1d2f2d1ec7b62e",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 0,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 20,
+                  "cited_message_id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+                  "search_result_idx": null,
+                  "line_range": [
+                    1,
+                    110
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 98,
+              "end_ix": 129,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted text.txt",
+                "id": "file_00000000251c71fdac0331fa30f9cc44",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 1,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 28,
+                  "cited_message_id": "5643296a-97bd-472a-b142-9a867a7df27b",
+                  "search_result_idx": null,
+                  "line_range": [
+                    208,
+                    239
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 146,
+              "end_ix": 177,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted markdown.md",
+                "id": "file_0000000089ac71f895a8ef4d6c5a6bdc",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 2,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 40,
+                  "cited_message_id": "80068228-28aa-4e16-85e2-5ced6e6873f0",
+                  "search_result_idx": null,
+                  "line_range": [
+                    263,
+                    282
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 272,
+              "end_ix": 303,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted markdown.md",
+                "id": "file_0000000089ac71f895a8ef4d6c5a6bdc",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 2,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 40,
+                  "cited_message_id": "80068228-28aa-4e16-85e2-5ced6e6873f0",
+                  "search_result_idx": null,
+                  "line_range": [
+                    451,
+                    458
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 325,
+              "end_ix": 356,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted markdown.md",
+                "id": "file_0000000089ac71f895a8ef4d6c5a6bdc",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 2,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 40,
+                  "cited_message_id": "80068228-28aa-4e16-85e2-5ced6e6873f0",
+                  "search_result_idx": null,
+                  "line_range": [
+                    426,
+                    431
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 415,
+              "end_ix": 446,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted markdown.md",
+                "id": "file_0000000089ac71f895a8ef4d6c5a6bdc",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 2,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 40,
+                  "cited_message_id": "80068228-28aa-4e16-85e2-5ced6e6873f0",
+                  "search_result_idx": null,
+                  "line_range": [
+                    432,
+                    437
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            }
+          ],
+          "content_references": [
+            {
+              "matched_text": "fileciteturn0file0L1-L110",
+              "start_idx": 59,
+              "end_idx": 88,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted text.txt",
+              "id": "file_0000000097f871f89c1d2f2d1ec7b62e",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 0,
+                "message_id": "6c85961d-68d0-4b4d-8bd1-75e02a726bee",
+                "file_index": 0,
+                "line_range_start": 1,
+                "line_range_end": 110
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "fileciteturn1file0L208-L239",
+              "start_idx": 98,
+              "end_idx": 129,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted text.txt",
+              "id": "file_00000000251c71fdac0331fa30f9cc44",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 1,
+                "message_id": "5643296a-97bd-472a-b142-9a867a7df27b",
+                "file_index": 0,
+                "line_range_start": 208,
+                "line_range_end": 239
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "fileciteturn2file0L263-L282",
+              "start_idx": 146,
+              "end_idx": 177,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted markdown.md",
+              "id": "file_0000000089ac71f895a8ef4d6c5a6bdc",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 2,
+                "message_id": "80068228-28aa-4e16-85e2-5ced6e6873f0",
+                "file_index": 0,
+                "line_range_start": 263,
+                "line_range_end": 282
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "fileciteturn2file0L451-L458",
+              "start_idx": 272,
+              "end_idx": 303,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted markdown.md",
+              "id": "file_0000000089ac71f895a8ef4d6c5a6bdc",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 2,
+                "message_id": "80068228-28aa-4e16-85e2-5ced6e6873f0",
+                "file_index": 0,
+                "line_range_start": 451,
+                "line_range_end": 458
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "fileciteturn2file0L426-L431",
+              "start_idx": 325,
+              "end_idx": 356,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted markdown.md",
+              "id": "file_0000000089ac71f895a8ef4d6c5a6bdc",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 2,
+                "message_id": "80068228-28aa-4e16-85e2-5ced6e6873f0",
+                "file_index": 0,
+                "line_range_start": 426,
+                "line_range_end": 431
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "fileciteturn2file0L432-L437",
+              "start_idx": 415,
+              "end_idx": 446,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted markdown.md",
+              "id": "file_0000000089ac71f895a8ef4d6c5a6bdc",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 2,
+                "message_id": "80068228-28aa-4e16-85e2-5ced6e6873f0",
+                "file_index": 0,
+                "line_range_start": 432,
+                "line_range_end": 437
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            }
+          ],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "f1202686-286a-40d8-ad56-12ebe75f46e8",
+          "message_type": "next",
+          "turn_exchange_id": "eb8e8494-0d1a-4310-aee3-36ab6ec0fc95",
+          "working_turn_id": "eb8e8494-0d1a-4310-aee3-36ab6ec0fc95",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "b59c2e64-7a99-4597-8f5d-d87b35e78bfa",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "bbdfccf4-3c55-443d-bd71-634dfd8a2a9c",
+      "children": [
+        "7d4daf4d-b5c8-4820-99fa-2f994948f780"
+      ]
+    },
+    "7d4daf4d-b5c8-4820-99fa-2f994948f780": {
+      "id": "7d4daf4d-b5c8-4820-99fa-2f994948f780",
+      "message": {
+        "id": "7d4daf4d-b5c8-4820-99fa-2f994948f780",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647750.954,
+        "update_time": 1781647755.556688,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "I don't need more than 3 detailed jobs and 2 condensed"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "1e2b4618-b533-4cca-b581-3704deb96394",
+          "message_source": null,
+          "turn_exchange_id": "13c0d387-dc77-439e-9158-9d779b7a2777",
+          "working_turn_id": "13c0d387-dc77-439e-9158-9d779b7a2777",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "456e101d-3302-43fb-bf23-44c3f8a82bc2",
+      "children": [
+        "3911914b-c5f8-4e46-8fac-7f9c717d710f"
+      ]
+    },
+    "3911914b-c5f8-4e46-8fac-7f9c717d710f": {
+      "id": "3911914b-c5f8-4e46-8fac-7f9c717d710f",
+      "message": {
+        "id": "3911914b-c5f8-4e46-8fac-7f9c717d710f",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647751.329857,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "I agree.\n\nFor a small local construction company, a one-page resume is usually stronger than trying to tell your entire life story.\n\nI'd use:\n\n### Detailed Experience\n1. Salt Lake General Contracting\n2. Patriot Environmental Services\n3. Value Place\n\n### Condensed Experience\n4. University of Utah\n5. KB Toys\n\nEverything else can be rolled into a brief \"Additional Experience\" section.\n\nThe logic is:\n\n**Salt Lake General Contracting**\n- Direct construction relevance\n- Equipment operation\n- Site preparation\n- Material movement\n\n**Patriot Environmental**\n- Independent field work\n- Customer interaction\n- Route responsibility\n- Working outdoors in Arizona\n\n**Value Place**\n- Maintenance\n- Repairs\n- Property upkeep\n- Problem identification\n\n**University of Utah**\n- Grounds maintenance\n- Equipment use\n- Outdoor labor\n\n**KB Toys**\n- Accountability\n- Reliability\n- Supervisory experience\n\nFor Mohave Shadez specifically, I'd actually make the summary more direct:\n\n:::writing{variant=\"document\" id=\"56384\"}\nPROFESSIONAL SUMMARY\n\nDependable construction and field-service professional with experience in heavy equipment operation, site preparation, maintenance, property upkeep, customer service, and outdoor work environments. Experienced working independently and as part of a team while maintaining safety, operational readiness, and quality standards. Comfortable using tools, equipment, and established procedures to complete physical work in construction, maintenance, and service settings.\n:::\n\nThat gives you a cleaner one-page resume with:\n\n- Summary\n- Skills\n- 3 detailed positions\n- 2 condensed positions\n- Additional Experience\n- GED\n\nwhich is about the right size for this employer. The goal here is not to demonstrate everything you've ever done. The goal is to convince a local construction company that you can show up, learn the work, use tools safely, and contribute immediately."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "1e2b4618-b533-4cca-b581-3704deb96394",
+          "message_type": "next",
+          "turn_exchange_id": "13c0d387-dc77-439e-9158-9d779b7a2777",
+          "working_turn_id": "13c0d387-dc77-439e-9158-9d779b7a2777",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "13c25707-bbd1-468a-a380-af1f1f0f5e2a",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "7d4daf4d-b5c8-4820-99fa-2f994948f780",
+      "children": [
+        "c53ae7ad-4ab5-4154-953b-8f0a4ab404e5"
+      ]
+    },
+    "c53ae7ad-4ab5-4154-953b-8f0a4ab404e5": {
+      "id": "c53ae7ad-4ab5-4154-953b-8f0a4ab404e5",
+      "message": {
+        "id": "c53ae7ad-4ab5-4154-953b-8f0a4ab404e5",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647787.42,
+        "update_time": 1781647794.599879,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "lets do another full draft"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "38ec6ce0-73b8-46fb-82e0-fa525e128c73",
+          "message_source": null,
+          "turn_exchange_id": "13530639-8be8-4fef-ba96-dd789e2754c8",
+          "working_turn_id": "13530639-8be8-4fef-ba96-dd789e2754c8",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "3911914b-c5f8-4e46-8fac-7f9c717d710f",
+      "children": [
+        "61721226-cda1-408c-aece-883098f99dbc"
+      ]
+    },
+    "61721226-cda1-408c-aece-883098f99dbc": {
+      "id": "61721226-cda1-408c-aece-883098f99dbc",
+      "message": {
+        "id": "61721226-cda1-408c-aece-883098f99dbc",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781647787.74558,
+        "update_time": 1781652119.918825,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "I would tighten it even further and make it feel more like a construction/installations resume and less like an operations resume.\n\n:::writing{variant=\"document\" id=\"71482\"}\nBLAINE SMITH\n[Phone Number]\n[Email Address]\n[City, State]\n\nPROFESSIONAL SUMMARY\n\nDependable and safety-conscious worker with experience in construction, heavy equipment operation, maintenance, groundskeeping, manufacturing, and field service environments. Proven ability to work outdoors, operate equipment, follow established procedures, identify and resolve problems, and complete physically demanding work. Recognized for reliability, accountability, and a willingness to learn new skills while supporting successful project completion and daily operations.\n\nCORE SKILLS\n\n• Construction Site Preparation\n• Heavy Equipment Operation\n• Material Handling\n• Maintenance & Repair Support\n• Tool & Equipment Operation\n• Property & Grounds Maintenance\n• Safety & Procedure Compliance\n• Inventory & Asset Accountability\n• Customer Service\n• Independent Field Work\n• Team Collaboration\n• Physical Labor\n\nPROFESSIONAL EXPERIENCE\n\nSALT LAKE GENERAL CONTRACTING\nHeavy Equipment Operator | July 2007 – June 2008\n\n• Operated scrapers, skid steers, loaders, and compactors on commercial construction projects.\n• Performed grading, material movement, and site-preparation activities for construction lots.\n• Conducted equipment inspections and reported operational or safety concerns.\n• Worked in active construction environments supporting project completion.\n\nPATRIOT ENVIRONMENTAL SERVICES\nPest Control Technician | January 2023 – November 2023\n\n• Performed inspections, treatments, and service work across residential properties.\n• Identified site conditions requiring corrective action and applied treatments according to company procedures.\n• Managed daily service routes while working independently in outdoor environments.\n• Maintained customer relationships and completed required service documentation.\n\nVALUE PLACE\nMaintenance Technician | November 2008 – March 2009\n\n• Performed routine property inspections, maintenance, and minor repairs.\n• Identified and addressed safety concerns throughout the facility.\n• Maintained exterior grounds and supported overall property readiness.\n• Assisted with room preparation and general facility upkeep.\n\nADDITIONAL RELEVANT EXPERIENCE\n\nUniversity of Utah – Gardener\n\nMaintained campus grounds, operated groundskeeping equipment, performed mowing, debris removal, snow removal, and general landscape maintenance.\n\nKB Toys – Assistant Manager\n\nSupported daily operations, supervised employees, maintained inventory accountability, performed opening and closing procedures, and assisted customers with product and service needs.\n\nADDITIONAL BACKGROUND\n\nAdditional experience includes manufacturing operations, machine operation, warehouse and freight handling, technical support, customer service, direct support services, and agricultural field operations. Experience working with a variety of tools, equipment, procedures, and operational environments requiring reliability, accountability, and attention to detail.\n\nEDUCATION\n\nGED\n\nREFERENCES\n\nAvailable Upon Request\n:::\n\nMy main reason for this version is that a pergola/carport/awning installer is probably going to spend about 15–30 seconds on the first pass.\n\nThey will immediately see:\n\n- Construction\n- Equipment\n- Maintenance\n- Outdoor work\n- Physical labor\n- Reliability\n\nand they won't have to dig through manufacturing, AI research, customer service, healthcare, or other experiences to find those signals."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "38ec6ce0-73b8-46fb-82e0-fa525e128c73",
+          "message_type": "next",
+          "turn_exchange_id": "13530639-8be8-4fef-ba96-dd789e2754c8",
+          "working_turn_id": "13530639-8be8-4fef-ba96-dd789e2754c8",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "b049e143-f9fd-4333-83b1-b910a68ba4f2",
+          "writing_blocks": {
+            "71482": {
+              "variant": "document",
+              "content": "BLAINE SMITH\\\n928-279-4987\\\n[blainesmith.33@gmail.com](mailto\\:blainesmith.33@gmail.com)\\\nKingman, AZ\n\nPROFESSIONAL SUMMARY\n\nDependable and safety-conscious worker with experience in construction, heavy equipment operation, maintenance, groundskeeping, manufacturing, and field service environments. Proven ability to work outdoors, operate equipment, follow established procedures, identify and resolve problems, and complete physically demanding work. Recognized for reliability, accountability, and a willingness to learn new skills while supporting successful project completion and daily operations.\n\nCORE SKILLS\n\n• Construction Site Preparation\\\n• Heavy Equipment Operation\\\n• Material Handling\\\n• Maintenance & Repair Support\\\n• Tool & Equipment Operation\\\n• Property & Grounds Maintenance\\\n• Safety & Procedure Compliance\\\n• Inventory & Asset Accountability\\\n• Customer Service\\\n• Independent Field Work\\\n• Team Collaboration\\\n• Physical Labor\n\nPROFESSIONAL EXPERIENCE\n\nCL WOODWARD\n\nHeavy Equipment Operator|Dec 2025 - May 2026\n\n• Operated skid steers,  on residential construction projects.\n\n• Conducted grading, earthmoving, and site preparation work to support construction projects.\n\n• Performed routine equipment inspections and identified potential operational or safety issues.\n\n• Supported construction crews in active jobsite environments to help ensure timely project completion.\n\n• Performed physical labor including shoveling and the removal or relocation of boulders.\n\nSALT LAKE GENERAL CONTRACTING\\\nHeavy Equipment Operator | July 2007 – June 2008\n\n• Operated scrapers, skid steers, loaders, and compactors on commercial construction projects.\\\n• Performed grading, material movement, and site-preparation activities for construction lots.\\\n• Conducted equipment inspections and reported operational or safety concerns.\\\n• Worked in active construction environments supporting project completion.\n\nMOHAVE FARMS\\\nAgricultural Pest Control Technician | July 2024 – December 2024\n\n• Monitored crop conditions, pest pressure, and environmental factors affecting agricultural production.\\\n• Mixed, prepared, and applied treatments according to established procedures and regulatory requirements.\\\n• Worked independently in outdoor environments while maintaining safety and operational standards.\\\n• Evaluated treatment effectiveness and documented inspections, applications, and field observations.\\\n• Maintained licensing requirements and followed procedures governing crops intended for human consumption.\n\nPATRIOT ENVIRONMENTAL SERVICES\\\nPest Control Technician | January 2023 – November 2023\n\n• Performed inspections, treatments, and service work across residential properties.\\\n• Identified site conditions requiring corrective action and applied treatments according to company procedures.\\\n• Managed daily service routes while working independently in outdoor environments.\\\n• Maintained customer relationships and completed required service documentation.\n\nADDITIONAL RELEVANT EXPERIENCE\n\nUniversity of Utah – Gardener\n\nMaintained campus grounds, operated groundskeeping equipment, performed mowing, debris removal, snow removal, and general landscape maintenance.\n\nADDITIONAL BACKGROUND\n\nAdditional experience includes manufacturing operations, machine operation, warehouse and freight handling, technical support, customer service, direct support services, and agricultural field operations. Experience working with a variety of tools, equipment, procedures, and operational environments requiring reliability, accountability, and attention to detail.\n\nEDUCATION\n\nGED\n",
+              "index": "0",
+              "title": null,
+              "id": "71482",
+              "metadata": {
+                "recipient": null,
+                "cc": null,
+                "bcc": null,
+                "subject": null
+              },
+              "edited": true,
+              "edited_at": "2026-06-16T23:21:59.738000Z",
+              "updated_at": "2026-06-16T23:21:59.738000Z"
+            }
+          },
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "c53ae7ad-4ab5-4154-953b-8f0a4ab404e5",
+      "children": [
+        "f9d764ac-9c05-4df1-a109-0be8440d81e5"
+      ]
+    },
+    "f9d764ac-9c05-4df1-a109-0be8440d81e5": {
+      "id": "f9d764ac-9c05-4df1-a109-0be8440d81e5",
+      "message": {
+        "id": "f9d764ac-9c05-4df1-a109-0be8440d81e5",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781651215.873,
+        "update_time": 1781651220.195023,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "the application is asking if I have been convicted on ANY offense. I was convicted for the bogus DUI, but how do I word that to where it doesn't sound defensive"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "6640b9e9-3126-4d85-8abc-032895b742d5",
+          "message_source": null,
+          "turn_exchange_id": "066c3386-fa76-4c03-b351-67ffdb22af3d",
+          "working_turn_id": "066c3386-fa76-4c03-b351-67ffdb22af3d",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "61721226-cda1-408c-aece-883098f99dbc",
+      "children": [
+        "f9eb490f-d229-4c27-bbc7-5ed3f0f4c202"
+      ]
+    },
+    "f9eb490f-d229-4c27-bbc7-5ed3f0f4c202": {
+      "id": "f9eb490f-d229-4c27-bbc7-5ed3f0f4c202",
+      "message": {
+        "id": "f9eb490f-d229-4c27-bbc7-5ed3f0f4c202",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781651216.178132,
+        "update_time": 1781651243.494859,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "First, if the application asks:\n\n> \"Have you ever been convicted of a crime/offense?\"\n\nand provides a Yes/No checkbox, answer truthfully.\n\nIf there is a space for explanation, the goal is not to argue the case or relitigate the conviction. The hiring manager is usually looking for:\n\n- What happened?\n- How long ago?\n- Is it relevant to the job?\n- Is it likely to happen again?\n\nA concise explanation is usually best.\n\n:::writing{variant=\"standard\" id=\"32741\"}\nIn 2025, I was convicted of a DUI-related offense involving cannabis. The matter has been resolved, and I have complied with all court requirements. The incident did not involve violence, theft, dishonesty, or workplace misconduct. Since that time, I have remained focused on maintaining stable employment and making responsible decisions.\n:::\n\nFor a construction employer, I would avoid phrases like:\n\n- \"bogus DUI\"\n- \"unfair conviction\"\n- \"wrongly charged\"\n- \"I was innocent\"\n\neven if you strongly believe those things. The application is not the place to fight that battle. A defensive explanation often creates more concern than the conviction itself.\n\nThe strongest signal is usually:\n\n> \"Yes, it happened. It is resolved. I learned from it. It is not something that affects my ability to do this job.\"\n\nIf they ask about it in person, then you can provide more context and explain the circumstances professionally. The paper application should stay short and matter-of-fact."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "6640b9e9-3126-4d85-8abc-032895b742d5",
+          "message_type": "next",
+          "turn_exchange_id": "066c3386-fa76-4c03-b351-67ffdb22af3d",
+          "working_turn_id": "066c3386-fa76-4c03-b351-67ffdb22af3d",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "4e6304a3-b071-4097-9547-5e94390c15b5",
+          "conversation_context_citation_metadata": [
+            {
+              "citation_uuid": "e333e0c8-5e12-444d-bb32-9239a1c62eae",
+              "feedback": null,
+              "deleted": false,
+              "citation": {
+                "type": "conversation_context_citation",
+                "matched_text": "",
+                "start_idx": -1,
+                "end_idx": -1,
+                "alt": null,
+                "refs": [],
+                "prompt_text": null,
+                "conversation_context_type": "general_memory",
+                "index": 0,
+                "title": "You had a DUI for cannabis that was resolved.",
+                "reason": "You had a DUI for cannabis that was resolved.",
+                "snippet": "Recent hardship: DUI for cannabis; 14 days jail; job loss; vehicle impound; housing loss.",
+                "attribution": "Memory",
+                "url": "#settings/Personalization",
+                "citation_uuid": "e333e0c8-5e12-444d-bb32-9239a1c62eae"
+              }
+            }
+          ],
+          "conversation_context_citation_metadata_status": "seeded",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "f9d764ac-9c05-4df1-a109-0be8440d81e5",
+      "children": [
+        "43be24a2-f902-4d33-a20f-4167f6389e2f"
+      ]
+    },
+    "43be24a2-f902-4d33-a20f-4167f6389e2f": {
+      "id": "43be24a2-f902-4d33-a20f-4167f6389e2f",
+      "message": {
+        "id": "43be24a2-f902-4d33-a20f-4167f6389e2f",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781652036.682,
+        "update_time": 1781652041.643683,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "I'd like to change the employer"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "723ce82b-0d87-4d64-be71-67e97de77343",
+          "message_source": null,
+          "turn_exchange_id": "3fc52bde-0ced-480a-9ee9-f3e05f20cc76",
+          "working_turn_id": "3fc52bde-0ced-480a-9ee9-f3e05f20cc76",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "f9eb490f-d229-4c27-bbc7-5ed3f0f4c202",
+      "children": [
+        "d4c8ba70-be91-4273-b19d-97714e7a6c91"
+      ]
+    },
+    "d4c8ba70-be91-4273-b19d-97714e7a6c91": {
+      "id": "d4c8ba70-be91-4273-b19d-97714e7a6c91",
+      "message": {
+        "id": "d4c8ba70-be91-4273-b19d-97714e7a6c91",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781652037.121769,
+        "update_time": 1781652053.901901,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "I agree with that change.\n\nFor this specific employer, **Mohave Farms is probably stronger than CL Woodward** unless you can document enough time there to avoid questions.\n\nThe issue isn't relevance—CL Woodward is highly relevant. The issue is timeline optics. A very short employment period can cause the hiring manager to focus on *why you left* instead of on the skills.\n\nI'd replace it with:\n\n:::writing{variant=\"standard\" id=\"54837\"}\nMOHAVE FARMS\nAgricultural Pest Control Technician | July 2024 – December 2024\n\n• Monitored crop conditions, pest pressure, and environmental factors affecting agricultural production.\n• Mixed, prepared, and applied treatments according to established procedures and regulatory requirements.\n• Worked independently in outdoor environments while maintaining safety and operational standards.\n• Evaluated treatment effectiveness and documented inspections, applications, and field observations.\n• Maintained licensing requirements and followed procedures governing crops intended for human consumption.\n:::\n\nWhat I like about Mohave Farms in this resume:\n\n- Local employer.\n- Recent experience.\n- Outdoor work.\n- Independent responsibility.\n- Procedure compliance.\n- Physical work.\n- Arizona weather.\n- Demonstrates you can be trusted to work without constant supervision.\n\nFor a company installing awnings, pergolas, and carports, those signals are arguably more valuable than another short-duration equipment job.\n\nYour three detailed positions would then become:\n\n1. Mohave Farms\n2. Salt Lake General Contracting\n3. Patriot Environmental Services\n\nwith Value Place and University of Utah remaining condensed.\n\nThat creates a cleaner narrative:\n**Construction → Outdoor Field Work → Outdoor Field Work → Maintenance → Groundskeeping**\n\nwhich is very close to the type of worker Mohave Shadez is likely looking for."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "723ce82b-0d87-4d64-be71-67e97de77343",
+          "message_type": "next",
+          "turn_exchange_id": "3fc52bde-0ced-480a-9ee9-f3e05f20cc76",
+          "working_turn_id": "3fc52bde-0ced-480a-9ee9-f3e05f20cc76",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "5aa129bf-e061-4a34-b1a3-ec69e81308ac",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "43be24a2-f902-4d33-a20f-4167f6389e2f",
+      "children": [
+        "87de5bf0-ebef-4a32-9706-f910f593fd4a"
+      ]
+    },
+    "87de5bf0-ebef-4a32-9706-f910f593fd4a": {
+      "id": "87de5bf0-ebef-4a32-9706-f910f593fd4a",
+      "message": {
+        "id": "87de5bf0-ebef-4a32-9706-f910f593fd4a",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781805663.979,
+        "update_time": 1781805669.130136,
+        "content": {
+          "content_type": "multimodal_text",
+          "parts": [
+            {
+              "content_type": "image_asset_pointer",
+              "asset_pointer": "sediment://file_0000000092b871f8b773727eae2eca74",
+              "size_bytes": 191565,
+              "width": 1306,
+              "height": 1403,
+              "fovea": null,
+              "metadata": {
+                "dalle": null,
+                "gizmo": null,
+                "generation": null,
+                "segmentation": null,
+                "container_pixel_height": null,
+                "container_pixel_width": null,
+                "emu_omit_glimpse_image": null,
+                "emu_patches_override": null,
+                "lpe_keep_patch_ijhw": null,
+                "lpe_delta_encoding_channel": null,
+                "sanitized": false,
+                "asset_pointer_link": null,
+                "watermarked_asset_pointer": null,
+                "is_no_auth_placeholder": null
+              }
+            },
+            "I saw this message that said, people who message hear back more... "
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "attachments": [
+            {
+              "id": "file_0000000092b871f8b773727eae2eca74",
+              "size": 191565,
+              "name": "1cf9fd33-b783-47fb-b870-0fb731a5611c.png",
+              "mime_type": "image/png",
+              "width": 1306,
+              "height": 1403,
+              "source": "local",
+              "is_big_paste": false
+            }
+          ],
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "34312db7-5b2c-4144-b50f-9745dd70e4a1",
+          "message_source": null,
+          "turn_exchange_id": "02c37a28-df93-42a7-af67-1343fb0c5add",
+          "working_turn_id": "02c37a28-df93-42a7-af67-1343fb0c5add",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "d4c8ba70-be91-4273-b19d-97714e7a6c91",
+      "children": [
+        "9238cbbc-0279-4f92-a177-420a3347c74c"
+      ]
+    },
+    "9238cbbc-0279-4f92-a177-420a3347c74c": {
+      "id": "9238cbbc-0279-4f92-a177-420a3347c74c",
+      "message": {
+        "id": "9238cbbc-0279-4f92-a177-420a3347c74c",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781805664.901708,
+        "update_time": 1781805685.254449,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yes.\n\nFor small employers, that message is often true.\n\nMost applicants click Apply and disappear into a pile.\n\nA short message can make you a person instead of a name.\n\nFor Mohave Farms, I would not write a long cover letter. I'd write something like:\n\n:::writing{variant=\"chat_message\" id=\"28641\"}\nHello,\n\nI recently applied for the Processing Technician position and wanted to introduce myself.\n\nI have experience working at Mohave Farms as an Agricultural Pest Control Technician, along with previous experience in construction, heavy equipment operation, maintenance, and manufacturing environments. I enjoy hands-on work and working in environments that require reliability, safety awareness, and attention to detail.\n\nI am local to Kingman and would welcome the opportunity to discuss how I might be able to contribute to your team.\n\nThank you for your time and consideration.\n\nBlaine Smith\n928-279-4987\n:::\n\nA few reasons I like this:\n\n- It reminds them you already worked at Mohave Farms.\n- It highlights construction and manufacturing experience.\n- It sounds professional without sounding desperate.\n- It's short enough that someone will actually read it.\n\nThe biggest advantage you have for this particular message is not your resume.\n\nIt's this sentence:\n\n> \"I have experience working at Mohave Farms as an Agricultural Pest Control Technician...\"\n\nMost applicants cannot say that. That's the line I would lead with."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "34312db7-5b2c-4144-b50f-9745dd70e4a1",
+          "message_type": "next",
+          "turn_exchange_id": "02c37a28-df93-42a7-af67-1343fb0c5add",
+          "working_turn_id": "02c37a28-df93-42a7-af67-1343fb0c5add",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "743cbd3b-39eb-4286-91f2-c4fed596a92a",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "87de5bf0-ebef-4a32-9706-f910f593fd4a",
+      "children": []
+    }
+  },
+  "current_node": "9238cbbc-0279-4f92-a177-420a3347c74c",
+  "context_truncation_continuation": null
+}

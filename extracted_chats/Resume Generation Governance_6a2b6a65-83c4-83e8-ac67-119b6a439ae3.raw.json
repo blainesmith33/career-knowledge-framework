@@ -1,0 +1,138 @@
+{
+  "title": "Resume Generation Governance",
+  "create_time": 1781230193.86526,
+  "update_time": 1781230209.345846,
+  "moderation_results": [],
+  "plugin_ids": null,
+  "conversation_id": "6a2b6a65-83c4-83e8-ac67-119b6a439ae3",
+  "conversation_template_id": "g-p-6a221b8107548191b4e202c3e1917800",
+  "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://www.progressive.com",
+    "https://www.statefarm.com",
+    "https://github.com/openclaw/openclaw",
+    "https://www.openai.com"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5-5",
+  "atlas_mode_enabled": null,
+  "conversation_origin": null,
+  "is_read_only": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_temporary_chat": false,
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "context_scopes": [],
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "pinned_time": null,
+  "is_study_mode": false,
+  "owner": null,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "93dca3d4-0adb-4594-9ac0-36cdf9fcd85a"
+      ]
+    },
+    "93dca3d4-0adb-4594-9ac0-36cdf9fcd85a": {
+      "id": "93dca3d4-0adb-4594-9ac0-36cdf9fcd85a",
+      "message": {
+        "id": "93dca3d4-0adb-4594-9ac0-36cdf9fcd85a",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781230193.439,
+        "update_time": 1781230207.676993,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "RESUME GENERATION FRAMEWORK (RGF)\nCONTINUATION HAND-OFF\n\nPROJECT NAME:\nProfessional Artifact Architecture\n\nSUBSYSTEM NAME:\nResume Generation Framework (RGF)\n\nCHAT TYPE:\nFIRST CHAT IN SUBSYSTEM\n\nPHASE:\nDESIGN\n\nPROJECT CHARTER:\nEstablish a layered professional artifact architecture in which each artifact has a single responsibility and serves as an authoritative input for subsequent artifacts.\n\nMISSION STATEMENT:\nDefine how resumes are generated from authoritative professional artifacts while preserving evidence traceability, identity consistency, and capability integrity.\n\nGOVERNANCE STATUS:\nIN PROGRESS\n\nIMMUTABLE DECISIONS:\n\nMEL is the authoritative factual employment record.\nCPIL is the authoritative professional identity interpretation.\nCCA is the authoritative capability architecture.\nRGF is derived from MEL, CPIL, and CCA.\nRGF does not replace MEL.\nRGF does not replace CPIL.\nRGF does not replace CCA.\nResume generation must remain traceable to authoritative artifacts.\nMultiple resumes may be generated from the same authoritative sources.\nResume variants must not modify authoritative source artifacts.\n\nEXPLICITLY FORBIDDEN CHANGES:\n\nModifying MEL facts during resume generation.\nModifying CPIL conclusions during resume generation.\nModifying CCA capabilities during resume generation.\nInventing employment history.\nInventing capabilities.\nInventing achievements.\nCreating unsupported claims.\nAltering evidence to improve hiring outcomes.\nTreating resume content as authoritative source material.\n\nAUTHORITY BOUNDARIES — MAY:\n\nDefine resume generation rules.\nDefine resume assembly methodology.\nDefine traceability requirements.\nDefine tailoring mechanisms.\nDefine artifact-to-resume mapping rules.\nDefine resume validation criteria.\nProduce resume templates and structures.\n\nAUTHORITY BOUNDARIES — MAY NOT:\n\nAlter MEL.\nAlter CPIL.\nAlter CCA.\nInvent evidence.\nInvent qualifications.\nTreat generated resumes as authoritative artifacts.\nOverride source governance.\n\nCURRENT AUTHORITATIVE STATE:\n\nThe Master Employment Library (MEL) exists as the authoritative factual record.\n\nThe Canonical Professional Identity Layer (CPIL) exists as the authoritative professional identity interpretation.\n\nThe Canonical Capability Architecture (CCA) exists as the authoritative capability framework.\n\nThe next artifact to be constructed is the Resume Generation Framework (RGF).\n\nCURRENT DESCRIPTIVE CONTEXT:\n\nThe architecture intentionally separates:\n\nFacts (MEL)\nIdentity Interpretation (CPIL)\nCapability Architecture (CCA)\nResume Generation (RGF)\n\nThis separation prevents resume optimization from contaminating factual records, identity interpretation, or capability derivation.\n\nOPEN AMBIGUITIES:\n\nResume tailoring methodology.\nResume variant taxonomy.\nCapability prioritization methodology.\nEvidence presentation rules.\nValidation requirements for generated resumes.\n\nDRIFT RISKS:\n\nResume content becoming authoritative.\nHiring optimization overriding evidence.\nCapability inflation.\nIdentity distortion.\nUnsupported claims.\nResume-specific language influencing source artifacts.\nConflating resume outputs with governance artifacts.\n\nNEXT VALID ACTION:\n\nDefine the framework used to generate resumes from MEL, CPIL, and CCA.\n\nRequired outputs:\n\nResume Generation Principles\nSource Artifact Mapping Rules\nResume Assembly Methodology\nTailoring and Adaptation Rules\nEvidence Preservation Requirements\nResume Validation Rules\nResume Variant Framework\n\nREPOSITORY PATH, IF APPLICABLE:\nNOT APPLICABLE\n\nREPOSITORY SNAPSHOT, IF APPLICABLE:\nNOT APPLICABLE\n\nFULL-FILE POLICY:\nNOT APPLICABLE\n\nHAND-OFF TYPE:\nCONTINUATION\n\nADDITIONAL RGF RULES\n\nINPUTS:\n\nAuthoritative Master Employment Library (MEL)\nAuthoritative Canonical Professional Identity Layer (CPIL)\nAuthoritative Canonical Capability Architecture (CCA)\n\nPRIMARY QUESTION:\n\nHow should resumes be generated from authoritative professional artifacts?\n\nNOT:\n\nWhat facts should be changed?\n\nNOT:\n\nWhat capabilities should be invented?\n\nNOT:\n\nWhat narrative would sound most impressive?\n\nTRACEABILITY RULE:\n\nEvery resume statement must be traceable to one or more authoritative artifacts.\n\nPRESERVATION RULE:\n\nResume generation may reorganize information.\n\nResume generation may summarize information.\n\nResume generation may prioritize information.\n\nResume generation may not alter authoritative information.\n\nSOURCE HIERARCHY:\n\nMEL (Facts)\nCPIL (Identity)\nCCA (Capabilities)\nGenerated Resume\n\nGenerated resumes are derivative artifacts and never become authoritative sources.\n\nIf evidence is insufficient:\n\nRecord UNKNOWN.\n\nDo not infer.\n\nDo not speculate.\n\nDo not optimize beyond available evidence.\n\nCONTINUATION HAND-OFF COMPLET\n\nthis is now the chat for RGF"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "8581f936-18f0-4e81-bbf6-6b8149591537",
+          "message_source": null,
+          "turn_exchange_id": "7aa77c10-49c2-4fb7-90d9-ec6f3ed4c502",
+          "working_turn_id": "7aa77c10-49c2-4fb7-90d9-ec6f3ed4c502",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "834657d7-4234-4a13-9e27-646bb0862905"
+      ]
+    },
+    "834657d7-4234-4a13-9e27-646bb0862905": {
+      "id": "834657d7-4234-4a13-9e27-646bb0862905",
+      "message": {
+        "id": "834657d7-4234-4a13-9e27-646bb0862905",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781230193.778651,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Under the governance model established so far, the RGF should not define *what you are*. That is CPIL's responsibility.\n\nIt should not define *what you can do*. That is CCA's responsibility.\n\nIt should not define *what happened*. That is MEL's responsibility.\n\nThe RGF's responsibility is much narrower:\n\n> Convert authoritative professional artifacts into job-targeted resume artifacts while preserving traceability and governance integrity.\n\n---\n\n# RESUME GENERATION FRAMEWORK (RGF)\n## Foundational Generation Principles\n\n### Principle 1 — Authoritative Source Dependency\n\nEvery generated resume must originate from:\n\n1. MEL\n2. CPIL\n3. CCA\n\nNo resume may be generated from memory, assumptions, prior resumes, recruiter feedback, or hiring preferences alone.\n\n---\n\n### Principle 2 — Traceability\n\nEvery statement appearing in a generated resume must be traceable to:\n\n* MEL evidence\n* CPIL interpretation\n* CCA capability mapping\n\nNo resume statement may exist without source lineage.\n\n---\n\n### Principle 3 — Derivative Status\n\nGenerated resumes are derivative artifacts.\n\nGenerated resumes:\n\n* are not authoritative\n* are disposable\n* may be regenerated\n* may be replaced\n\nMEL, CPIL, and CCA remain authoritative.\n\n---\n\n### Principle 4 — Non-Contamination\n\nResume generation may never alter:\n\n* MEL\n* CPIL\n* CCA\n\nFeedback received from employers, recruiters, hiring managers, ATS systems, or resume reviews may not automatically modify authoritative artifacts.\n\n---\n\n# SOURCE ARTIFACT MAPPING RULES\n\n## MEL → Resume\n\nProvides:\n\n* Employment history\n* Dates\n* Titles\n* Responsibilities\n* Operational context\n* Factual achievements\n\nMEL supplies facts only.\n\n---\n\n## CPIL → Resume\n\nProvides:\n\n* Professional summary\n* Identity framing\n* Recurring professional themes\n* Professional positioning\n\nCPIL supplies identity interpretation.\n\n---\n\n## CCA → Resume\n\nProvides:\n\n* Capability prioritization\n* Capability grouping\n* Capability evidence mapping\n* Capability presentation order\n\nCCA supplies capability architecture.\n\n---\n\n# RESUME ASSEMBLY METHODOLOGY\n\n## Stage 1 — Job Analysis\n\nIdentify:\n\n* Position\n* Industry\n* Environment\n* Required capabilities\n* Desired capabilities\n\nOutput:\n\nTarget Capability Profile\n\n---\n\n## Stage 2 — Capability Selection\n\nUsing CCA:\n\nSelect capabilities relevant to target role.\n\nCapabilities remain unchanged.\n\nOnly prioritization changes.\n\nOutput:\n\nRole-Specific Capability Set\n\n---\n\n## Stage 3 — Evidence Selection\n\nUsing MEL:\n\nSelect evidence supporting chosen capabilities.\n\nOutput:\n\nEvidence Pool\n\n---\n\n## Stage 4 — Identity Framing\n\nUsing CPIL:\n\nSelect identity elements most relevant to target role.\n\nOutput:\n\nRole-Relevant Professional Identity\n\n---\n\n## Stage 5 — Resume Construction\n\nAssemble:\n\n* Summary\n* Core capabilities\n* Employment history\n* Supporting evidence\n\nOutput:\n\nResume Draft\n\n---\n\n## Stage 6 — Validation\n\nVerify:\n\n* Every statement traceable\n* No unsupported claims\n* No invented capabilities\n* No invented achievements\n* No altered facts\n\nOutput:\n\nValidated Resume\n\n---\n\n# TAILORING AND ADAPTATION RULES\n\nTailoring is allowed.\n\nModification is not.\n\n---\n\n## Allowed\n\nReordering sections.\n\nChanging emphasis.\n\nChanging capability priority.\n\nSelecting different evidence.\n\nChanging summary focus.\n\nCreating multiple resume variants.\n\n---\n\n## Not Allowed\n\nChanging employment dates.\n\nChanging job titles.\n\nInventing accomplishments.\n\nInventing certifications.\n\nInflating responsibilities.\n\nAdding unsupported metrics.\n\nAltering CPIL conclusions.\n\nAltering CCA capabilities.\n\n---\n\n# EVIDENCE PRESERVATION REQUIREMENTS\n\nEvery resume statement must have:\n\n### Fact Source\n\nReference to MEL evidence.\n\n### Identity Source\n\nReference to CPIL conclusion when identity language is used.\n\n### Capability Source\n\nReference to CCA capability mapping when capability language is used.\n\n---\n\n## Traceability Matrix\n\nEach generated resume should be capable of producing:\n\n| Resume Statement | MEL | CPIL | CCA |\n|------------------|------|------|------|\n| Statement A | X | | |\n| Statement B | X | X | |\n| Statement C | X | | X |\n| Statement D | X | X | X |\n\nThis matrix does not need to appear on the resume.\n\nIt exists for governance validation.\n\n---\n\n# RESUME VALIDATION RULES\n\nA resume passes validation only if:\n\n### Fact Validation\n\nAll factual statements exist in MEL.\n\n---\n\n### Identity Validation\n\nAll identity statements exist in CPIL.\n\n---\n\n### Capability Validation\n\nAll capability statements exist in CCA.\n\n---\n\n### Traceability Validation\n\nEvery statement maps to source artifacts.\n\n---\n\n### Integrity Validation\n\nNo contradictions exist between:\n\n* Resume\n* MEL\n* CPIL\n* CCA\n\n---\n\n# RESUME VARIANT FRAMEWORK\n\nThe RGF should explicitly recognize that multiple resumes may exist simultaneously.\n\n---\n\n## Master Resume\n\nPurpose:\n\nMaximum coverage.\n\nContains:\n\n* Broadest evidence set\n* Broadest capability set\n\nNot optimized.\n\nActs as a generation source.\n\n---\n\n## Targeted Resume\n\nPurpose:\n\nSpecific position.\n\nContains:\n\n* Relevant capability subset\n* Relevant evidence subset\n\nMost common output.\n\n---\n\n## Industry Resume\n\nPurpose:\n\nIndustry-specific positioning.\n\nExamples:\n\n* Manufacturing\n* Operations\n* Technical Support\n* Human Services\n* AI Evaluation\n\n---\n\n## Functional Resume\n\nPurpose:\n\nCapability-centered presentation.\n\nHistory becomes secondary.\n\nUsed only when justified.\n\n---\n\n## Hybrid Resume\n\nPurpose:\n\nBalance capability and chronology.\n\nLikely default format for most applications.\n\n---\n\n# GOVERNANCE RESULT\n\nAfter RGF is complete, the architecture becomes:\n\n1. MEL\n   * Authoritative facts\n\n2. CPIL\n   * Authoritative identity interpretation\n\n3. CCA\n   * Authoritative capability architecture\n\n4. RGF\n   * Authoritative resume generation methodology\n\n5. Generated Resume\n   * Non-authoritative derivative artifact\n\nThis creates a clean separation where facts, identity, capabilities, and resume construction each have a single responsibility and can evolve independently without contaminating the layers beneath them."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "8581f936-18f0-4e81-bbf6-6b8149591537",
+          "message_type": "next",
+          "turn_exchange_id": "7aa77c10-49c2-4fb7-90d9-ec6f3ed4c502",
+          "working_turn_id": "7aa77c10-49c2-4fb7-90d9-ec6f3ed4c502",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "f9d709b3-51da-401c-b79c-5bc336af0097",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "93dca3d4-0adb-4594-9ac0-36cdf9fcd85a",
+      "children": []
+    }
+  },
+  "current_node": "834657d7-4234-4a13-9e27-646bb0862905",
+  "context_truncation_continuation": null
+}

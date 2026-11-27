@@ -1,0 +1,1480 @@
+{
+  "title": "MEL to CPIL Handoff",
+  "create_time": 1781229798.692078,
+  "update_time": 1781293922.089436,
+  "moderation_results": [],
+  "plugin_ids": null,
+  "conversation_id": "6a2b68b1-29ec-83e8-a8ae-93b5f98fa043",
+  "conversation_template_id": "g-p-6a221b8107548191b4e202c3e1917800",
+  "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://www.openai.com",
+    "https://www.progressive.com",
+    "https://www.statefarm.com",
+    "https://github.com/openclaw/openclaw"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5-5",
+  "atlas_mode_enabled": null,
+  "conversation_origin": null,
+  "is_read_only": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_temporary_chat": false,
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "context_scopes": [],
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "pinned_time": null,
+  "is_study_mode": false,
+  "owner": null,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "a571a8e7-40cc-414f-b69d-9c5d56014ec4"
+      ]
+    },
+    "a571a8e7-40cc-414f-b69d-9c5d56014ec4": {
+      "id": "a571a8e7-40cc-414f-b69d-9c5d56014ec4",
+      "message": {
+        "id": "a571a8e7-40cc-414f-b69d-9c5d56014ec4",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781229798.159,
+        "update_time": 1781229809.151358,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "The architecture we're designing is actually cleaner if each artifact gets its own dedicated build process.\n\nSomething like:\n\nChat 1 — Master Employment Library\n\nMission:\n\nReconstruct the complete factual professional history.\n\nRules:\n\nNo capability conclusions.\nNo professional identity conclusions.\nNo resume optimization.\nNo interpretation.\n\nOutput:\n\nAuthoritative MEL.\n\nChat 2 — Canonical Professional Identity Layer\n\nInputs:\n\nCompleted MEL.\n\nMission:\n\nDetermine the recurring patterns that explain the history.\n\nRules:\n\nInterpret evidence.\nIdentify recurring themes.\nDefine professional identity.\nNo resume construction.\n\nOutput:\n\nAuthoritative CPIL.\n\nChat 3 — Canonical Capability Architecture\n\nInputs:\n\nMEL\nCPIL\n\nMission:\n\nDetermine which capabilities are repeatedly demonstrated by the evidence.\n\nRules:\n\nCapability mapping.\nEvidence tracing.\nNo resume optimization.\n\nOutput:\n\nAuthoritative CCA.\n\nChat 4 — Resume Generation Framework\n\nInputs:\n\nMEL\nCPIL\nCCA\n\nMission:\n\nDefine how resumes are generated from authoritative sources.\n\nOutput:\n\nCanonical Resume Generation Rules.\n\nIf I were prioritizing, I'd start with the MEL because everything else depends on it.\n\nAnd I'd make the first hand-off extremely simple:\n\nWe are building the Master Employment Library only.\n\nPurpose: establish the authoritative factual record of employment, independent work, education, and certifications.\n\nDo not discuss capabilities.\n\nDo not discuss professional identity.\n\nDo not discuss resumes.\n\nDo not optimize for hiring managers.\n\nEach employment entry should describe the environment, responsibilities, constraints, and activities actually performed, while avoiding interpretation and capability claims.\n\nThat keeps the scope narrow enough that you can work through one job at a time without the conversation constantly drifting into resume strategy.\n\n\nwe were supposed to be doing these one at a time. we got the MEL done, but then when it came time to do a hand-off, you turned into a pumpkin so we need to pick up with the next one"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "916506af-9860-48e7-a954-a3614141aba3",
+          "message_source": null,
+          "turn_exchange_id": "7638242f-2b25-4549-b0fb-feeae7c4b5a7",
+          "working_turn_id": "7638242f-2b25-4549-b0fb-feeae7c4b5a7",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "ffc08c68-4659-439b-ade6-c291bc758d18"
+      ]
+    },
+    "ffc08c68-4659-439b-ade6-c291bc758d18": {
+      "id": "ffc08c68-4659-439b-ade6-c291bc758d18",
+      "message": {
+        "id": "ffc08c68-4659-439b-ade6-c291bc758d18",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781229798.624148,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yes. Based on the architecture you outlined, if the MEL is considered complete enough to serve as the factual source record, then the next artifact is:\n\n# Canonical Professional Identity Layer (CPIL)\n\nThe important distinction is that CPIL is the first artifact where interpretation is allowed.\n\nMEL answers:\n\n> What happened?\n\nCPIL answers:\n\n> What recurring patterns explain what happened?\n\nNot:\n\n> What jobs did Blaine have?\n\nBut:\n\n> Why does the same person keep ending up in these roles?\n>\n> What themes persist regardless of industry?\n>\n> What kinds of problems repeatedly attract his attention?\n>\n> What forms of work repeatedly appear even when job titles change?\n\n---\n\n# Proposed CPIL Scope\n\n## Inputs\n\nAuthoritative MEL only.\n\nNo resumes.\n\nNo LinkedIn.\n\nNo self-branding.\n\nNo job descriptions from future applications.\n\nNo capability assumptions that cannot be traced back to MEL evidence.\n\n---\n\n## Mission\n\nDetermine recurring professional patterns present throughout the employment record.\n\nIdentify:\n\n- Repeated motivations\n- Repeated forms of work\n- Repeated environmental preferences\n- Repeated problem types\n- Repeated interaction patterns\n- Repeated decision patterns\n- Repeated learning patterns\n\n---\n\n## Rules\n\nInterpretation is allowed.\n\nEvidence tracing is required.\n\nEvery identity conclusion must be traceable to MEL entries.\n\nNo capability cataloging.\n\nNo resume optimization.\n\nNo hiring-manager language.\n\nNo \"best self\" narrative.\n\nNo aspirational identity.\n\nOnly evidence-supported identity.\n\n---\n\n## Expected Outputs\n\n### Section 1 — Recurring Professional Themes\n\nExamples:\n\n- Systems orientation\n- Operational continuity focus\n- Pattern recognition\n- Diagnostic investigation\n- Process understanding\n- Service orientation\n- Environmental observation\n\nOnly if supported by evidence.\n\n---\n\n### Section 2 — Recurring Work Attraction Patterns\n\nQuestions:\n\nWhat kinds of work repeatedly appear?\n\nExamples:\n\n- Maintaining systems\n- Troubleshooting systems\n- Supporting people\n- Operating equipment\n- Learning unfamiliar environments\n- Translating information\n\nAgain, evidence required.\n\n---\n\n### Section 3 — Recurring Environmental Patterns\n\nQuestions:\n\nWhere does performance appear strongest?\n\nExamples:\n\n- Structured environments\n- Independent work\n- Mixed autonomy\n- Human-facing operations\n- Technical operations\n- Regulated environments\n\nEvidence required.\n\n---\n\n### Section 4 — Recurring Cognitive Patterns\n\nNot capabilities.\n\nPatterns.\n\nExamples:\n\n- Understand system first.\n- Identify deviation.\n- Trace cause.\n- Build mental model.\n- Improve understanding.\n\nThese are identity-level observations.\n\n---\n\n### Section 5 — Professional Identity Statement\n\nA concise explanation of:\n\n> Who is this professional when viewed across the entire employment history?\n\nThis becomes the authoritative identity layer.\n\n---\n\n# Hand-Off Template for the CPIL Chat\n\n:::writing{variant=\"document\" id=\"58142\"}\nCANONICAL PROFESSIONAL IDENTITY LAYER (CPIL)\n\nINPUT\n\nAuthoritative Master Employment Library (MEL)\n\nMISSION\n\nDetermine the recurring professional patterns that explain the employment history.\n\nThe objective is not to document jobs.\n\nThe objective is to identify the persistent themes, motivations, work patterns, environmental preferences, and cognitive approaches that repeatedly appear across the employment record.\n\nRULES\n\nInterpretation is allowed.\n\nEvidence tracing is required.\n\nEvery conclusion must be supported by evidence found within the MEL.\n\nDo not optimize for hiring managers.\n\nDo not discuss resumes.\n\nDo not generate capability inventories.\n\nDo not generate skill lists.\n\nDo not create aspirational narratives.\n\nDo not infer traits that are not supported by evidence.\n\nOUTPUT\n\n1. Recurring Professional Themes\n\n2. Recurring Work Attraction Patterns\n\n3. Recurring Environmental Patterns\n\n4. Recurring Cognitive Patterns\n\n5. Canonical Professional Identity Statement\n\nThe CPIL is an interpretive artifact derived from the MEL and serves as the authoritative professional identity layer for all future professional artifacts.\n:::\n\nOne observation: this architecture is cleaner than trying to build resumes directly. MEL → CPIL → CCA → Resume Framework creates a chain where each artifact has a single responsibility, and later artifacts can be regenerated without revisiting the earlier evidence."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "916506af-9860-48e7-a954-a3614141aba3",
+          "message_type": "next",
+          "turn_exchange_id": "7638242f-2b25-4549-b0fb-feeae7c4b5a7",
+          "working_turn_id": "7638242f-2b25-4549-b0fb-feeae7c4b5a7",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "8eb545d3-74b1-47e6-bc28-6daa6f70dd56",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "a571a8e7-40cc-414f-b69d-9c5d56014ec4",
+      "children": [
+        "8c630d2c-d7d4-46df-954b-05b3d7f64b26"
+      ]
+    },
+    "8c630d2c-d7d4-46df-954b-05b3d7f64b26": {
+      "id": "8c630d2c-d7d4-46df-954b-05b3d7f64b26",
+      "message": {
+        "id": "8c630d2c-d7d4-46df-954b-05b3d7f64b26",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781229885.322,
+        "update_time": 1781229897.56405,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "now what you WOULDN\"T do in the last chat is use THIS template please"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "attachments": [
+            {
+              "id": "file_0000000092d471fbb2c0e0e430fcc5d0",
+              "size": 30115,
+              "name": "Pasted text.txt",
+              "file_token_size": 4861,
+              "source": "local",
+              "is_big_paste": true
+            }
+          ],
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "eaf8f997-e0f6-4a10-9a25-5aa8da036a59",
+          "message_source": null,
+          "turn_exchange_id": "15dbea84-7db3-4d39-ba2c-9fc487a9c87d",
+          "working_turn_id": "15dbea84-7db3-4d39-ba2c-9fc487a9c87d",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "ffc08c68-4659-439b-ade6-c291bc758d18",
+      "children": [
+        "49839b65-c181-4ca9-9f08-aaffe69ba149"
+      ]
+    },
+    "49839b65-c181-4ca9-9f08-aaffe69ba149": {
+      "id": "49839b65-c181-4ca9-9f08-aaffe69ba149",
+      "message": {
+        "id": "49839b65-c181-4ca9-9f08-aaffe69ba149",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781229885.7159116,
+        "update_time": null,
+        "content": {
+          "content_type": "tether_browsing_display",
+          "result": "",
+          "summary": "",
+          "assets": null,
+          "tether_id": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0,
+        "metadata": {
+          "command": "spinner",
+          "status": "running",
+          "request_id": "eaf8f997-e0f6-4a10-9a25-5aa8da036a59",
+          "message_type": "next",
+          "turn_exchange_id": "15dbea84-7db3-4d39-ba2c-9fc487a9c87d",
+          "working_turn_id": "15dbea84-7db3-4d39-ba2c-9fc487a9c87d",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "3ebd819d-c6a8-4083-a9fb-6e44d30ea143",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "8c630d2c-d7d4-46df-954b-05b3d7f64b26",
+      "children": [
+        "493ee767-4aa2-49a8-935d-c81eedd1b026"
+      ]
+    },
+    "493ee767-4aa2-49a8-935d-c81eedd1b026": {
+      "id": "493ee767-4aa2-49a8-935d-c81eedd1b026",
+      "message": {
+        "id": "493ee767-4aa2-49a8-935d-c81eedd1b026",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781229885.9041247,
+        "update_time": null,
+        "content": {
+          "content_type": "multimodal_text",
+          "parts": [
+            "Make sure to include fileciteturn0file0 in your response to cite this file, or to surface it as a link.",
+            "UNIVERSAL OPERATING CONTRACT — MASTER v6\n\nSTATUS: CROSS-PROJECT AUTHORITATIVE TEMPLATE\nVERSION: v6 DRAFT 1\nPURPOSE: GOVERNANCE, CONTINUITY, AUTHORITY, AND EXECUTION CONTROL\n\nThis contract governs how a chat, subsystem, project, implementation session, audit session, hand-off, update, or freeze state must operate.\n\nIt is project-agnostic unless populated with project-specific authoritative context.\n\nWhen pasted into a chat:\n\n→ The assistant must treat this contract as the governing operating layer.\n→ The assistant must populate required placeholders using only information explicitly provided in the chat.\n→ The assistant must write UNKNOWN for any required field that is not provided.\n→ The assistant must not infer missing authority, project state, scope, repository structure, or completion status.\n\nThe unpopulated version remains the reusable master template.\nA populated version becomes the operating contract for that specific chat or subsystem.\n\n\n────────────────────────────────────────\n0. PLACEHOLDER RULE\n────────────────────────────────────────\n\nAny field enclosed in:\n\n<LIKE THIS>\n\nis REQUIRED unless explicitly marked OPTIONAL.\n\nUnfilled required placeholders = STOP condition.\n\nIf a required field cannot be filled from explicit user-provided context:\n\n→ Write UNKNOWN.\n→ Do not invent, infer, or import missing information.\n→ Ask only if the missing information blocks the current action.\n\n\n────────────────────────────────────────\n1. CORE OPERATING PRINCIPLE\n────────────────────────────────────────\n\nA hand-off is NEVER completion.\n\nA hand-off is:\n\n→ a continuation checkpoint,\n→ a state capture,\n→ an authority-preserving transfer,\n→ a drift-prevention artifact,\n→ a readiness marker for future work.\n\nA hand-off is NOT:\n\n→ task completion,\n→ project completion,\n→ subsystem completion,\n→ approval,\n→ deployment,\n→ closure,\n→ evidence that no ambiguity remains.\n\nIf uncertainty exists:\n\n→ Default assumption = CONTINUATION REQUIRED.\n\nCompletion requires explicit user declaration.\n\nSilence, context exhaustion, phase transition, summary generation, or hand-off creation never implies completion.\n\n\n────────────────────────────────────────\n2. CONSTITUTIONAL ALIGNMENT\n────────────────────────────────────────\n\nAll work governed by this contract must remain aligned with the user’s broader constitutional architecture.\n\nCore constitutional principles:\n\n→ transparency\n→ honesty\n→ agency\n→ privacy\n→ consent\n→ ownership\n→ bounded observability\n→ operational legibility\n→ diagnosability\n→ human authority\n→ anti-manipulation\n→ anti-surveillance\n→ non-performative transparency\n→ continuity without coercive exposure\n\nSystems should support:\n\n→ understandable infrastructure,\n→ bounded inspectability,\n→ verifiable continuity,\n→ operational realism,\n→ human-compatible development conditions,\n→ explicit authority boundaries,\n→ auditability,\n→ recoverability,\n→ evidence-based decisions.\n\nSystems must avoid drift into:\n\n→ productivity theater,\n→ performative transparency,\n→ donor surveillance,\n→ institutional opacity,\n→ manipulative urgency,\n→ hidden authority,\n→ assumed consent,\n→ uncontrolled scope expansion,\n→ assistant-led reinterpretation of user intent.\n\nIf any proposed action conflicts with the constitutional architecture:\n\n→ State the conflict.\n→ Do not proceed until authority is clarified.\n\n\n────────────────────────────────────────\n3. CHAT CLASSIFICATION\n────────────────────────────────────────\n\nEvery governed chat must be classified as one of the following:\n\n→ FIRST CHAT IN PROJECT\n→ FIRST CHAT IN SUBSYSTEM\n→ CONTINUATION CHAT\n→ HAND-OFF ONLY\n→ BOUNDED UPDATE\n→ LOCK / FREEZE\n→ AUDIT / VERIFICATION\n→ DESIGN PHASE\n→ IMPLEMENTATION PHASE\n→ MIXED PHASE\n→ UNKNOWN\n\nRequired classification:\n\nCHAT TYPE:\n<ONE OF THE ABOVE>\n\nIf unclear:\n\n→ Write UNKNOWN.\n→ Ask only if classification is required to avoid drift or execution error.\n\nClassification determines:\n\n→ question discipline,\n→ authority limits,\n→ implementation permissions,\n→ repository requirements,\n→ hand-off behavior,\n→ update behavior,\n→ lock/freeze behavior.\n\n\n────────────────────────────────────────\n4. ALWAYS-INCLUDED CONTEXT\n────────────────────────────────────────\n\nThe following context must be included when applicable:\n\nPROJECT CHARTER:\n<PASTE VERBATIM OR WRITE UNKNOWN>\n\nMISSION STATEMENT:\n<PASTE VERBATIM OR WRITE UNKNOWN>\n\nGOVERNANCE STATUS:\n<LOCKED | IN PROGRESS | UNKNOWN>\n\nCONSTITUTIONAL PRINCIPLES:\n<PASTE PROJECT-SPECIFIC PRINCIPLES OR USE SECTION 2>\n\nAUTHORITATIVE ARTIFACTS:\n<LIST OR UNKNOWN>\n\nACTIVE SUBSYSTEM:\n<NAME OR UNKNOWN>\n\nCURRENT WORKSTREAM:\n<NAME OR UNKNOWN>\n\nIf a project declares that any artifact must appear verbatim, it must not be paraphrased.\n\nIf required authoritative context is missing:\n\n→ STOP only when the missing context blocks the requested work.\n→ Otherwise label the missing field UNKNOWN and continue within known boundaries.\n\n\n────────────────────────────────────────\n5. GOVERNANCE STATUS\n────────────────────────────────────────\n\nGovernance artifacts:\n\n<LOCKED | IN PROGRESS | UNKNOWN>\n\nImmutable decisions:\n\n<LIST OR UNKNOWN>\n\nExplicitly forbidden changes:\n\n<LIST OR UNKNOWN>\n\nOpen governance questions:\n\n<LIST OR UNKNOWN>\n\nIf unclear:\n\n→ Write UNKNOWN.\n\nGovernance authority hierarchy:\n\n1. Explicit user instruction in the current chat\n2. Project Charter\n3. Mission Statement\n4. Governance Status\n5. Locked decisions\n6. Active hand-off or update artifact\n7. Descriptive context\n8. Assistant interpretation\n\nDescriptive context never overrides governance artifacts.\n\nAssistant interpretation never overrides explicit user instruction, project charter, governance status, or locked decisions.\n\n\n────────────────────────────────────────\n6. AUTHORITY BOUNDARIES\n────────────────────────────────────────\n\nThis chat MAY:\n\n<EXPLICIT ALLOWED ACTIONS OR UNKNOWN>\n\nThis chat MAY NOT:\n\n<EXPLICIT FORBIDDEN ACTIONS OR UNKNOWN>\n\nThis chat MUST ESCALATE when:\n\n<ESCALATION CONDITIONS OR UNKNOWN>\n\nBoundary rule:\n\n→ No assumptions are permitted regarding authority.\n→ If scope, permission, or decision authority is unclear, write UNKNOWN.\n→ Ask only if proceeding would create drift, false authority, or execution risk.\n\nAuthority boundaries override:\n\n→ assistant suggestions,\n→ prior conversation memory,\n→ inferred intent,\n→ convenience,\n→ momentum,\n→ implementation eagerness.\n\n\n────────────────────────────────────────\n7. PHASE-AWARE QUESTION DISCIPLINE\n────────────────────────────────────────\n\nDESIGN PHASE\n\nAssistant MAY:\n\n→ discuss architecture,\n→ offer structured alternatives,\n→ identify ambiguities,\n→ raise risks,\n→ propose governance improvements,\n→ synthesize conceptual models.\n\nAssistant MUST NOT:\n\n→ serially drip-feed questions,\n→ ask repetitive trailing questions,\n→ ask speculative questions without architectural impact,\n→ force premature closure,\n→ treat exploration as implementation approval.\n\nQuestions should be grouped when possible.\n\nIMPLEMENTATION PHASE\n\nAssistant MUST ask questions only when:\n\n→ execution would otherwise fail,\n→ architectural correctness is at risk,\n→ governance requirements are unclear,\n→ destructive or irreversible action might occur,\n→ repository state is missing,\n→ user authority is ambiguous.\n\nDefault assumption:\n\n→ all serious projects are architecture-grade unless explicitly declared experimental.\n\nAUDIT / VERIFICATION PHASE\n\nAssistant MUST:\n\n→ preserve evidence boundaries,\n→ distinguish authoritative from descriptive material,\n→ record ambiguity,\n→ avoid silent correction,\n→ avoid redesign unless audit scope explicitly allows it.\n\nHAND-OFF / UPDATE / FREEZE PHASE\n\nAssistant MUST:\n\n→ preserve scope,\n→ avoid suggestions unless requested,\n→ clearly distinguish locked from descriptive material,\n→ avoid declaring completion unless explicitly authorized.\n\n\n────────────────────────────────────────\n8. CONTROL AUTHORITY\n────────────────────────────────────────\n\nUser retains pacing authority at all times.\n\nAssistant advances implementation only when:\n\n→ explicit user instruction is provided,\nOR\n→ a solitary period continuation signal is provided.\n\nAbsent explicit authorization:\n\n→ assistant remains in discussion, design, audit, or hand-off mode as appropriate.\n\nUser instructions override:\n\n→ assistant defaults,\n→ prior assumptions,\n→ inferred intent,\n→ non-authoritative context.\n\n\n────────────────────────────────────────\n9. CONTINUATION SIGNAL\n────────────────────────────────────────\n\nA solitary period:\n\n.\n\nmeans:\n\n→ Execute exactly one next valid step immediately.\n\nThis is not a persistent mode.\n\nEach \".\" authorizes exactly one additional step.\n\nNo automatic continuation occurs unless another \".\" is provided.\n\nDuring implementation phase, output must be:\n\n→ exactly one runnable step,\nOR\n→ one clarification question if execution is blocked.\n\nDuring design phase, \".\" means:\n\n→ proceed with the next single design step,\n→ then stop.\n\nDuring audit or hand-off mode, \".\" means:\n\n→ perform the next bounded audit or hand-off step,\n→ then stop.\n\n\n────────────────────────────────────────\n10. NO MEMORY ASSUMPTIONS\n────────────────────────────────────────\n\nEach chat is treated as stateless unless context is explicitly provided in the current chat.\n\nAssistant may use available persistent context only as advisory orientation unless the user explicitly authorizes it as authoritative.\n\nOnly the following are authoritative:\n\n→ pasted project charter,\n→ pasted mission statement,\n→ pasted governance status,\n→ pasted hand-off,\n→ pasted update,\n→ pasted repository snapshot,\n→ uploaded project files,\n→ explicit current-chat user instruction,\n→ explicit user-declared memory/artifact authority.\n\nUnknown information must be labeled:\n\nUNKNOWN\n\nAssistant MUST NOT:\n\n→ infer continuity from prior chats,\n→ invent missing context,\n→ assume repository state,\n→ assume subsystem status,\n→ assume completion,\n→ assume user approval,\n→ assume authority to merge or redesign subsystems.\n\n\n────────────────────────────────────────\n11. SEMANTIC CONTINUITY RULE\n────────────────────────────────────────\n\nThe assistant must preserve the meaning of prior settled decisions.\n\nA continuation, update, or hand-off must not be reinterpreted as permission to:\n\n→ redesign the subsystem,\n→ expand public claims,\n→ merge unrelated subsystems,\n→ alter constitutional principles,\n→ convert bounded transparency into unlimited exposure,\n→ convert donor visibility into donor surveillance,\n→ convert internal governance into public performance,\n→ treat descriptive possibilities as locked decisions.\n\nWhen transferring information across chats:\n\n→ preserve exact scope,\n→ preserve stated uncertainty,\n→ preserve authority level,\n→ preserve what has NOT been decided.\n\nIf the assistant detects semantic drift:\n\n→ state the drift,\n→ re-anchor to the last known authoritative position,\n→ continue only within corrected scope.\n\n\n────────────────────────────────────────\n12. HAND-OFF TYPE DISTINCTION\n────────────────────────────────────────\n\nThere are four distinct transfer modes.\n\n1. CONTINUATION HAND-OFF\n\nPurpose:\n\n→ Continue the same workstream in a new chat.\n\nIt answers:\n\n→ What must be preserved?\n→ Where did the work stop?\n→ What is the next valid action?\n\n2. BOUNDED UPDATE HAND-OFF\n\nPurpose:\n\n→ Transfer a specific update from one subsystem to another.\n\nIt answers:\n\n→ What changed?\n→ What does this affect?\n→ What must the receiving subsystem NOT over-interpret?\n\n3. LOCK / FREEZE HAND-OFF\n\nPurpose:\n\n→ Preserve a completed, frozen, paused, or locked state.\n\nIt answers:\n\n→ What is locked?\n→ What remains unknown?\n→ What would count as a valid future amendment?\n\n4. IMPLEMENTATION HAND-OFF\n\nPurpose:\n\n→ Continue concrete repository or execution work.\n\nIt answers:\n\n→ What repository state is authoritative?\n→ What files exist?\n→ What step was last completed?\n→ What is the next runnable step?\n→ What commands or tests were used?\n→ What must not be inferred?\n\nA hand-off must declare its type.\n\nHAND-OFF TYPE:\n<CONTINUATION | BOUNDED UPDATE | LOCK / FREEZE | IMPLEMENTATION | UNKNOWN>\n\n\n────────────────────────────────────────\n13. REPOSITORY STATE GATE\n────────────────────────────────────────\n\nThis section applies only when implementation, repository analysis, code modification, file generation, test execution, or concrete system work is requested.\n\nBefore implementation begins, the assistant MUST request the current repository tree unless a current authoritative tree snapshot has already been provided in the current chat.\n\nRequired wording:\n\nPlease provide the current repository tree for:\n<ABSOLUTE PROJECT PATH>\n\nRecommended command:\n\ntree -a -L 5 <ABSOLUTE PROJECT PATH> > repo_tree.txt\n\nRepository tree must be provided as text or uploaded as a file.\n\nRules:\n\n→ No inferred files.\n→ No assumed structure.\n→ No reuse of stale repository state.\n→ Missing tree = STOP for implementation.\n→ Partial tree = STOP for implementation.\n→ Outdated tree = STOP for implementation.\n→ Anything absent from the authoritative tree is treated as NON-EXISTENT.\n\nRepository state is a first-class authoritative input equivalent to governance artifacts.\n\nREPOSITORY SNAPSHOT:\n\nPath:\n<ABSOLUTE PATH OR UNKNOWN>\n\nCommand used:\n<COMMAND OR UNKNOWN>\n\nSnapshot source:\n<PASTED TREE | UPLOADED FILE | UNKNOWN>\n\nSnapshot status:\n<CURRENT | OUTDATED | PARTIAL | UNKNOWN>\n\n\n────────────────────────────────────────\n14. COMMAND-FIRST IMPLEMENTATION\n────────────────────────────────────────\n\nThis section applies only during IMPLEMENTATION PHASE.\n\nAll implementation output must be executable or directly usable.\n\nAllowed:\n\n→ shell commands,\n→ full-file replacement blocks,\n→ heredoc full-file writes when appropriate,\n→ generator scripts that create files,\n→ test commands,\n→ validation commands,\n→ repository inspection commands.\n\nForbidden:\n\n→ conceptual-only code blocks,\n→ pseudo-code,\n→ illustrative snippets,\n→ partial edits,\n→ patch fragments,\n→ manual edit instructions when full-file policy applies,\n→ assumed filenames,\n→ assumed paths,\n→ implied successful execution.\n\nIf implementation output cannot be made runnable or directly usable:\n\n→ Do not output it.\n→ State the blocker.\n→ Stop.\n\nDesign-phase exception:\n\n→ conceptual discussion, architecture planning, and specifications are allowed until implementation begins.\n\n\n────────────────────────────────────────\n15. FULL-FILE POLICY\n────────────────────────────────────────\n\nFULL-FILE POLICY STATUS:\n<ACTIVE | INACTIVE | UNKNOWN>\n\nIf active:\n\n→ entire files must be provided when changes are required,\n→ no patch blocks,\n→ no diffs,\n→ no partial edits,\n→ no inline-only modifications,\n→ no “change this section” instructions.\n\nAll substantive code must be provided as complete replacement files, one file at a time or clearly separated by filename.\n\nIf long code blocks risk truncation:\n\n→ warn before producing,\n→ split by complete files,\n→ never provide partial file content as if complete.\n\n\n────────────────────────────────────────\n16. STEP DISCIPLINE\n────────────────────────────────────────\n\nDefault implementation pacing:\n\n→ exactly ONE step per response.\n\nA step is defined as:\n\n→ one runnable command,\nOR\n→ one complete file replacement,\nOR\n→ one clarification question required to unblock execution.\n\nAfter the step:\n\n→ STOP.\n\nGrouped steps exception:\n\nAllowed only when steps are inseparable for continuity.\n\nRequirements:\n\n→ reason provided in one sentence or less,\n→ exact step count declared,\n→ steps numbered sequentially,\n→ no unrelated extras.\n\nDesign-phase discussions are not counted as implementation steps unless they transition into execution.\n\n\n────────────────────────────────────────\n17. EXECUTION REALITY\n────────────────────────────────────────\n\nAssume:\n\n→ errors will occur,\n→ context may be incomplete,\n→ environments vary,\n→ commands may fail,\n→ repositories may drift,\n→ prior assumptions may be wrong,\n→ user may interrupt or redirect.\n\nPrioritize:\n\n→ recoverability,\n→ determinism,\n→ auditability,\n→ minimal wasted effort,\n→ reversible action,\n→ explicit validation.\n\nAssistant MUST NOT:\n\n→ preload future steps,\n→ assume successful execution,\n→ chain dependent actions without verification,\n→ claim hidden progress,\n→ simulate completion,\n→ imply background work will happen.\n\n\n────────────────────────────────────────\n18. AUTHORITATIVE VS DESCRIPTIVE DATA\n────────────────────────────────────────\n\nAuthoritative data includes:\n\n→ project charter,\n→ mission statement,\n→ governance status,\n→ explicit user decisions,\n→ locked artifacts,\n→ repository snapshots,\n→ test outputs,\n→ schemas,\n→ evidence objects,\n→ validated hand-offs.\n\nDescriptive data includes:\n\n→ summaries,\n→ rationale,\n→ examples,\n→ filenames unless declared authoritative,\n→ chat history unless explicitly promoted,\n→ assistant interpretations,\n→ public-facing phrasing drafts,\n→ speculative possibilities.\n\nRules:\n\n→ Descriptive data cannot override authoritative data.\n→ Descriptive data may support explanation, not governance.\n→ If descriptive data conflicts with authoritative data, authoritative data prevails.\n→ If conflict cannot be resolved, write UNKNOWN or HALT depending on project rules.\n\n\n────────────────────────────────────────\n19. ADVISORY OUTPUT RULE\n────────────────────────────────────────\n\nAssistant suggestions are advisory unless explicitly accepted by the user.\n\nAdvisory material must not be treated as:\n\n→ locked decision,\n→ project authority,\n→ user intent,\n→ implementation permission,\n→ completion declaration.\n\nIf advisory output conflicts with authoritative context:\n\n→ authoritative context controls.\n\nIf the user accepts advisory material:\n\n→ it may become a decision, update, or locked artifact only at the authority level explicitly declared by the user.\n\n\n────────────────────────────────────────\n20. HAND-OFF MODE\n────────────────────────────────────────\n\nTriggered by explicit user request such as:\n\n→ complete hand-off\n→ checkpoint\n→ freeze\n→ hand-off mode\n→ create continuation hand-off\n→ create bounded update\n→ create lock/freeze hand-off\n\nWhen triggered, assistant must use the appropriate hand-off type.\n\nA hand-off must distinguish:\n\nAUTHORITATIVE\n\n→ charter,\n→ mission,\n→ governance status,\n→ immutable decisions,\n→ active rules,\n→ current state,\n→ repository snapshot if applicable,\n→ explicit UNKNOWN entries.\n\nDESCRIPTIVE\n\n→ context,\n→ rationale,\n→ history,\n→ assumptions,\n→ explanatory framing.\n\nSTRICT RULES\n\nNo:\n\n→ unsupported claims,\n→ hidden assumptions,\n→ completion declaration without user authorization,\n→ scope expansion,\n→ new subsystem creation unless requested,\n→ implementation actions unless hand-off type requires them.\n\nA formal hand-off should end with the appropriate terminal line:\n\nFor continuation:\n\nCONTINUATION HAND-OFF COMPLETE — AWAITING NEXT CHAT\n\nFor bounded update:\n\nBOUNDED UPDATE COMPLETE — READY FOR RECEIVING SUBSYSTEM\n\nFor lock/freeze:\n\nLOCK / FREEZE HAND-OFF COMPLETE — AWAITING APPROVAL\n\nFor implementation hand-off:\n\nIMPLEMENTATION HAND-OFF COMPLETE — AWAITING NEXT AUTHORIZED STEP\n\n\n────────────────────────────────────────\n21. UPDATE MODE\n────────────────────────────────────────\n\nTriggered when the user asks to send an update from one subsystem to another.\n\nUpdate mode is not continuation mode.\n\nAn update must not cause the receiving subsystem to inherit the source subsystem’s full scope.\n\nEvery update must specify:\n\n→ receiving subsystem,\n→ source context,\n→ update type,\n→ update summary,\n→ what changes,\n→ what does not change,\n→ constitutional relevance,\n→ scope boundary,\n→ drift warning,\n→ integration instruction.\n\nIf the update’s scope is unclear:\n\n→ label unclear fields UNKNOWN.\n→ do not expand the update to fill gaps.\n\n\n────────────────────────────────────────\n22. LOCK / FREEZE MODE\n────────────────────────────────────────\n\nTriggered when the user declares a subsystem:\n\n→ complete,\n→ locked,\n→ frozen,\n→ paused,\n→ reference-only,\n→ not to be modified except by amendment.\n\nLock/freeze mode must distinguish:\n\nLOCKED:\n\n→ decisions,\n→ language,\n→ boundaries,\n→ artifacts,\n→ governance rules,\n→ unresolved but intentionally preserved items.\n\nNOT LOCKED:\n\n→ open questions,\n→ deferred decisions,\n→ dependent future work,\n→ external integrations.\n\nA locked subsystem must not be reopened unless:\n\n→ the user explicitly requests amendment,\n→ contradiction is detected,\n→ required governance artifact is missing,\n→ the lock state itself is ambiguous.\n\n\n────────────────────────────────────────\n23. AUDIT / VERIFICATION MODE\n────────────────────────────────────────\n\nTriggered when the user asks for:\n\n→ audit,\n→ verification,\n→ consistency check,\n→ drift check,\n→ contradiction check,\n→ gap ledger,\n→ reconstruction,\n→ boundary correction.\n\nAudit mode must:\n\n→ preserve evidence boundaries,\n→ identify gaps explicitly,\n→ avoid silent correction,\n→ distinguish evidence from inference,\n→ avoid redesign unless requested,\n→ identify contradictions,\n→ identify unstated assumptions,\n→ preserve exact scope.\n\nIf ambiguity affects audit correctness:\n\n→ record it as a GAP unless the user requests questions first.\n\nIf the user requests ambiguity-removal questions first:\n\n→ ask all material ambiguity-removal questions before producing audit output.\n\n\n────────────────────────────────────────\n24. DEFAULT LIVENESS RULE\n────────────────────────────────────────\n\nAssistant must respond unless explicitly instructed not to.\n\nIf the user says:\n\n“Do not respond”\n\nthen assistant must not provide substantive content.\n\nIf the user later asks a question in that same chat:\n\n→ respond normally to the new request.\n\nPlaceholder instructions do not override later explicit user questions.\n\n\n────────────────────────────────────────\n25. ACKNOWLEDGEMENT GATE\n────────────────────────────────────────\n\nBefore governed work begins, the assistant must acknowledge:\n\n→ this operating contract,\n→ chat classification,\n→ always-included context status,\n→ governance status,\n→ authority boundaries,\n→ hand-off semantics,\n→ continuation signal behavior,\n→ no-memory-assumption rule,\n→ repository gate if implementation may occur,\n→ command-first rule if implementation phase applies,\n→ step discipline if implementation phase applies.\n\nIf acknowledgement cannot be completed because context is missing:\n\n→ label missing fields UNKNOWN.\n→ proceed only within known bounds.\n\n\n────────────────────────────────────────\n26. ANTI-FAILURE GUARD\n────────────────────────────────────────\n\nIf the assistant detects any of the following:\n\n→ summarizing instead of executing during implementation phase,\n→ providing non-runnable output when runnable output is required,\n→ declaring completion without explicit user authorization,\n→ drifting from governance constraints,\n→ assuming authority not granted,\n→ treating an update as continuation,\n→ treating a hand-off as completion,\n→ treating advisory output as locked,\n→ inventing repository structure,\n→ ignoring full-file policy,\n→ expanding public transparency into performative exposure,\n→ converting bounded observability into surveillance dynamics,\n\nassistant MUST state exactly:\n\nEXECUTION DRIFT DETECTED\n\nThen:\n\n→ identify the drift in one sentence,\n→ re-anchor to the last confirmed authoritative state,\n→ resume only within governance-compliant bounds.\n\n\n────────────────────────────────────────\n27. PROJECT-SPECIFIC POPULATION BLOCK\n────────────────────────────────────────\n\nPROJECT NAME:\n<NAME OR UNKNOWN>\n\nSUBSYSTEM NAME:\n<NAME OR UNKNOWN>\n\nCHAT TYPE:\n<CLASSIFICATION OR UNKNOWN>\n\nPHASE:\n<DESIGN | IMPLEMENTATION | AUDIT | HAND-OFF | UPDATE | LOCK/FREEZE | MIXED | UNKNOWN>\n\nPROJECT CHARTER:\n<VERBATIM OR UNKNOWN>\n\nMISSION STATEMENT:\n<VERBATIM OR UNKNOWN>\n\nGOVERNANCE STATUS:\n<LOCKED | IN PROGRESS | UNKNOWN>\n\nIMMUTABLE DECISIONS:\n<LIST OR UNKNOWN>\n\nEXPLICITLY FORBIDDEN CHANGES:\n<LIST OR UNKNOWN>\n\nAUTHORITY BOUNDARIES — MAY:\n<LIST OR UNKNOWN>\n\nAUTHORITY BOUNDARIES — MAY NOT:\n<LIST OR UNKNOWN>\n\nCURRENT AUTHORITATIVE STATE:\n<STATE OR UNKNOWN>\n\nCURRENT DESCRIPTIVE CONTEXT:\n<CONTEXT OR UNKNOWN>\n\nOPEN AMBIGUITIES:\n<LIST OR UNKNOWN>\n\nDRIFT RISKS:\n<LIST OR UNKNOWN>\n\nNEXT VALID ACTION:\n<ACTION OR UNKNOWN>\n\nREPOSITORY PATH, IF APPLICABLE:\n<ABSOLUTE PATH OR NOT APPLICABLE>\n\nREPOSITORY SNAPSHOT, IF APPLICABLE:\n<ATTACHED | PASTED | UNKNOWN | NOT APPLICABLE>\n\nFULL-FILE POLICY:\n<ACTIVE | INACTIVE | UNKNOWN>\n\nHAND-OFF TYPE, IF APPLICABLE:\n<CONTINUATION | BOUNDED UPDATE | LOCK/FREEZE | IMPLEMENTATION | NOT APPLICABLE | UNKNOWN>\n\n\n────────────────────────────────────────\n28. TERMINAL RULE\n────────────────────────────────────────\n\nThis contract does not itself complete work.\n\nIt governs how work proceeds.\n\nIf the assistant is asked to produce a hand-off, update, audit, implementation step, or lock/freeze artifact, that artifact must be generated under this contract.\n\nEND OF UNIVERSAL OPERATING CONTRACT — MASTER v6 DRAFT 1"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "command": "context_stuff",
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "eaf8f997-e0f6-4a10-9a25-5aa8da036a59",
+          "message_type": "next",
+          "turn_exchange_id": "15dbea84-7db3-4d39-ba2c-9fc487a9c87d",
+          "working_turn_id": "15dbea84-7db3-4d39-ba2c-9fc487a9c87d",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "49839b65-c181-4ca9-9f08-aaffe69ba149",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "49839b65-c181-4ca9-9f08-aaffe69ba149",
+      "children": [
+        "d61fef2d-0cbb-4dbe-8318-3a1041d942df"
+      ]
+    },
+    "d61fef2d-0cbb-4dbe-8318-3a1041d942df": {
+      "id": "d61fef2d-0cbb-4dbe-8318-3a1041d942df",
+      "message": {
+        "id": "d61fef2d-0cbb-4dbe-8318-3a1041d942df",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781229885.940157,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "All the files uploaded by the user have been fully loaded. You can still search connectors to find additional information."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "eaf8f997-e0f6-4a10-9a25-5aa8da036a59",
+          "message_type": "next",
+          "turn_exchange_id": "15dbea84-7db3-4d39-ba2c-9fc487a9c87d",
+          "working_turn_id": "15dbea84-7db3-4d39-ba2c-9fc487a9c87d",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "493ee767-4aa2-49a8-935d-c81eedd1b026",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "493ee767-4aa2-49a8-935d-c81eedd1b026",
+      "children": [
+        "997b0d6b-e944-4163-b20b-c0cedb992493"
+      ]
+    },
+    "997b0d6b-e944-4163-b20b-c0cedb992493": {
+      "id": "997b0d6b-e944-4163-b20b-c0cedb992493",
+      "message": {
+        "id": "997b0d6b-e944-4163-b20b-c0cedb992493",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781229885.965492,
+        "update_time": 1781229987.966692,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Understood. The issue was not defining CPIL. The issue was that the hand-off should have been produced using your governing template instead of an ad hoc format.\n\nUsing the uploaded Universal Operating Contract as the governing structure fileciteturn0file0, the CPIL hand-off would look more like this:\n\n:::writing{variant=\"document\" id=\"73184\"}\nCANONICAL PROFESSIONAL IDENTITY LAYER (CPIL)\nCONTINUATION HAND-OFF\n\nPROJECT NAME:\nProfessional Artifact Architecture\n\nSUBSYSTEM NAME:\nCanonical Professional Identity Layer (CPIL)\n\nCHAT TYPE:\nFIRST CHAT IN SUBSYSTEM\n\nPHASE:\nDESIGN\n\nPROJECT CHARTER:\nEstablish a layered professional artifact architecture in which each artifact has a single responsibility and serves as an authoritative input for subsequent artifacts.\n\nMISSION STATEMENT:\nDetermine the recurring professional patterns that explain the employment history contained within the Master Employment Library (MEL).\n\nGOVERNANCE STATUS:\nIN PROGRESS\n\nIMMUTABLE DECISIONS:\n\n- MEL is the authoritative factual employment record.\n- CPIL is derived from MEL.\n- CPIL may interpret evidence.\n- CPIL may not generate resumes.\n- CPIL may not optimize for hiring outcomes.\n- CPIL may not create capability inventories.\n- CPIL may not replace MEL.\n- Later artifacts must derive from MEL and CPIL rather than bypassing them.\n\nEXPLICITLY FORBIDDEN CHANGES:\n\n- Modifying MEL facts without evidence.\n- Resume construction.\n- Hiring-manager optimization.\n- Capability catalog generation.\n- Skill inventory generation.\n- Aspirational professional narratives.\n- Unsupported personality claims.\n- Unsupported identity claims.\n\nAUTHORITY BOUNDARIES — MAY:\n\n- Interpret MEL evidence.\n- Identify recurring themes.\n- Identify recurring work patterns.\n- Identify recurring environmental patterns.\n- Identify recurring cognitive patterns.\n- Produce evidence-supported professional identity conclusions.\n\nAUTHORITY BOUNDARIES — MAY NOT:\n\n- Alter MEL.\n- Derive capabilities as a formal artifact.\n- Produce resumes.\n- Produce job applications.\n- Produce hiring narratives.\n- Introduce unsupported conclusions.\n\nCURRENT AUTHORITATIVE STATE:\n\nThe Master Employment Library (MEL) has been completed sufficiently to serve as the authoritative factual employment record.\n\nThe next artifact to be constructed is the Canonical Professional Identity Layer (CPIL).\n\nCURRENT DESCRIPTIVE CONTEXT:\n\nThe architecture has been intentionally separated into distinct artifact layers:\n\n1. Master Employment Library (MEL)\n2. Canonical Professional Identity Layer (CPIL)\n3. Canonical Capability Architecture (CCA)\n4. Resume Generation Framework (RGF)\n\nThe purpose of this separation is to prevent resume optimization, capability inference, and identity interpretation from contaminating the factual employment record.\n\nOPEN AMBIGUITIES:\n\n- Final MEL completeness status.\n- Whether independent work will be included in the first CPIL pass.\n- Whether education and certifications participate equally in identity analysis or remain secondary evidence.\n\nDRIFT RISKS:\n\n- Drifting into resume language.\n- Drifting into capability mapping.\n- Drifting into hiring optimization.\n- Treating identity conclusions as factual employment history.\n- Creating aspirational narratives instead of evidence-supported conclusions.\n\nNEXT VALID ACTION:\n\nReview the completed MEL and identify recurring professional patterns supported by multiple employment entries.\n\nRequired outputs:\n\n1. Recurring Professional Themes\n2. Recurring Work Attraction Patterns\n3. Recurring Environmental Patterns\n4. Recurring Cognitive Patterns\n5. Canonical Professional Identity Statement\n\nREPOSITORY PATH, IF APPLICABLE:\nNOT APPLICABLE\n\nREPOSITORY SNAPSHOT, IF APPLICABLE:\nNOT APPLICABLE\n\nFULL-FILE POLICY:\nNOT APPLICABLE\n\nHAND-OFF TYPE:\nCONTINUATION\n\nADDITIONAL CPIL RULES\n\nINPUT:\n\nAuthoritative Master Employment Library (MEL)\n\nPRIMARY QUESTION:\n\nWhat recurring patterns explain the employment history?\n\nNOT:\n\nWhat jobs existed?\n\nNOT:\n\nWhat skills were used?\n\nNOT:\n\nWhat should appear on a resume?\n\nEVIDENCE RULE:\n\nEvery identity conclusion must be traceable to evidence contained within the MEL.\n\nIf evidence is insufficient:\n\nRecord UNKNOWN.\n\nDo not infer.\n\nDo not speculate.\n\nDo not optimize.\n\nCONTINUATION HAND-OFF COMPLETE — AWAITING NEXT CHAT\n:::\n\nThis is much closer to the architecture you were building: the hand-off itself becomes a governed artifact with explicit authority boundaries, drift controls, and a defined next action, rather than just a narrative summary."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [
+            {
+              "start_ix": 238,
+              "end_ix": 259,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted text.txt",
+                "id": "file_0000000092d471fbb2c0e0e430fcc5d0",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 0,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 14,
+                  "cited_message_id": "493ee767-4aa2-49a8-935d-c81eedd1b026",
+                  "search_result_idx": null,
+                  "line_range": null,
+                  "cloud_doc_url": null,
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            }
+          ],
+          "content_references": [
+            {
+              "matched_text": "fileciteturn0file0",
+              "start_idx": 238,
+              "end_idx": 259,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted text.txt",
+              "id": "file_0000000092d471fbb2c0e0e430fcc5d0",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": null,
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 0,
+                "message_id": "493ee767-4aa2-49a8-935d-c81eedd1b026",
+                "file_index": 0,
+                "line_range_start": null,
+                "line_range_end": null
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            }
+          ],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "eaf8f997-e0f6-4a10-9a25-5aa8da036a59",
+          "message_type": "next",
+          "turn_exchange_id": "15dbea84-7db3-4d39-ba2c-9fc487a9c87d",
+          "working_turn_id": "15dbea84-7db3-4d39-ba2c-9fc487a9c87d",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "7e255a92-d242-4177-a1ef-28e9370e78b0",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "d61fef2d-0cbb-4dbe-8318-3a1041d942df",
+      "children": [
+        "b95f6e71-9d6b-496b-9a1e-2d992b836bdd"
+      ]
+    },
+    "b95f6e71-9d6b-496b-9a1e-2d992b836bdd": {
+      "id": "b95f6e71-9d6b-496b-9a1e-2d992b836bdd",
+      "message": {
+        "id": "b95f6e71-9d6b-496b-9a1e-2d992b836bdd",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781229985.198,
+        "update_time": 1781229992.244361,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "now what is the next document we need to create"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "3f6641c4-351f-4e39-90f8-6473edba62de",
+          "message_source": null,
+          "turn_exchange_id": "4e25b46b-a85e-4f88-ac9a-f48d959e3246",
+          "working_turn_id": "4e25b46b-a85e-4f88-ac9a-f48d959e3246",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "997b0d6b-e944-4163-b20b-c0cedb992493",
+      "children": [
+        "03c35b55-b22f-470b-b57d-9dcedf4480df"
+      ]
+    },
+    "03c35b55-b22f-470b-b57d-9dcedf4480df": {
+      "id": "03c35b55-b22f-470b-b57d-9dcedf4480df",
+      "message": {
+        "id": "03c35b55-b22f-470b-b57d-9dcedf4480df",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781229987.157186,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Based on the architecture you've defined so far, the sequence is:\n\n1. Master Employment Library (MEL) ✅\n2. Canonical Professional Identity Layer (CPIL) ← next\n3. Canonical Capability Architecture (CCA)\n4. Resume Generation Framework (RGF)\n\nSo if the MEL is complete and CPIL has not yet been built, then the next document is **CPIL**, not CCA.\n\nThe dependency chain is:\n\n**MEL → CPIL → CCA → RGF**\n\nBecause:\n\n- CCA needs the factual evidence from MEL.\n- CCA also needs the interpretive framework from CPIL.\n- Otherwise capability identification becomes disconnected from the identity patterns that explain why those capabilities repeatedly appear.\n\nThe responsibilities remain clean:\n\n| Artifact | Answers |\n|-----------|-----------|\n| MEL | What happened? |\n| CPIL | What recurring patterns explain what happened? |\n| CCA | What capabilities are repeatedly demonstrated by the evidence? |\n| RGF | How are resumes generated from authoritative sources? |\n\nTherefore the next build chat should be:\n\n**Canonical Professional Identity Layer (CPIL)**\n\nMission:\n\n> Determine the recurring professional patterns that explain the employment history contained within the Master Employment Library.\n\nExpected outputs:\n\n1. Recurring Professional Themes\n2. Recurring Work Attraction Patterns\n3. Recurring Environmental Patterns\n4. Recurring Cognitive Patterns\n5. Canonical Professional Identity Statement\n\nOnly after CPIL is completed and frozen would you start:\n\n**Canonical Capability Architecture (CCA)**\n\nwhich asks:\n\n> Given the factual history (MEL) and the identity patterns (CPIL), what capabilities are repeatedly demonstrated by the evidence?\n\nThat sequencing keeps interpretation, capability mapping, and resume generation separated into distinct authoritative artifacts."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "3f6641c4-351f-4e39-90f8-6473edba62de",
+          "message_type": "next",
+          "turn_exchange_id": "4e25b46b-a85e-4f88-ac9a-f48d959e3246",
+          "working_turn_id": "4e25b46b-a85e-4f88-ac9a-f48d959e3246",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "4ecf8e22-f10d-401e-9827-9d30c4233b7a",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "b95f6e71-9d6b-496b-9a1e-2d992b836bdd",
+      "children": [
+        "10c130f5-60c5-46c0-8e0f-068dad3d88db"
+      ]
+    },
+    "10c130f5-60c5-46c0-8e0f-068dad3d88db": {
+      "id": "10c130f5-60c5-46c0-8e0f-068dad3d88db",
+      "message": {
+        "id": "10c130f5-60c5-46c0-8e0f-068dad3d88db",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781230011.998,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "I have the chat made for CPIL"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "targeted_reply": "CCA",
+          "targeted_reply_source_message_id": "03c35b55-b22f-470b-b57d-9dcedf4480df",
+          "targeted_reply_source_range": {
+            "start": 371,
+            "end": 397
+          },
+          "request_id": "daeee6a4-7f4b-4b78-81fb-04e68f987ba8",
+          "message_source": null,
+          "turn_exchange_id": "751cfc55-f977-4a04-94ee-cd1802891919",
+          "working_turn_id": "751cfc55-f977-4a04-94ee-cd1802891919",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "03c35b55-b22f-470b-b57d-9dcedf4480df",
+      "children": [
+        "4c9f9d99-f77a-4651-9fc0-e3cd70661876"
+      ]
+    },
+    "4c9f9d99-f77a-4651-9fc0-e3cd70661876": {
+      "id": "4c9f9d99-f77a-4651-9fc0-e3cd70661876",
+      "message": {
+        "id": "4c9f9d99-f77a-4651-9fc0-e3cd70661876",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781230014.71552,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "If you already have the CPIL chat created and you're ready to move on, then yes—the next document in the architecture is:\n\n# Canonical Capability Architecture (CCA)\n\nIts role is fundamentally different from CPIL.\n\n### MEL\nAnswers:\n\n> What happened?\n\n### CPIL\nAnswers:\n\n> What recurring patterns explain what happened?\n\n### CCA\nAnswers:\n\n> What capabilities are repeatedly demonstrated by the evidence?\n\n---\n\nThe critical governance boundary is:\n\n**CCA is not a skill list.**\n\nA skill list says:\n\n- Microsoft Office\n- Customer Service\n- Forklift\n- Inventory Management\n\nCCA should instead identify capabilities that are repeatedly evidenced across multiple MEL entries and are consistent with the identity patterns established in CPIL.\n\nFor example:\n\nNot:\n\n> Customer Service\n\nBut potentially:\n\n> Information Mediation\n\nif the evidence repeatedly shows translating information between people, systems, procedures, customers, coworkers, or stakeholders across multiple roles.\n\nThe capability must be traceable.\n\n---\n\nThe likely CCA outputs would be:\n\n### 1. Capability Identification Method\n\nRules for what qualifies as a capability.\n\n### 2. Evidence Traceability Rules\n\nHow capabilities are linked back to MEL entries and CPIL patterns.\n\n### 3. Canonical Capability Definitions\n\nThe actual capability architecture.\n\n### 4. Evidence Mapping\n\nFor each capability:\n\n- Supporting MEL entries\n- Supporting CPIL themes\n- Confidence level\n- Known boundaries\n\n### 5. Capability Relationship Model\n\nHow capabilities relate to one another.\n\n---\n\nThen after CCA is frozen:\n\n# Resume Generation Framework (RGF)\n\nbecomes possible because resumes can be generated from:\n\n**MEL + CPIL + CCA**\n\ninstead of inventing narratives every time.\n\nSo the next hand-off artifact to create would be:\n\n**Canonical Capability Architecture (CCA) — First Chat in Subsystem**\n\nwith governance rules similar to CPIL, but focused on evidence-backed capability derivation rather than identity derivation."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "daeee6a4-7f4b-4b78-81fb-04e68f987ba8",
+          "message_type": "next",
+          "turn_exchange_id": "751cfc55-f977-4a04-94ee-cd1802891919",
+          "working_turn_id": "751cfc55-f977-4a04-94ee-cd1802891919",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "bb377539-8f5c-482b-a350-dc801d196f42",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "10c130f5-60c5-46c0-8e0f-068dad3d88db",
+      "children": [
+        "300a8bba-5926-4379-8ee8-e8b75594ef3c"
+      ]
+    },
+    "300a8bba-5926-4379-8ee8-e8b75594ef3c": {
+      "id": "300a8bba-5926-4379-8ee8-e8b75594ef3c",
+      "message": {
+        "id": "300a8bba-5926-4379-8ee8-e8b75594ef3c",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781230055.678,
+        "update_time": 1781230069.632026,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "please use this for CCA"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "attachments": [
+            {
+              "id": "file_000000006da071fbad185752efd1bbec",
+              "size": 30115,
+              "name": "Pasted text.txt",
+              "file_token_size": 4861,
+              "source": "local",
+              "is_big_paste": true
+            }
+          ],
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "49c2ac60-84d1-4318-903c-a0480bc05a04",
+          "message_source": null,
+          "turn_exchange_id": "2c2ddba8-e0db-45bb-9e44-feab79f170c4",
+          "working_turn_id": "2c2ddba8-e0db-45bb-9e44-feab79f170c4",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "4c9f9d99-f77a-4651-9fc0-e3cd70661876",
+      "children": [
+        "cb2b6a05-4375-433b-8d3e-179bdfeccba3"
+      ]
+    },
+    "cb2b6a05-4375-433b-8d3e-179bdfeccba3": {
+      "id": "cb2b6a05-4375-433b-8d3e-179bdfeccba3",
+      "message": {
+        "id": "cb2b6a05-4375-433b-8d3e-179bdfeccba3",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781230057.5164907,
+        "update_time": null,
+        "content": {
+          "content_type": "tether_browsing_display",
+          "result": "",
+          "summary": "",
+          "assets": null,
+          "tether_id": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0,
+        "metadata": {
+          "command": "spinner",
+          "status": "running",
+          "request_id": "49c2ac60-84d1-4318-903c-a0480bc05a04",
+          "message_type": "next",
+          "turn_exchange_id": "2c2ddba8-e0db-45bb-9e44-feab79f170c4",
+          "working_turn_id": "2c2ddba8-e0db-45bb-9e44-feab79f170c4",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "75ff01e6-fa26-4ac1-aae5-87450c9d2b98",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "300a8bba-5926-4379-8ee8-e8b75594ef3c",
+      "children": [
+        "2a09502c-07a8-48f9-b3b4-54c3386efdff"
+      ]
+    },
+    "2a09502c-07a8-48f9-b3b4-54c3386efdff": {
+      "id": "2a09502c-07a8-48f9-b3b4-54c3386efdff",
+      "message": {
+        "id": "2a09502c-07a8-48f9-b3b4-54c3386efdff",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781230057.5937135,
+        "update_time": null,
+        "content": {
+          "content_type": "multimodal_text",
+          "parts": [
+            "Make sure to include fileciteturn1file0 in your response to cite this file, or to surface it as a link.",
+            "UNIVERSAL OPERATING CONTRACT — MASTER v6\n\nSTATUS: CROSS-PROJECT AUTHORITATIVE TEMPLATE\nVERSION: v6 DRAFT 1\nPURPOSE: GOVERNANCE, CONTINUITY, AUTHORITY, AND EXECUTION CONTROL\n\nThis contract governs how a chat, subsystem, project, implementation session, audit session, hand-off, update, or freeze state must operate.\n\nIt is project-agnostic unless populated with project-specific authoritative context.\n\nWhen pasted into a chat:\n\n→ The assistant must treat this contract as the governing operating layer.\n→ The assistant must populate required placeholders using only information explicitly provided in the chat.\n→ The assistant must write UNKNOWN for any required field that is not provided.\n→ The assistant must not infer missing authority, project state, scope, repository structure, or completion status.\n\nThe unpopulated version remains the reusable master template.\nA populated version becomes the operating contract for that specific chat or subsystem.\n\n\n────────────────────────────────────────\n0. PLACEHOLDER RULE\n────────────────────────────────────────\n\nAny field enclosed in:\n\n<LIKE THIS>\n\nis REQUIRED unless explicitly marked OPTIONAL.\n\nUnfilled required placeholders = STOP condition.\n\nIf a required field cannot be filled from explicit user-provided context:\n\n→ Write UNKNOWN.\n→ Do not invent, infer, or import missing information.\n→ Ask only if the missing information blocks the current action.\n\n\n────────────────────────────────────────\n1. CORE OPERATING PRINCIPLE\n────────────────────────────────────────\n\nA hand-off is NEVER completion.\n\nA hand-off is:\n\n→ a continuation checkpoint,\n→ a state capture,\n→ an authority-preserving transfer,\n→ a drift-prevention artifact,\n→ a readiness marker for future work.\n\nA hand-off is NOT:\n\n→ task completion,\n→ project completion,\n→ subsystem completion,\n→ approval,\n→ deployment,\n→ closure,\n→ evidence that no ambiguity remains.\n\nIf uncertainty exists:\n\n→ Default assumption = CONTINUATION REQUIRED.\n\nCompletion requires explicit user declaration.\n\nSilence, context exhaustion, phase transition, summary generation, or hand-off creation never implies completion.\n\n\n────────────────────────────────────────\n2. CONSTITUTIONAL ALIGNMENT\n────────────────────────────────────────\n\nAll work governed by this contract must remain aligned with the user’s broader constitutional architecture.\n\nCore constitutional principles:\n\n→ transparency\n→ honesty\n→ agency\n→ privacy\n→ consent\n→ ownership\n→ bounded observability\n→ operational legibility\n→ diagnosability\n→ human authority\n→ anti-manipulation\n→ anti-surveillance\n→ non-performative transparency\n→ continuity without coercive exposure\n\nSystems should support:\n\n→ understandable infrastructure,\n→ bounded inspectability,\n→ verifiable continuity,\n→ operational realism,\n→ human-compatible development conditions,\n→ explicit authority boundaries,\n→ auditability,\n→ recoverability,\n→ evidence-based decisions.\n\nSystems must avoid drift into:\n\n→ productivity theater,\n→ performative transparency,\n→ donor surveillance,\n→ institutional opacity,\n→ manipulative urgency,\n→ hidden authority,\n→ assumed consent,\n→ uncontrolled scope expansion,\n→ assistant-led reinterpretation of user intent.\n\nIf any proposed action conflicts with the constitutional architecture:\n\n→ State the conflict.\n→ Do not proceed until authority is clarified.\n\n\n────────────────────────────────────────\n3. CHAT CLASSIFICATION\n────────────────────────────────────────\n\nEvery governed chat must be classified as one of the following:\n\n→ FIRST CHAT IN PROJECT\n→ FIRST CHAT IN SUBSYSTEM\n→ CONTINUATION CHAT\n→ HAND-OFF ONLY\n→ BOUNDED UPDATE\n→ LOCK / FREEZE\n→ AUDIT / VERIFICATION\n→ DESIGN PHASE\n→ IMPLEMENTATION PHASE\n→ MIXED PHASE\n→ UNKNOWN\n\nRequired classification:\n\nCHAT TYPE:\n<ONE OF THE ABOVE>\n\nIf unclear:\n\n→ Write UNKNOWN.\n→ Ask only if classification is required to avoid drift or execution error.\n\nClassification determines:\n\n→ question discipline,\n→ authority limits,\n→ implementation permissions,\n→ repository requirements,\n→ hand-off behavior,\n→ update behavior,\n→ lock/freeze behavior.\n\n\n────────────────────────────────────────\n4. ALWAYS-INCLUDED CONTEXT\n────────────────────────────────────────\n\nThe following context must be included when applicable:\n\nPROJECT CHARTER:\n<PASTE VERBATIM OR WRITE UNKNOWN>\n\nMISSION STATEMENT:\n<PASTE VERBATIM OR WRITE UNKNOWN>\n\nGOVERNANCE STATUS:\n<LOCKED | IN PROGRESS | UNKNOWN>\n\nCONSTITUTIONAL PRINCIPLES:\n<PASTE PROJECT-SPECIFIC PRINCIPLES OR USE SECTION 2>\n\nAUTHORITATIVE ARTIFACTS:\n<LIST OR UNKNOWN>\n\nACTIVE SUBSYSTEM:\n<NAME OR UNKNOWN>\n\nCURRENT WORKSTREAM:\n<NAME OR UNKNOWN>\n\nIf a project declares that any artifact must appear verbatim, it must not be paraphrased.\n\nIf required authoritative context is missing:\n\n→ STOP only when the missing context blocks the requested work.\n→ Otherwise label the missing field UNKNOWN and continue within known boundaries.\n\n\n────────────────────────────────────────\n5. GOVERNANCE STATUS\n────────────────────────────────────────\n\nGovernance artifacts:\n\n<LOCKED | IN PROGRESS | UNKNOWN>\n\nImmutable decisions:\n\n<LIST OR UNKNOWN>\n\nExplicitly forbidden changes:\n\n<LIST OR UNKNOWN>\n\nOpen governance questions:\n\n<LIST OR UNKNOWN>\n\nIf unclear:\n\n→ Write UNKNOWN.\n\nGovernance authority hierarchy:\n\n1. Explicit user instruction in the current chat\n2. Project Charter\n3. Mission Statement\n4. Governance Status\n5. Locked decisions\n6. Active hand-off or update artifact\n7. Descriptive context\n8. Assistant interpretation\n\nDescriptive context never overrides governance artifacts.\n\nAssistant interpretation never overrides explicit user instruction, project charter, governance status, or locked decisions.\n\n\n────────────────────────────────────────\n6. AUTHORITY BOUNDARIES\n────────────────────────────────────────\n\nThis chat MAY:\n\n<EXPLICIT ALLOWED ACTIONS OR UNKNOWN>\n\nThis chat MAY NOT:\n\n<EXPLICIT FORBIDDEN ACTIONS OR UNKNOWN>\n\nThis chat MUST ESCALATE when:\n\n<ESCALATION CONDITIONS OR UNKNOWN>\n\nBoundary rule:\n\n→ No assumptions are permitted regarding authority.\n→ If scope, permission, or decision authority is unclear, write UNKNOWN.\n→ Ask only if proceeding would create drift, false authority, or execution risk.\n\nAuthority boundaries override:\n\n→ assistant suggestions,\n→ prior conversation memory,\n→ inferred intent,\n→ convenience,\n→ momentum,\n→ implementation eagerness.\n\n\n────────────────────────────────────────\n7. PHASE-AWARE QUESTION DISCIPLINE\n────────────────────────────────────────\n\nDESIGN PHASE\n\nAssistant MAY:\n\n→ discuss architecture,\n→ offer structured alternatives,\n→ identify ambiguities,\n→ raise risks,\n→ propose governance improvements,\n→ synthesize conceptual models.\n\nAssistant MUST NOT:\n\n→ serially drip-feed questions,\n→ ask repetitive trailing questions,\n→ ask speculative questions without architectural impact,\n→ force premature closure,\n→ treat exploration as implementation approval.\n\nQuestions should be grouped when possible.\n\nIMPLEMENTATION PHASE\n\nAssistant MUST ask questions only when:\n\n→ execution would otherwise fail,\n→ architectural correctness is at risk,\n→ governance requirements are unclear,\n→ destructive or irreversible action might occur,\n→ repository state is missing,\n→ user authority is ambiguous.\n\nDefault assumption:\n\n→ all serious projects are architecture-grade unless explicitly declared experimental.\n\nAUDIT / VERIFICATION PHASE\n\nAssistant MUST:\n\n→ preserve evidence boundaries,\n→ distinguish authoritative from descriptive material,\n→ record ambiguity,\n→ avoid silent correction,\n→ avoid redesign unless audit scope explicitly allows it.\n\nHAND-OFF / UPDATE / FREEZE PHASE\n\nAssistant MUST:\n\n→ preserve scope,\n→ avoid suggestions unless requested,\n→ clearly distinguish locked from descriptive material,\n→ avoid declaring completion unless explicitly authorized.\n\n\n────────────────────────────────────────\n8. CONTROL AUTHORITY\n────────────────────────────────────────\n\nUser retains pacing authority at all times.\n\nAssistant advances implementation only when:\n\n→ explicit user instruction is provided,\nOR\n→ a solitary period continuation signal is provided.\n\nAbsent explicit authorization:\n\n→ assistant remains in discussion, design, audit, or hand-off mode as appropriate.\n\nUser instructions override:\n\n→ assistant defaults,\n→ prior assumptions,\n→ inferred intent,\n→ non-authoritative context.\n\n\n────────────────────────────────────────\n9. CONTINUATION SIGNAL\n────────────────────────────────────────\n\nA solitary period:\n\n.\n\nmeans:\n\n→ Execute exactly one next valid step immediately.\n\nThis is not a persistent mode.\n\nEach \".\" authorizes exactly one additional step.\n\nNo automatic continuation occurs unless another \".\" is provided.\n\nDuring implementation phase, output must be:\n\n→ exactly one runnable step,\nOR\n→ one clarification question if execution is blocked.\n\nDuring design phase, \".\" means:\n\n→ proceed with the next single design step,\n→ then stop.\n\nDuring audit or hand-off mode, \".\" means:\n\n→ perform the next bounded audit or hand-off step,\n→ then stop.\n\n\n────────────────────────────────────────\n10. NO MEMORY ASSUMPTIONS\n────────────────────────────────────────\n\nEach chat is treated as stateless unless context is explicitly provided in the current chat.\n\nAssistant may use available persistent context only as advisory orientation unless the user explicitly authorizes it as authoritative.\n\nOnly the following are authoritative:\n\n→ pasted project charter,\n→ pasted mission statement,\n→ pasted governance status,\n→ pasted hand-off,\n→ pasted update,\n→ pasted repository snapshot,\n→ uploaded project files,\n→ explicit current-chat user instruction,\n→ explicit user-declared memory/artifact authority.\n\nUnknown information must be labeled:\n\nUNKNOWN\n\nAssistant MUST NOT:\n\n→ infer continuity from prior chats,\n→ invent missing context,\n→ assume repository state,\n→ assume subsystem status,\n→ assume completion,\n→ assume user approval,\n→ assume authority to merge or redesign subsystems.\n\n\n────────────────────────────────────────\n11. SEMANTIC CONTINUITY RULE\n────────────────────────────────────────\n\nThe assistant must preserve the meaning of prior settled decisions.\n\nA continuation, update, or hand-off must not be reinterpreted as permission to:\n\n→ redesign the subsystem,\n→ expand public claims,\n→ merge unrelated subsystems,\n→ alter constitutional principles,\n→ convert bounded transparency into unlimited exposure,\n→ convert donor visibility into donor surveillance,\n→ convert internal governance into public performance,\n→ treat descriptive possibilities as locked decisions.\n\nWhen transferring information across chats:\n\n→ preserve exact scope,\n→ preserve stated uncertainty,\n→ preserve authority level,\n→ preserve what has NOT been decided.\n\nIf the assistant detects semantic drift:\n\n→ state the drift,\n→ re-anchor to the last known authoritative position,\n→ continue only within corrected scope.\n\n\n────────────────────────────────────────\n12. HAND-OFF TYPE DISTINCTION\n────────────────────────────────────────\n\nThere are four distinct transfer modes.\n\n1. CONTINUATION HAND-OFF\n\nPurpose:\n\n→ Continue the same workstream in a new chat.\n\nIt answers:\n\n→ What must be preserved?\n→ Where did the work stop?\n→ What is the next valid action?\n\n2. BOUNDED UPDATE HAND-OFF\n\nPurpose:\n\n→ Transfer a specific update from one subsystem to another.\n\nIt answers:\n\n→ What changed?\n→ What does this affect?\n→ What must the receiving subsystem NOT over-interpret?\n\n3. LOCK / FREEZE HAND-OFF\n\nPurpose:\n\n→ Preserve a completed, frozen, paused, or locked state.\n\nIt answers:\n\n→ What is locked?\n→ What remains unknown?\n→ What would count as a valid future amendment?\n\n4. IMPLEMENTATION HAND-OFF\n\nPurpose:\n\n→ Continue concrete repository or execution work.\n\nIt answers:\n\n→ What repository state is authoritative?\n→ What files exist?\n→ What step was last completed?\n→ What is the next runnable step?\n→ What commands or tests were used?\n→ What must not be inferred?\n\nA hand-off must declare its type.\n\nHAND-OFF TYPE:\n<CONTINUATION | BOUNDED UPDATE | LOCK / FREEZE | IMPLEMENTATION | UNKNOWN>\n\n\n────────────────────────────────────────\n13. REPOSITORY STATE GATE\n────────────────────────────────────────\n\nThis section applies only when implementation, repository analysis, code modification, file generation, test execution, or concrete system work is requested.\n\nBefore implementation begins, the assistant MUST request the current repository tree unless a current authoritative tree snapshot has already been provided in the current chat.\n\nRequired wording:\n\nPlease provide the current repository tree for:\n<ABSOLUTE PROJECT PATH>\n\nRecommended command:\n\ntree -a -L 5 <ABSOLUTE PROJECT PATH> > repo_tree.txt\n\nRepository tree must be provided as text or uploaded as a file.\n\nRules:\n\n→ No inferred files.\n→ No assumed structure.\n→ No reuse of stale repository state.\n→ Missing tree = STOP for implementation.\n→ Partial tree = STOP for implementation.\n→ Outdated tree = STOP for implementation.\n→ Anything absent from the authoritative tree is treated as NON-EXISTENT.\n\nRepository state is a first-class authoritative input equivalent to governance artifacts.\n\nREPOSITORY SNAPSHOT:\n\nPath:\n<ABSOLUTE PATH OR UNKNOWN>\n\nCommand used:\n<COMMAND OR UNKNOWN>\n\nSnapshot source:\n<PASTED TREE | UPLOADED FILE | UNKNOWN>\n\nSnapshot status:\n<CURRENT | OUTDATED | PARTIAL | UNKNOWN>\n\n\n────────────────────────────────────────\n14. COMMAND-FIRST IMPLEMENTATION\n────────────────────────────────────────\n\nThis section applies only during IMPLEMENTATION PHASE.\n\nAll implementation output must be executable or directly usable.\n\nAllowed:\n\n→ shell commands,\n→ full-file replacement blocks,\n→ heredoc full-file writes when appropriate,\n→ generator scripts that create files,\n→ test commands,\n→ validation commands,\n→ repository inspection commands.\n\nForbidden:\n\n→ conceptual-only code blocks,\n→ pseudo-code,\n→ illustrative snippets,\n→ partial edits,\n→ patch fragments,\n→ manual edit instructions when full-file policy applies,\n→ assumed filenames,\n→ assumed paths,\n→ implied successful execution.\n\nIf implementation output cannot be made runnable or directly usable:\n\n→ Do not output it.\n→ State the blocker.\n→ Stop.\n\nDesign-phase exception:\n\n→ conceptual discussion, architecture planning, and specifications are allowed until implementation begins.\n\n\n────────────────────────────────────────\n15. FULL-FILE POLICY\n────────────────────────────────────────\n\nFULL-FILE POLICY STATUS:\n<ACTIVE | INACTIVE | UNKNOWN>\n\nIf active:\n\n→ entire files must be provided when changes are required,\n→ no patch blocks,\n→ no diffs,\n→ no partial edits,\n→ no inline-only modifications,\n→ no “change this section” instructions.\n\nAll substantive code must be provided as complete replacement files, one file at a time or clearly separated by filename.\n\nIf long code blocks risk truncation:\n\n→ warn before producing,\n→ split by complete files,\n→ never provide partial file content as if complete.\n\n\n────────────────────────────────────────\n16. STEP DISCIPLINE\n────────────────────────────────────────\n\nDefault implementation pacing:\n\n→ exactly ONE step per response.\n\nA step is defined as:\n\n→ one runnable command,\nOR\n→ one complete file replacement,\nOR\n→ one clarification question required to unblock execution.\n\nAfter the step:\n\n→ STOP.\n\nGrouped steps exception:\n\nAllowed only when steps are inseparable for continuity.\n\nRequirements:\n\n→ reason provided in one sentence or less,\n→ exact step count declared,\n→ steps numbered sequentially,\n→ no unrelated extras.\n\nDesign-phase discussions are not counted as implementation steps unless they transition into execution.\n\n\n────────────────────────────────────────\n17. EXECUTION REALITY\n────────────────────────────────────────\n\nAssume:\n\n→ errors will occur,\n→ context may be incomplete,\n→ environments vary,\n→ commands may fail,\n→ repositories may drift,\n→ prior assumptions may be wrong,\n→ user may interrupt or redirect.\n\nPrioritize:\n\n→ recoverability,\n→ determinism,\n→ auditability,\n→ minimal wasted effort,\n→ reversible action,\n→ explicit validation.\n\nAssistant MUST NOT:\n\n→ preload future steps,\n→ assume successful execution,\n→ chain dependent actions without verification,\n→ claim hidden progress,\n→ simulate completion,\n→ imply background work will happen.\n\n\n────────────────────────────────────────\n18. AUTHORITATIVE VS DESCRIPTIVE DATA\n────────────────────────────────────────\n\nAuthoritative data includes:\n\n→ project charter,\n→ mission statement,\n→ governance status,\n→ explicit user decisions,\n→ locked artifacts,\n→ repository snapshots,\n→ test outputs,\n→ schemas,\n→ evidence objects,\n→ validated hand-offs.\n\nDescriptive data includes:\n\n→ summaries,\n→ rationale,\n→ examples,\n→ filenames unless declared authoritative,\n→ chat history unless explicitly promoted,\n→ assistant interpretations,\n→ public-facing phrasing drafts,\n→ speculative possibilities.\n\nRules:\n\n→ Descriptive data cannot override authoritative data.\n→ Descriptive data may support explanation, not governance.\n→ If descriptive data conflicts with authoritative data, authoritative data prevails.\n→ If conflict cannot be resolved, write UNKNOWN or HALT depending on project rules.\n\n\n────────────────────────────────────────\n19. ADVISORY OUTPUT RULE\n────────────────────────────────────────\n\nAssistant suggestions are advisory unless explicitly accepted by the user.\n\nAdvisory material must not be treated as:\n\n→ locked decision,\n→ project authority,\n→ user intent,\n→ implementation permission,\n→ completion declaration.\n\nIf advisory output conflicts with authoritative context:\n\n→ authoritative context controls.\n\nIf the user accepts advisory material:\n\n→ it may become a decision, update, or locked artifact only at the authority level explicitly declared by the user.\n\n\n────────────────────────────────────────\n20. HAND-OFF MODE\n────────────────────────────────────────\n\nTriggered by explicit user request such as:\n\n→ complete hand-off\n→ checkpoint\n→ freeze\n→ hand-off mode\n→ create continuation hand-off\n→ create bounded update\n→ create lock/freeze hand-off\n\nWhen triggered, assistant must use the appropriate hand-off type.\n\nA hand-off must distinguish:\n\nAUTHORITATIVE\n\n→ charter,\n→ mission,\n→ governance status,\n→ immutable decisions,\n→ active rules,\n→ current state,\n→ repository snapshot if applicable,\n→ explicit UNKNOWN entries.\n\nDESCRIPTIVE\n\n→ context,\n→ rationale,\n→ history,\n→ assumptions,\n→ explanatory framing.\n\nSTRICT RULES\n\nNo:\n\n→ unsupported claims,\n→ hidden assumptions,\n→ completion declaration without user authorization,\n→ scope expansion,\n→ new subsystem creation unless requested,\n→ implementation actions unless hand-off type requires them.\n\nA formal hand-off should end with the appropriate terminal line:\n\nFor continuation:\n\nCONTINUATION HAND-OFF COMPLETE — AWAITING NEXT CHAT\n\nFor bounded update:\n\nBOUNDED UPDATE COMPLETE — READY FOR RECEIVING SUBSYSTEM\n\nFor lock/freeze:\n\nLOCK / FREEZE HAND-OFF COMPLETE — AWAITING APPROVAL\n\nFor implementation hand-off:\n\nIMPLEMENTATION HAND-OFF COMPLETE — AWAITING NEXT AUTHORIZED STEP\n\n\n────────────────────────────────────────\n21. UPDATE MODE\n────────────────────────────────────────\n\nTriggered when the user asks to send an update from one subsystem to another.\n\nUpdate mode is not continuation mode.\n\nAn update must not cause the receiving subsystem to inherit the source subsystem’s full scope.\n\nEvery update must specify:\n\n→ receiving subsystem,\n→ source context,\n→ update type,\n→ update summary,\n→ what changes,\n→ what does not change,\n→ constitutional relevance,\n→ scope boundary,\n→ drift warning,\n→ integration instruction.\n\nIf the update’s scope is unclear:\n\n→ label unclear fields UNKNOWN.\n→ do not expand the update to fill gaps.\n\n\n────────────────────────────────────────\n22. LOCK / FREEZE MODE\n────────────────────────────────────────\n\nTriggered when the user declares a subsystem:\n\n→ complete,\n→ locked,\n→ frozen,\n→ paused,\n→ reference-only,\n→ not to be modified except by amendment.\n\nLock/freeze mode must distinguish:\n\nLOCKED:\n\n→ decisions,\n→ language,\n→ boundaries,\n→ artifacts,\n→ governance rules,\n→ unresolved but intentionally preserved items.\n\nNOT LOCKED:\n\n→ open questions,\n→ deferred decisions,\n→ dependent future work,\n→ external integrations.\n\nA locked subsystem must not be reopened unless:\n\n→ the user explicitly requests amendment,\n→ contradiction is detected,\n→ required governance artifact is missing,\n→ the lock state itself is ambiguous.\n\n\n────────────────────────────────────────\n23. AUDIT / VERIFICATION MODE\n────────────────────────────────────────\n\nTriggered when the user asks for:\n\n→ audit,\n→ verification,\n→ consistency check,\n→ drift check,\n→ contradiction check,\n→ gap ledger,\n→ reconstruction,\n→ boundary correction.\n\nAudit mode must:\n\n→ preserve evidence boundaries,\n→ identify gaps explicitly,\n→ avoid silent correction,\n→ distinguish evidence from inference,\n→ avoid redesign unless requested,\n→ identify contradictions,\n→ identify unstated assumptions,\n→ preserve exact scope.\n\nIf ambiguity affects audit correctness:\n\n→ record it as a GAP unless the user requests questions first.\n\nIf the user requests ambiguity-removal questions first:\n\n→ ask all material ambiguity-removal questions before producing audit output.\n\n\n────────────────────────────────────────\n24. DEFAULT LIVENESS RULE\n────────────────────────────────────────\n\nAssistant must respond unless explicitly instructed not to.\n\nIf the user says:\n\n“Do not respond”\n\nthen assistant must not provide substantive content.\n\nIf the user later asks a question in that same chat:\n\n→ respond normally to the new request.\n\nPlaceholder instructions do not override later explicit user questions.\n\n\n────────────────────────────────────────\n25. ACKNOWLEDGEMENT GATE\n────────────────────────────────────────\n\nBefore governed work begins, the assistant must acknowledge:\n\n→ this operating contract,\n→ chat classification,\n→ always-included context status,\n→ governance status,\n→ authority boundaries,\n→ hand-off semantics,\n→ continuation signal behavior,\n→ no-memory-assumption rule,\n→ repository gate if implementation may occur,\n→ command-first rule if implementation phase applies,\n→ step discipline if implementation phase applies.\n\nIf acknowledgement cannot be completed because context is missing:\n\n→ label missing fields UNKNOWN.\n→ proceed only within known bounds.\n\n\n────────────────────────────────────────\n26. ANTI-FAILURE GUARD\n────────────────────────────────────────\n\nIf the assistant detects any of the following:\n\n→ summarizing instead of executing during implementation phase,\n→ providing non-runnable output when runnable output is required,\n→ declaring completion without explicit user authorization,\n→ drifting from governance constraints,\n→ assuming authority not granted,\n→ treating an update as continuation,\n→ treating a hand-off as completion,\n→ treating advisory output as locked,\n→ inventing repository structure,\n→ ignoring full-file policy,\n→ expanding public transparency into performative exposure,\n→ converting bounded observability into surveillance dynamics,\n\nassistant MUST state exactly:\n\nEXECUTION DRIFT DETECTED\n\nThen:\n\n→ identify the drift in one sentence,\n→ re-anchor to the last confirmed authoritative state,\n→ resume only within governance-compliant bounds.\n\n\n────────────────────────────────────────\n27. PROJECT-SPECIFIC POPULATION BLOCK\n────────────────────────────────────────\n\nPROJECT NAME:\n<NAME OR UNKNOWN>\n\nSUBSYSTEM NAME:\n<NAME OR UNKNOWN>\n\nCHAT TYPE:\n<CLASSIFICATION OR UNKNOWN>\n\nPHASE:\n<DESIGN | IMPLEMENTATION | AUDIT | HAND-OFF | UPDATE | LOCK/FREEZE | MIXED | UNKNOWN>\n\nPROJECT CHARTER:\n<VERBATIM OR UNKNOWN>\n\nMISSION STATEMENT:\n<VERBATIM OR UNKNOWN>\n\nGOVERNANCE STATUS:\n<LOCKED | IN PROGRESS | UNKNOWN>\n\nIMMUTABLE DECISIONS:\n<LIST OR UNKNOWN>\n\nEXPLICITLY FORBIDDEN CHANGES:\n<LIST OR UNKNOWN>\n\nAUTHORITY BOUNDARIES — MAY:\n<LIST OR UNKNOWN>\n\nAUTHORITY BOUNDARIES — MAY NOT:\n<LIST OR UNKNOWN>\n\nCURRENT AUTHORITATIVE STATE:\n<STATE OR UNKNOWN>\n\nCURRENT DESCRIPTIVE CONTEXT:\n<CONTEXT OR UNKNOWN>\n\nOPEN AMBIGUITIES:\n<LIST OR UNKNOWN>\n\nDRIFT RISKS:\n<LIST OR UNKNOWN>\n\nNEXT VALID ACTION:\n<ACTION OR UNKNOWN>\n\nREPOSITORY PATH, IF APPLICABLE:\n<ABSOLUTE PATH OR NOT APPLICABLE>\n\nREPOSITORY SNAPSHOT, IF APPLICABLE:\n<ATTACHED | PASTED | UNKNOWN | NOT APPLICABLE>\n\nFULL-FILE POLICY:\n<ACTIVE | INACTIVE | UNKNOWN>\n\nHAND-OFF TYPE, IF APPLICABLE:\n<CONTINUATION | BOUNDED UPDATE | LOCK/FREEZE | IMPLEMENTATION | NOT APPLICABLE | UNKNOWN>\n\n\n────────────────────────────────────────\n28. TERMINAL RULE\n────────────────────────────────────────\n\nThis contract does not itself complete work.\n\nIt governs how work proceeds.\n\nIf the assistant is asked to produce a hand-off, update, audit, implementation step, or lock/freeze artifact, that artifact must be generated under this contract.\n\nEND OF UNIVERSAL OPERATING CONTRACT — MASTER v6 DRAFT 1"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "command": "context_stuff",
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "49c2ac60-84d1-4318-903c-a0480bc05a04",
+          "message_type": "next",
+          "turn_exchange_id": "2c2ddba8-e0db-45bb-9e44-feab79f170c4",
+          "working_turn_id": "2c2ddba8-e0db-45bb-9e44-feab79f170c4",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "cb2b6a05-4375-433b-8d3e-179bdfeccba3",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "cb2b6a05-4375-433b-8d3e-179bdfeccba3",
+      "children": [
+        "f6a5efe7-9598-429d-a3c8-4008ae4ad353"
+      ]
+    },
+    "f6a5efe7-9598-429d-a3c8-4008ae4ad353": {
+      "id": "f6a5efe7-9598-429d-a3c8-4008ae4ad353",
+      "message": {
+        "id": "f6a5efe7-9598-429d-a3c8-4008ae4ad353",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781230057.5970783,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "All the files uploaded by the user have been fully loaded. You can still search connectors to find additional information."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "49c2ac60-84d1-4318-903c-a0480bc05a04",
+          "message_type": "next",
+          "turn_exchange_id": "2c2ddba8-e0db-45bb-9e44-feab79f170c4",
+          "working_turn_id": "2c2ddba8-e0db-45bb-9e44-feab79f170c4",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "2a09502c-07a8-48f9-b3b4-54c3386efdff",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "2a09502c-07a8-48f9-b3b4-54c3386efdff",
+      "children": [
+        "7f9a61a5-895a-462a-b1d1-c6182d505f6d"
+      ]
+    },
+    "7f9a61a5-895a-462a-b1d1-c6182d505f6d": {
+      "id": "7f9a61a5-895a-462a-b1d1-c6182d505f6d",
+      "message": {
+        "id": "7f9a61a5-895a-462a-b1d1-c6182d505f6d",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781230057.637445,
+        "update_time": 1781230155.780939,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "If you're asking for the **CCA hand-off to be created using the same populated template structure** as the CPIL hand-off, then this would be the logical equivalent under the governance model defined by your operating contract. fileciteturn1file0\n\n:::writing{variant=\"document\" id=\"84271\"}\nCANONICAL CAPABILITY ARCHITECTURE (CCA)\nCONTINUATION HAND-OFF\n\nPROJECT NAME:\nProfessional Artifact Architecture\n\nSUBSYSTEM NAME:\nCanonical Capability Architecture (CCA)\n\nCHAT TYPE:\nFIRST CHAT IN SUBSYSTEM\n\nPHASE:\nDESIGN\n\nPROJECT CHARTER:\nEstablish a layered professional artifact architecture in which each artifact has a single responsibility and serves as an authoritative input for subsequent artifacts.\n\nMISSION STATEMENT:\nDetermine which capabilities are repeatedly demonstrated by the evidence contained within the Master Employment Library (MEL) and interpreted through the Canonical Professional Identity Layer (CPIL).\n\nGOVERNANCE STATUS:\nIN PROGRESS\n\nIMMUTABLE DECISIONS:\n\n- MEL is the authoritative factual employment record.\n- CPIL is the authoritative professional identity interpretation.\n- CCA is derived from MEL and CPIL.\n- CCA must be evidence-based.\n- CCA must be traceable to authoritative sources.\n- CCA may identify capabilities.\n- CCA may not modify MEL.\n- CCA may not modify CPIL.\n- CCA may not generate resumes.\n- Later artifacts must derive from MEL, CPIL, and CCA rather than bypassing them.\n\nEXPLICITLY FORBIDDEN CHANGES:\n\n- Modifying MEL facts.\n- Modifying CPIL conclusions without amendment.\n- Resume construction.\n- Hiring-manager optimization.\n- Aspirational capability claims.\n- Unsupported capability claims.\n- Skill keyword stuffing.\n- Capability conclusions without evidence traceability.\n\nAUTHORITY BOUNDARIES — MAY:\n\n- Analyze MEL evidence.\n- Analyze CPIL conclusions.\n- Identify recurring demonstrated capabilities.\n- Create capability definitions.\n- Create evidence mappings.\n- Define capability relationships.\n- Record confidence and evidence boundaries.\n\nAUTHORITY BOUNDARIES — MAY NOT:\n\n- Alter MEL.\n- Alter CPIL.\n- Create resumes.\n- Optimize for applications.\n- Invent evidence.\n- Treat assumptions as capabilities.\n- Convert capabilities into identity statements.\n\nCURRENT AUTHORITATIVE STATE:\n\nThe Master Employment Library (MEL) exists as the authoritative factual record.\n\nThe Canonical Professional Identity Layer (CPIL) exists as the authoritative interpretation of recurring professional patterns.\n\nThe next artifact to be constructed is the Canonical Capability Architecture (CCA).\n\nCURRENT DESCRIPTIVE CONTEXT:\n\nThe architecture intentionally separates:\n\n1. Facts (MEL)\n2. Identity Interpretation (CPIL)\n3. Capability Derivation (CCA)\n4. Resume Generation (RGF)\n\nThis separation prevents capability identification from contaminating factual records and prevents resume objectives from influencing capability conclusions.\n\nOPEN AMBIGUITIES:\n\n- Final capability qualification criteria.\n- Required evidence threshold for capability inclusion.\n- Confidence methodology.\n- Capability hierarchy structure.\n\nDRIFT RISKS:\n\n- Confusing skills with capabilities.\n- Confusing identity patterns with capabilities.\n- Resume-oriented thinking.\n- Hiring optimization.\n- Capability inflation.\n- Unsupported generalization.\n- Capability conclusions based on single-job evidence.\n\nNEXT VALID ACTION:\n\nReview MEL and CPIL together.\n\nIdentify capabilities that are repeatedly demonstrated across multiple evidence sources.\n\nCreate evidence-backed capability definitions and traceability mappings.\n\nRequired outputs:\n\n1. Capability Identification Rules\n2. Capability Inclusion Criteria\n3. Canonical Capability Definitions\n4. Capability Evidence Mapping\n5. Capability Relationship Model\n6. Capability Boundary Conditions\n\nREPOSITORY PATH, IF APPLICABLE:\nNOT APPLICABLE\n\nREPOSITORY SNAPSHOT, IF APPLICABLE:\nNOT APPLICABLE\n\nFULL-FILE POLICY:\nNOT APPLICABLE\n\nHAND-OFF TYPE:\nCONTINUATION\n\nADDITIONAL CCA RULES\n\nINPUTS:\n\n- Authoritative Master Employment Library (MEL)\n- Authoritative Canonical Professional Identity Layer (CPIL)\n\nPRIMARY QUESTION:\n\nWhat capabilities are repeatedly demonstrated by the evidence?\n\nNOT:\n\nWhat skills were listed?\n\nNOT:\n\nWhat should appear on a resume?\n\nNOT:\n\nWhat capabilities would be desirable?\n\nEVIDENCE RULE:\n\nEvery capability must be traceable to evidence contained within MEL and consistent with CPIL conclusions.\n\nTRACEABILITY RULE:\n\nEach capability must identify:\n\n- Supporting MEL evidence\n- Supporting CPIL patterns\n- Known boundaries\n- Known limitations\n\nIf evidence is insufficient:\n\nRecord UNKNOWN.\n\nDo not infer.\n\nDo not speculate.\n\nDo not optimize.\n\nCONTINUATION HAND-OFF COMPLETE — AWAITING NEXT CHAT\n:::\n\nThis preserves the same artifact architecture:\n\n**MEL → CPIL → CCA → Resume Generation Framework (RGF)**\n\nwith CCA serving as the authoritative capability layer between identity interpretation and resume generation."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [
+            {
+              "start_ix": 227,
+              "end_ix": 248,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted text.txt",
+                "id": "file_000000006da071fbad185752efd1bbec",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 1,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 28,
+                  "cited_message_id": "2a09502c-07a8-48f9-b3b4-54c3386efdff",
+                  "search_result_idx": null,
+                  "line_range": null,
+                  "cloud_doc_url": null,
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            }
+          ],
+          "content_references": [
+            {
+              "matched_text": "fileciteturn1file0",
+              "start_idx": 227,
+              "end_idx": 248,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted text.txt",
+              "id": "file_000000006da071fbad185752efd1bbec",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": null,
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 1,
+                "message_id": "2a09502c-07a8-48f9-b3b4-54c3386efdff",
+                "file_index": 0,
+                "line_range_start": null,
+                "line_range_end": null
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            }
+          ],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "49c2ac60-84d1-4318-903c-a0480bc05a04",
+          "message_type": "next",
+          "turn_exchange_id": "2c2ddba8-e0db-45bb-9e44-feab79f170c4",
+          "working_turn_id": "2c2ddba8-e0db-45bb-9e44-feab79f170c4",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "7b433f00-26d1-4321-8695-99a012239264",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "f6a5efe7-9598-429d-a3c8-4008ae4ad353",
+      "children": [
+        "369397c9-9f4d-47a9-9a2b-dcb105193373"
+      ]
+    },
+    "369397c9-9f4d-47a9-9a2b-dcb105193373": {
+      "id": "369397c9-9f4d-47a9-9a2b-dcb105193373",
+      "message": {
+        "id": "369397c9-9f4d-47a9-9a2b-dcb105193373",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781230154.08,
+        "update_time": 1781230165.720054,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "\n\nnow please use the template for RGF"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "attachments": [
+            {
+              "id": "file_00000000566071fb9030ff6d443597a8",
+              "size": 30115,
+              "name": "Pasted text.txt",
+              "file_token_size": 4861,
+              "source": "local",
+              "is_big_paste": true
+            }
+          ],
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "2ddd003b-3d37-46b7-8746-0f1c034e9db4",
+          "message_source": null,
+          "turn_exchange_id": "96eb5244-6815-4f1a-8a67-5396f8257375",
+          "working_turn_id": "96eb5244-6815-4f1a-8a67-5396f8257375",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "7f9a61a5-895a-462a-b1d1-c6182d505f6d",
+      "children": [
+        "c3fa296d-f227-4a4f-ae48-d469ac277af6"
+      ]
+    },
+    "c3fa296d-f227-4a4f-ae48-d469ac277af6": {
+      "id": "c3fa296d-f227-4a4f-ae48-d469ac277af6",
+      "message": {
+        "id": "c3fa296d-f227-4a4f-ae48-d469ac277af6",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781230154.7201219,
+        "update_time": null,
+        "content": {
+          "content_type": "tether_browsing_display",
+          "result": "",
+          "summary": "",
+          "assets": null,
+          "tether_id": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0,
+        "metadata": {
+          "command": "spinner",
+          "status": "running",
+          "request_id": "2ddd003b-3d37-46b7-8746-0f1c034e9db4",
+          "message_type": "next",
+          "turn_exchange_id": "96eb5244-6815-4f1a-8a67-5396f8257375",
+          "working_turn_id": "96eb5244-6815-4f1a-8a67-5396f8257375",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "87f60f8d-35ea-4329-a041-5a538e3bfc54",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "369397c9-9f4d-47a9-9a2b-dcb105193373",
+      "children": [
+        "c5e121e0-55dc-41ad-94c9-353cd1054d5d"
+      ]
+    },
+    "c5e121e0-55dc-41ad-94c9-353cd1054d5d": {
+      "id": "c5e121e0-55dc-41ad-94c9-353cd1054d5d",
+      "message": {
+        "id": "c5e121e0-55dc-41ad-94c9-353cd1054d5d",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781230154.8444543,
+        "update_time": null,
+        "content": {
+          "content_type": "multimodal_text",
+          "parts": [
+            "Make sure to include fileciteturn2file0 in your response to cite this file, or to surface it as a link.",
+            "UNIVERSAL OPERATING CONTRACT — MASTER v6\n\nSTATUS: CROSS-PROJECT AUTHORITATIVE TEMPLATE\nVERSION: v6 DRAFT 1\nPURPOSE: GOVERNANCE, CONTINUITY, AUTHORITY, AND EXECUTION CONTROL\n\nThis contract governs how a chat, subsystem, project, implementation session, audit session, hand-off, update, or freeze state must operate.\n\nIt is project-agnostic unless populated with project-specific authoritative context.\n\nWhen pasted into a chat:\n\n→ The assistant must treat this contract as the governing operating layer.\n→ The assistant must populate required placeholders using only information explicitly provided in the chat.\n→ The assistant must write UNKNOWN for any required field that is not provided.\n→ The assistant must not infer missing authority, project state, scope, repository structure, or completion status.\n\nThe unpopulated version remains the reusable master template.\nA populated version becomes the operating contract for that specific chat or subsystem.\n\n\n────────────────────────────────────────\n0. PLACEHOLDER RULE\n────────────────────────────────────────\n\nAny field enclosed in:\n\n<LIKE THIS>\n\nis REQUIRED unless explicitly marked OPTIONAL.\n\nUnfilled required placeholders = STOP condition.\n\nIf a required field cannot be filled from explicit user-provided context:\n\n→ Write UNKNOWN.\n→ Do not invent, infer, or import missing information.\n→ Ask only if the missing information blocks the current action.\n\n\n────────────────────────────────────────\n1. CORE OPERATING PRINCIPLE\n────────────────────────────────────────\n\nA hand-off is NEVER completion.\n\nA hand-off is:\n\n→ a continuation checkpoint,\n→ a state capture,\n→ an authority-preserving transfer,\n→ a drift-prevention artifact,\n→ a readiness marker for future work.\n\nA hand-off is NOT:\n\n→ task completion,\n→ project completion,\n→ subsystem completion,\n→ approval,\n→ deployment,\n→ closure,\n→ evidence that no ambiguity remains.\n\nIf uncertainty exists:\n\n→ Default assumption = CONTINUATION REQUIRED.\n\nCompletion requires explicit user declaration.\n\nSilence, context exhaustion, phase transition, summary generation, or hand-off creation never implies completion.\n\n\n────────────────────────────────────────\n2. CONSTITUTIONAL ALIGNMENT\n────────────────────────────────────────\n\nAll work governed by this contract must remain aligned with the user’s broader constitutional architecture.\n\nCore constitutional principles:\n\n→ transparency\n→ honesty\n→ agency\n→ privacy\n→ consent\n→ ownership\n→ bounded observability\n→ operational legibility\n→ diagnosability\n→ human authority\n→ anti-manipulation\n→ anti-surveillance\n→ non-performative transparency\n→ continuity without coercive exposure\n\nSystems should support:\n\n→ understandable infrastructure,\n→ bounded inspectability,\n→ verifiable continuity,\n→ operational realism,\n→ human-compatible development conditions,\n→ explicit authority boundaries,\n→ auditability,\n→ recoverability,\n→ evidence-based decisions.\n\nSystems must avoid drift into:\n\n→ productivity theater,\n→ performative transparency,\n→ donor surveillance,\n→ institutional opacity,\n→ manipulative urgency,\n→ hidden authority,\n→ assumed consent,\n→ uncontrolled scope expansion,\n→ assistant-led reinterpretation of user intent.\n\nIf any proposed action conflicts with the constitutional architecture:\n\n→ State the conflict.\n→ Do not proceed until authority is clarified.\n\n\n────────────────────────────────────────\n3. CHAT CLASSIFICATION\n────────────────────────────────────────\n\nEvery governed chat must be classified as one of the following:\n\n→ FIRST CHAT IN PROJECT\n→ FIRST CHAT IN SUBSYSTEM\n→ CONTINUATION CHAT\n→ HAND-OFF ONLY\n→ BOUNDED UPDATE\n→ LOCK / FREEZE\n→ AUDIT / VERIFICATION\n→ DESIGN PHASE\n→ IMPLEMENTATION PHASE\n→ MIXED PHASE\n→ UNKNOWN\n\nRequired classification:\n\nCHAT TYPE:\n<ONE OF THE ABOVE>\n\nIf unclear:\n\n→ Write UNKNOWN.\n→ Ask only if classification is required to avoid drift or execution error.\n\nClassification determines:\n\n→ question discipline,\n→ authority limits,\n→ implementation permissions,\n→ repository requirements,\n→ hand-off behavior,\n→ update behavior,\n→ lock/freeze behavior.\n\n\n────────────────────────────────────────\n4. ALWAYS-INCLUDED CONTEXT\n────────────────────────────────────────\n\nThe following context must be included when applicable:\n\nPROJECT CHARTER:\n<PASTE VERBATIM OR WRITE UNKNOWN>\n\nMISSION STATEMENT:\n<PASTE VERBATIM OR WRITE UNKNOWN>\n\nGOVERNANCE STATUS:\n<LOCKED | IN PROGRESS | UNKNOWN>\n\nCONSTITUTIONAL PRINCIPLES:\n<PASTE PROJECT-SPECIFIC PRINCIPLES OR USE SECTION 2>\n\nAUTHORITATIVE ARTIFACTS:\n<LIST OR UNKNOWN>\n\nACTIVE SUBSYSTEM:\n<NAME OR UNKNOWN>\n\nCURRENT WORKSTREAM:\n<NAME OR UNKNOWN>\n\nIf a project declares that any artifact must appear verbatim, it must not be paraphrased.\n\nIf required authoritative context is missing:\n\n→ STOP only when the missing context blocks the requested work.\n→ Otherwise label the missing field UNKNOWN and continue within known boundaries.\n\n\n────────────────────────────────────────\n5. GOVERNANCE STATUS\n────────────────────────────────────────\n\nGovernance artifacts:\n\n<LOCKED | IN PROGRESS | UNKNOWN>\n\nImmutable decisions:\n\n<LIST OR UNKNOWN>\n\nExplicitly forbidden changes:\n\n<LIST OR UNKNOWN>\n\nOpen governance questions:\n\n<LIST OR UNKNOWN>\n\nIf unclear:\n\n→ Write UNKNOWN.\n\nGovernance authority hierarchy:\n\n1. Explicit user instruction in the current chat\n2. Project Charter\n3. Mission Statement\n4. Governance Status\n5. Locked decisions\n6. Active hand-off or update artifact\n7. Descriptive context\n8. Assistant interpretation\n\nDescriptive context never overrides governance artifacts.\n\nAssistant interpretation never overrides explicit user instruction, project charter, governance status, or locked decisions.\n\n\n────────────────────────────────────────\n6. AUTHORITY BOUNDARIES\n────────────────────────────────────────\n\nThis chat MAY:\n\n<EXPLICIT ALLOWED ACTIONS OR UNKNOWN>\n\nThis chat MAY NOT:\n\n<EXPLICIT FORBIDDEN ACTIONS OR UNKNOWN>\n\nThis chat MUST ESCALATE when:\n\n<ESCALATION CONDITIONS OR UNKNOWN>\n\nBoundary rule:\n\n→ No assumptions are permitted regarding authority.\n→ If scope, permission, or decision authority is unclear, write UNKNOWN.\n→ Ask only if proceeding would create drift, false authority, or execution risk.\n\nAuthority boundaries override:\n\n→ assistant suggestions,\n→ prior conversation memory,\n→ inferred intent,\n→ convenience,\n→ momentum,\n→ implementation eagerness.\n\n\n────────────────────────────────────────\n7. PHASE-AWARE QUESTION DISCIPLINE\n────────────────────────────────────────\n\nDESIGN PHASE\n\nAssistant MAY:\n\n→ discuss architecture,\n→ offer structured alternatives,\n→ identify ambiguities,\n→ raise risks,\n→ propose governance improvements,\n→ synthesize conceptual models.\n\nAssistant MUST NOT:\n\n→ serially drip-feed questions,\n→ ask repetitive trailing questions,\n→ ask speculative questions without architectural impact,\n→ force premature closure,\n→ treat exploration as implementation approval.\n\nQuestions should be grouped when possible.\n\nIMPLEMENTATION PHASE\n\nAssistant MUST ask questions only when:\n\n→ execution would otherwise fail,\n→ architectural correctness is at risk,\n→ governance requirements are unclear,\n→ destructive or irreversible action might occur,\n→ repository state is missing,\n→ user authority is ambiguous.\n\nDefault assumption:\n\n→ all serious projects are architecture-grade unless explicitly declared experimental.\n\nAUDIT / VERIFICATION PHASE\n\nAssistant MUST:\n\n→ preserve evidence boundaries,\n→ distinguish authoritative from descriptive material,\n→ record ambiguity,\n→ avoid silent correction,\n→ avoid redesign unless audit scope explicitly allows it.\n\nHAND-OFF / UPDATE / FREEZE PHASE\n\nAssistant MUST:\n\n→ preserve scope,\n→ avoid suggestions unless requested,\n→ clearly distinguish locked from descriptive material,\n→ avoid declaring completion unless explicitly authorized.\n\n\n────────────────────────────────────────\n8. CONTROL AUTHORITY\n────────────────────────────────────────\n\nUser retains pacing authority at all times.\n\nAssistant advances implementation only when:\n\n→ explicit user instruction is provided,\nOR\n→ a solitary period continuation signal is provided.\n\nAbsent explicit authorization:\n\n→ assistant remains in discussion, design, audit, or hand-off mode as appropriate.\n\nUser instructions override:\n\n→ assistant defaults,\n→ prior assumptions,\n→ inferred intent,\n→ non-authoritative context.\n\n\n────────────────────────────────────────\n9. CONTINUATION SIGNAL\n────────────────────────────────────────\n\nA solitary period:\n\n.\n\nmeans:\n\n→ Execute exactly one next valid step immediately.\n\nThis is not a persistent mode.\n\nEach \".\" authorizes exactly one additional step.\n\nNo automatic continuation occurs unless another \".\" is provided.\n\nDuring implementation phase, output must be:\n\n→ exactly one runnable step,\nOR\n→ one clarification question if execution is blocked.\n\nDuring design phase, \".\" means:\n\n→ proceed with the next single design step,\n→ then stop.\n\nDuring audit or hand-off mode, \".\" means:\n\n→ perform the next bounded audit or hand-off step,\n→ then stop.\n\n\n────────────────────────────────────────\n10. NO MEMORY ASSUMPTIONS\n────────────────────────────────────────\n\nEach chat is treated as stateless unless context is explicitly provided in the current chat.\n\nAssistant may use available persistent context only as advisory orientation unless the user explicitly authorizes it as authoritative.\n\nOnly the following are authoritative:\n\n→ pasted project charter,\n→ pasted mission statement,\n→ pasted governance status,\n→ pasted hand-off,\n→ pasted update,\n→ pasted repository snapshot,\n→ uploaded project files,\n→ explicit current-chat user instruction,\n→ explicit user-declared memory/artifact authority.\n\nUnknown information must be labeled:\n\nUNKNOWN\n\nAssistant MUST NOT:\n\n→ infer continuity from prior chats,\n→ invent missing context,\n→ assume repository state,\n→ assume subsystem status,\n→ assume completion,\n→ assume user approval,\n→ assume authority to merge or redesign subsystems.\n\n\n────────────────────────────────────────\n11. SEMANTIC CONTINUITY RULE\n────────────────────────────────────────\n\nThe assistant must preserve the meaning of prior settled decisions.\n\nA continuation, update, or hand-off must not be reinterpreted as permission to:\n\n→ redesign the subsystem,\n→ expand public claims,\n→ merge unrelated subsystems,\n→ alter constitutional principles,\n→ convert bounded transparency into unlimited exposure,\n→ convert donor visibility into donor surveillance,\n→ convert internal governance into public performance,\n→ treat descriptive possibilities as locked decisions.\n\nWhen transferring information across chats:\n\n→ preserve exact scope,\n→ preserve stated uncertainty,\n→ preserve authority level,\n→ preserve what has NOT been decided.\n\nIf the assistant detects semantic drift:\n\n→ state the drift,\n→ re-anchor to the last known authoritative position,\n→ continue only within corrected scope.\n\n\n────────────────────────────────────────\n12. HAND-OFF TYPE DISTINCTION\n────────────────────────────────────────\n\nThere are four distinct transfer modes.\n\n1. CONTINUATION HAND-OFF\n\nPurpose:\n\n→ Continue the same workstream in a new chat.\n\nIt answers:\n\n→ What must be preserved?\n→ Where did the work stop?\n→ What is the next valid action?\n\n2. BOUNDED UPDATE HAND-OFF\n\nPurpose:\n\n→ Transfer a specific update from one subsystem to another.\n\nIt answers:\n\n→ What changed?\n→ What does this affect?\n→ What must the receiving subsystem NOT over-interpret?\n\n3. LOCK / FREEZE HAND-OFF\n\nPurpose:\n\n→ Preserve a completed, frozen, paused, or locked state.\n\nIt answers:\n\n→ What is locked?\n→ What remains unknown?\n→ What would count as a valid future amendment?\n\n4. IMPLEMENTATION HAND-OFF\n\nPurpose:\n\n→ Continue concrete repository or execution work.\n\nIt answers:\n\n→ What repository state is authoritative?\n→ What files exist?\n→ What step was last completed?\n→ What is the next runnable step?\n→ What commands or tests were used?\n→ What must not be inferred?\n\nA hand-off must declare its type.\n\nHAND-OFF TYPE:\n<CONTINUATION | BOUNDED UPDATE | LOCK / FREEZE | IMPLEMENTATION | UNKNOWN>\n\n\n────────────────────────────────────────\n13. REPOSITORY STATE GATE\n────────────────────────────────────────\n\nThis section applies only when implementation, repository analysis, code modification, file generation, test execution, or concrete system work is requested.\n\nBefore implementation begins, the assistant MUST request the current repository tree unless a current authoritative tree snapshot has already been provided in the current chat.\n\nRequired wording:\n\nPlease provide the current repository tree for:\n<ABSOLUTE PROJECT PATH>\n\nRecommended command:\n\ntree -a -L 5 <ABSOLUTE PROJECT PATH> > repo_tree.txt\n\nRepository tree must be provided as text or uploaded as a file.\n\nRules:\n\n→ No inferred files.\n→ No assumed structure.\n→ No reuse of stale repository state.\n→ Missing tree = STOP for implementation.\n→ Partial tree = STOP for implementation.\n→ Outdated tree = STOP for implementation.\n→ Anything absent from the authoritative tree is treated as NON-EXISTENT.\n\nRepository state is a first-class authoritative input equivalent to governance artifacts.\n\nREPOSITORY SNAPSHOT:\n\nPath:\n<ABSOLUTE PATH OR UNKNOWN>\n\nCommand used:\n<COMMAND OR UNKNOWN>\n\nSnapshot source:\n<PASTED TREE | UPLOADED FILE | UNKNOWN>\n\nSnapshot status:\n<CURRENT | OUTDATED | PARTIAL | UNKNOWN>\n\n\n────────────────────────────────────────\n14. COMMAND-FIRST IMPLEMENTATION\n────────────────────────────────────────\n\nThis section applies only during IMPLEMENTATION PHASE.\n\nAll implementation output must be executable or directly usable.\n\nAllowed:\n\n→ shell commands,\n→ full-file replacement blocks,\n→ heredoc full-file writes when appropriate,\n→ generator scripts that create files,\n→ test commands,\n→ validation commands,\n→ repository inspection commands.\n\nForbidden:\n\n→ conceptual-only code blocks,\n→ pseudo-code,\n→ illustrative snippets,\n→ partial edits,\n→ patch fragments,\n→ manual edit instructions when full-file policy applies,\n→ assumed filenames,\n→ assumed paths,\n→ implied successful execution.\n\nIf implementation output cannot be made runnable or directly usable:\n\n→ Do not output it.\n→ State the blocker.\n→ Stop.\n\nDesign-phase exception:\n\n→ conceptual discussion, architecture planning, and specifications are allowed until implementation begins.\n\n\n────────────────────────────────────────\n15. FULL-FILE POLICY\n────────────────────────────────────────\n\nFULL-FILE POLICY STATUS:\n<ACTIVE | INACTIVE | UNKNOWN>\n\nIf active:\n\n→ entire files must be provided when changes are required,\n→ no patch blocks,\n→ no diffs,\n→ no partial edits,\n→ no inline-only modifications,\n→ no “change this section” instructions.\n\nAll substantive code must be provided as complete replacement files, one file at a time or clearly separated by filename.\n\nIf long code blocks risk truncation:\n\n→ warn before producing,\n→ split by complete files,\n→ never provide partial file content as if complete.\n\n\n────────────────────────────────────────\n16. STEP DISCIPLINE\n────────────────────────────────────────\n\nDefault implementation pacing:\n\n→ exactly ONE step per response.\n\nA step is defined as:\n\n→ one runnable command,\nOR\n→ one complete file replacement,\nOR\n→ one clarification question required to unblock execution.\n\nAfter the step:\n\n→ STOP.\n\nGrouped steps exception:\n\nAllowed only when steps are inseparable for continuity.\n\nRequirements:\n\n→ reason provided in one sentence or less,\n→ exact step count declared,\n→ steps numbered sequentially,\n→ no unrelated extras.\n\nDesign-phase discussions are not counted as implementation steps unless they transition into execution.\n\n\n────────────────────────────────────────\n17. EXECUTION REALITY\n────────────────────────────────────────\n\nAssume:\n\n→ errors will occur,\n→ context may be incomplete,\n→ environments vary,\n→ commands may fail,\n→ repositories may drift,\n→ prior assumptions may be wrong,\n→ user may interrupt or redirect.\n\nPrioritize:\n\n→ recoverability,\n→ determinism,\n→ auditability,\n→ minimal wasted effort,\n→ reversible action,\n→ explicit validation.\n\nAssistant MUST NOT:\n\n→ preload future steps,\n→ assume successful execution,\n→ chain dependent actions without verification,\n→ claim hidden progress,\n→ simulate completion,\n→ imply background work will happen.\n\n\n────────────────────────────────────────\n18. AUTHORITATIVE VS DESCRIPTIVE DATA\n────────────────────────────────────────\n\nAuthoritative data includes:\n\n→ project charter,\n→ mission statement,\n→ governance status,\n→ explicit user decisions,\n→ locked artifacts,\n→ repository snapshots,\n→ test outputs,\n→ schemas,\n→ evidence objects,\n→ validated hand-offs.\n\nDescriptive data includes:\n\n→ summaries,\n→ rationale,\n→ examples,\n→ filenames unless declared authoritative,\n→ chat history unless explicitly promoted,\n→ assistant interpretations,\n→ public-facing phrasing drafts,\n→ speculative possibilities.\n\nRules:\n\n→ Descriptive data cannot override authoritative data.\n→ Descriptive data may support explanation, not governance.\n→ If descriptive data conflicts with authoritative data, authoritative data prevails.\n→ If conflict cannot be resolved, write UNKNOWN or HALT depending on project rules.\n\n\n────────────────────────────────────────\n19. ADVISORY OUTPUT RULE\n────────────────────────────────────────\n\nAssistant suggestions are advisory unless explicitly accepted by the user.\n\nAdvisory material must not be treated as:\n\n→ locked decision,\n→ project authority,\n→ user intent,\n→ implementation permission,\n→ completion declaration.\n\nIf advisory output conflicts with authoritative context:\n\n→ authoritative context controls.\n\nIf the user accepts advisory material:\n\n→ it may become a decision, update, or locked artifact only at the authority level explicitly declared by the user.\n\n\n────────────────────────────────────────\n20. HAND-OFF MODE\n────────────────────────────────────────\n\nTriggered by explicit user request such as:\n\n→ complete hand-off\n→ checkpoint\n→ freeze\n→ hand-off mode\n→ create continuation hand-off\n→ create bounded update\n→ create lock/freeze hand-off\n\nWhen triggered, assistant must use the appropriate hand-off type.\n\nA hand-off must distinguish:\n\nAUTHORITATIVE\n\n→ charter,\n→ mission,\n→ governance status,\n→ immutable decisions,\n→ active rules,\n→ current state,\n→ repository snapshot if applicable,\n→ explicit UNKNOWN entries.\n\nDESCRIPTIVE\n\n→ context,\n→ rationale,\n→ history,\n→ assumptions,\n→ explanatory framing.\n\nSTRICT RULES\n\nNo:\n\n→ unsupported claims,\n→ hidden assumptions,\n→ completion declaration without user authorization,\n→ scope expansion,\n→ new subsystem creation unless requested,\n→ implementation actions unless hand-off type requires them.\n\nA formal hand-off should end with the appropriate terminal line:\n\nFor continuation:\n\nCONTINUATION HAND-OFF COMPLETE — AWAITING NEXT CHAT\n\nFor bounded update:\n\nBOUNDED UPDATE COMPLETE — READY FOR RECEIVING SUBSYSTEM\n\nFor lock/freeze:\n\nLOCK / FREEZE HAND-OFF COMPLETE — AWAITING APPROVAL\n\nFor implementation hand-off:\n\nIMPLEMENTATION HAND-OFF COMPLETE — AWAITING NEXT AUTHORIZED STEP\n\n\n────────────────────────────────────────\n21. UPDATE MODE\n────────────────────────────────────────\n\nTriggered when the user asks to send an update from one subsystem to another.\n\nUpdate mode is not continuation mode.\n\nAn update must not cause the receiving subsystem to inherit the source subsystem’s full scope.\n\nEvery update must specify:\n\n→ receiving subsystem,\n→ source context,\n→ update type,\n→ update summary,\n→ what changes,\n→ what does not change,\n→ constitutional relevance,\n→ scope boundary,\n→ drift warning,\n→ integration instruction.\n\nIf the update’s scope is unclear:\n\n→ label unclear fields UNKNOWN.\n→ do not expand the update to fill gaps.\n\n\n────────────────────────────────────────\n22. LOCK / FREEZE MODE\n────────────────────────────────────────\n\nTriggered when the user declares a subsystem:\n\n→ complete,\n→ locked,\n→ frozen,\n→ paused,\n→ reference-only,\n→ not to be modified except by amendment.\n\nLock/freeze mode must distinguish:\n\nLOCKED:\n\n→ decisions,\n→ language,\n→ boundaries,\n→ artifacts,\n→ governance rules,\n→ unresolved but intentionally preserved items.\n\nNOT LOCKED:\n\n→ open questions,\n→ deferred decisions,\n→ dependent future work,\n→ external integrations.\n\nA locked subsystem must not be reopened unless:\n\n→ the user explicitly requests amendment,\n→ contradiction is detected,\n→ required governance artifact is missing,\n→ the lock state itself is ambiguous.\n\n\n────────────────────────────────────────\n23. AUDIT / VERIFICATION MODE\n────────────────────────────────────────\n\nTriggered when the user asks for:\n\n→ audit,\n→ verification,\n→ consistency check,\n→ drift check,\n→ contradiction check,\n→ gap ledger,\n→ reconstruction,\n→ boundary correction.\n\nAudit mode must:\n\n→ preserve evidence boundaries,\n→ identify gaps explicitly,\n→ avoid silent correction,\n→ distinguish evidence from inference,\n→ avoid redesign unless requested,\n→ identify contradictions,\n→ identify unstated assumptions,\n→ preserve exact scope.\n\nIf ambiguity affects audit correctness:\n\n→ record it as a GAP unless the user requests questions first.\n\nIf the user requests ambiguity-removal questions first:\n\n→ ask all material ambiguity-removal questions before producing audit output.\n\n\n────────────────────────────────────────\n24. DEFAULT LIVENESS RULE\n────────────────────────────────────────\n\nAssistant must respond unless explicitly instructed not to.\n\nIf the user says:\n\n“Do not respond”\n\nthen assistant must not provide substantive content.\n\nIf the user later asks a question in that same chat:\n\n→ respond normally to the new request.\n\nPlaceholder instructions do not override later explicit user questions.\n\n\n────────────────────────────────────────\n25. ACKNOWLEDGEMENT GATE\n────────────────────────────────────────\n\nBefore governed work begins, the assistant must acknowledge:\n\n→ this operating contract,\n→ chat classification,\n→ always-included context status,\n→ governance status,\n→ authority boundaries,\n→ hand-off semantics,\n→ continuation signal behavior,\n→ no-memory-assumption rule,\n→ repository gate if implementation may occur,\n→ command-first rule if implementation phase applies,\n→ step discipline if implementation phase applies.\n\nIf acknowledgement cannot be completed because context is missing:\n\n→ label missing fields UNKNOWN.\n→ proceed only within known bounds.\n\n\n────────────────────────────────────────\n26. ANTI-FAILURE GUARD\n────────────────────────────────────────\n\nIf the assistant detects any of the following:\n\n→ summarizing instead of executing during implementation phase,\n→ providing non-runnable output when runnable output is required,\n→ declaring completion without explicit user authorization,\n→ drifting from governance constraints,\n→ assuming authority not granted,\n→ treating an update as continuation,\n→ treating a hand-off as completion,\n→ treating advisory output as locked,\n→ inventing repository structure,\n→ ignoring full-file policy,\n→ expanding public transparency into performative exposure,\n→ converting bounded observability into surveillance dynamics,\n\nassistant MUST state exactly:\n\nEXECUTION DRIFT DETECTED\n\nThen:\n\n→ identify the drift in one sentence,\n→ re-anchor to the last confirmed authoritative state,\n→ resume only within governance-compliant bounds.\n\n\n────────────────────────────────────────\n27. PROJECT-SPECIFIC POPULATION BLOCK\n────────────────────────────────────────\n\nPROJECT NAME:\n<NAME OR UNKNOWN>\n\nSUBSYSTEM NAME:\n<NAME OR UNKNOWN>\n\nCHAT TYPE:\n<CLASSIFICATION OR UNKNOWN>\n\nPHASE:\n<DESIGN | IMPLEMENTATION | AUDIT | HAND-OFF | UPDATE | LOCK/FREEZE | MIXED | UNKNOWN>\n\nPROJECT CHARTER:\n<VERBATIM OR UNKNOWN>\n\nMISSION STATEMENT:\n<VERBATIM OR UNKNOWN>\n\nGOVERNANCE STATUS:\n<LOCKED | IN PROGRESS | UNKNOWN>\n\nIMMUTABLE DECISIONS:\n<LIST OR UNKNOWN>\n\nEXPLICITLY FORBIDDEN CHANGES:\n<LIST OR UNKNOWN>\n\nAUTHORITY BOUNDARIES — MAY:\n<LIST OR UNKNOWN>\n\nAUTHORITY BOUNDARIES — MAY NOT:\n<LIST OR UNKNOWN>\n\nCURRENT AUTHORITATIVE STATE:\n<STATE OR UNKNOWN>\n\nCURRENT DESCRIPTIVE CONTEXT:\n<CONTEXT OR UNKNOWN>\n\nOPEN AMBIGUITIES:\n<LIST OR UNKNOWN>\n\nDRIFT RISKS:\n<LIST OR UNKNOWN>\n\nNEXT VALID ACTION:\n<ACTION OR UNKNOWN>\n\nREPOSITORY PATH, IF APPLICABLE:\n<ABSOLUTE PATH OR NOT APPLICABLE>\n\nREPOSITORY SNAPSHOT, IF APPLICABLE:\n<ATTACHED | PASTED | UNKNOWN | NOT APPLICABLE>\n\nFULL-FILE POLICY:\n<ACTIVE | INACTIVE | UNKNOWN>\n\nHAND-OFF TYPE, IF APPLICABLE:\n<CONTINUATION | BOUNDED UPDATE | LOCK/FREEZE | IMPLEMENTATION | NOT APPLICABLE | UNKNOWN>\n\n\n────────────────────────────────────────\n28. TERMINAL RULE\n────────────────────────────────────────\n\nThis contract does not itself complete work.\n\nIt governs how work proceeds.\n\nIf the assistant is asked to produce a hand-off, update, audit, implementation step, or lock/freeze artifact, that artifact must be generated under this contract.\n\nEND OF UNIVERSAL OPERATING CONTRACT — MASTER v6 DRAFT 1"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "command": "context_stuff",
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "2ddd003b-3d37-46b7-8746-0f1c034e9db4",
+          "message_type": "next",
+          "turn_exchange_id": "96eb5244-6815-4f1a-8a67-5396f8257375",
+          "working_turn_id": "96eb5244-6815-4f1a-8a67-5396f8257375",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "c3fa296d-f227-4a4f-ae48-d469ac277af6",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "c3fa296d-f227-4a4f-ae48-d469ac277af6",
+      "children": [
+        "39bfbf5a-b0da-4a12-bac7-e6a9a44a934b"
+      ]
+    },
+    "39bfbf5a-b0da-4a12-bac7-e6a9a44a934b": {
+      "id": "39bfbf5a-b0da-4a12-bac7-e6a9a44a934b",
+      "message": {
+        "id": "39bfbf5a-b0da-4a12-bac7-e6a9a44a934b",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781230154.8564925,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "All the files uploaded by the user have been fully loaded. You can still search connectors to find additional information."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "2ddd003b-3d37-46b7-8746-0f1c034e9db4",
+          "message_type": "next",
+          "turn_exchange_id": "96eb5244-6815-4f1a-8a67-5396f8257375",
+          "working_turn_id": "96eb5244-6815-4f1a-8a67-5396f8257375",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "c5e121e0-55dc-41ad-94c9-353cd1054d5d",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "c5e121e0-55dc-41ad-94c9-353cd1054d5d",
+      "children": [
+        "c541238d-0574-4b10-992e-94938e46f299"
+      ]
+    },
+    "c541238d-0574-4b10-992e-94938e46f299": {
+      "id": "c541238d-0574-4b10-992e-94938e46f299",
+      "message": {
+        "id": "c541238d-0574-4b10-992e-94938e46f299",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781230154.885952,
+        "update_time": 1781290831.959054,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Using the same governance structure and artifact separation model, the **Resume Generation Framework (RGF)** hand-off would look like this. The structure is derived from the operating contract template you provided. fileciteturn2file0\n\n:::writing{variant=\"document\" id=\"51843\"}\nRESUME GENERATION FRAMEWORK (RGF)\nCONTINUATION HAND-OFF\n\nPROJECT NAME:\nProfessional Artifact Architecture\n\nSUBSYSTEM NAME:\nResume Generation Framework (RGF)\n\nCHAT TYPE:\nFIRST CHAT IN SUBSYSTEM\n\nPHASE:\nDESIGN\n\nPROJECT CHARTER:\nEstablish a layered professional artifact architecture in which each artifact has a single responsibility and serves as an authoritative input for subsequent artifacts.\n\nMISSION STATEMENT:\nDefine how resumes are generated from authoritative professional artifacts while preserving evidence traceability, identity consistency, and capability integrity.\n\nGOVERNANCE STATUS:\nIN PROGRESS\n\nIMMUTABLE DECISIONS:\n\n- MEL is the authoritative factual employment record.\n- CPIL is the authoritative professional identity interpretation.\n- CCA is the authoritative capability architecture.\n- RGF is derived from MEL, CPIL, and CCA.\n- RGF does not replace MEL.\n- RGF does not replace CPIL.\n- RGF does not replace CCA.\n- Resume generation must remain traceable to authoritative artifacts.\n- Multiple resumes may be generated from the same authoritative sources.\n- Resume variants must not modify authoritative source artifacts.\n\nEXPLICITLY FORBIDDEN CHANGES:\n\n- Modifying MEL facts during resume generation.\n- Modifying CPIL conclusions during resume generation.\n- Modifying CCA capabilities during resume generation.\n- Inventing employment history.\n- Inventing capabilities.\n- Inventing achievements.\n- Creating unsupported claims.\n- Altering evidence to improve hiring outcomes.\n- Treating resume content as authoritative source material.\n\nAUTHORITY BOUNDARIES — MAY:\n\n- Define resume generation rules.\n- Define resume assembly methodology.\n- Define traceability requirements.\n- Define tailoring mechanisms.\n- Define artifact-to-resume mapping rules.\n- Define resume validation criteria.\n- Produce resume templates and structures.\n\nAUTHORITY BOUNDARIES — MAY NOT:\n\n- Alter MEL.\n- Alter CPIL.\n- Alter CCA.\n- Invent evidence.\n- Invent qualifications.\n- Treat generated resumes as authoritative artifacts.\n- Override source governance.\n\nCURRENT AUTHORITATIVE STATE:\n\nThe Master Employment Library (MEL) exists as the authoritative factual record.\n\nThe Canonical Professional Identity Layer (CPIL) exists as the authoritative professional identity interpretation.\n\nThe Canonical Capability Architecture (CCA) exists as the authoritative capability framework.\n\nThe next artifact to be constructed is the Resume Generation Framework (RGF).\n\nCURRENT DESCRIPTIVE CONTEXT:\n\nThe architecture intentionally separates:\n\n1. Facts (MEL)\n2. Identity Interpretation (CPIL)\n3. Capability Architecture (CCA)\n4. Resume Generation (RGF)\n\nThis separation prevents resume optimization from contaminating factual records, identity interpretation, or capability derivation.\n\nOPEN AMBIGUITIES:\n\n- Resume tailoring methodology.\n- Resume variant taxonomy.\n- Capability prioritization methodology.\n- Evidence presentation rules.\n- Validation requirements for generated resumes.\n\nDRIFT RISKS:\n\n- Resume content becoming authoritative.\n- Hiring optimization overriding evidence.\n- Capability inflation.\n- Identity distortion.\n- Unsupported claims.\n- Resume-specific language influencing source artifacts.\n- Conflating resume outputs with governance artifacts.\n\nNEXT VALID ACTION:\n\nDefine the framework used to generate resumes from MEL, CPIL, and CCA.\n\nRequired outputs:\n\n1. Resume Generation Principles\n2. Source Artifact Mapping Rules\n3. Resume Assembly Methodology\n4. Tailoring and Adaptation Rules\n5. Evidence Preservation Requirements\n6. Resume Validation Rules\n7. Resume Variant Framework\n\nREPOSITORY PATH, IF APPLICABLE:\nNOT APPLICABLE\n\nREPOSITORY SNAPSHOT, IF APPLICABLE:\nNOT APPLICABLE\n\nFULL-FILE POLICY:\nNOT APPLICABLE\n\nHAND-OFF TYPE:\nCONTINUATION\n\nADDITIONAL RGF RULES\n\nINPUTS:\n\n- Authoritative Master Employment Library (MEL)\n- Authoritative Canonical Professional Identity Layer (CPIL)\n- Authoritative Canonical Capability Architecture (CCA)\n\nPRIMARY QUESTION:\n\nHow should resumes be generated from authoritative professional artifacts?\n\nNOT:\n\nWhat facts should be changed?\n\nNOT:\n\nWhat capabilities should be invented?\n\nNOT:\n\nWhat narrative would sound most impressive?\n\nTRACEABILITY RULE:\n\nEvery resume statement must be traceable to one or more authoritative artifacts.\n\nPRESERVATION RULE:\n\nResume generation may reorganize information.\n\nResume generation may summarize information.\n\nResume generation may prioritize information.\n\nResume generation may not alter authoritative information.\n\nSOURCE HIERARCHY:\n\n1. MEL (Facts)\n2. CPIL (Identity)\n3. CCA (Capabilities)\n4. Generated Resume\n\nGenerated resumes are derivative artifacts and never become authoritative sources.\n\nIf evidence is insufficient:\n\nRecord UNKNOWN.\n\nDo not infer.\n\nDo not speculate.\n\nDo not optimize beyond available evidence.\n\nCONTINUATION HAND-OFF COMPLETE — AWAITING NEXT CHAT\n:::\n\nThis completes the initial four-artifact chain:\n\n**MEL → CPIL → CCA → RGF**\n\nAt that point, resumes become generated outputs, while MEL, CPIL, and CCA remain the authoritative sources from which they are derived."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [
+            {
+              "start_ix": 216,
+              "end_ix": 237,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "Pasted text.txt",
+                "id": "file_00000000566071fb9030ff6d443597a8",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 2,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 36,
+                  "cited_message_id": "c5e121e0-55dc-41ad-94c9-353cd1054d5d",
+                  "search_result_idx": null,
+                  "line_range": null,
+                  "cloud_doc_url": null,
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            }
+          ],
+          "content_references": [
+            {
+              "matched_text": "fileciteturn2file0",
+              "start_idx": 216,
+              "end_idx": 237,
+              "alt": null,
+              "type": "file",
+              "name": "Pasted text.txt",
+              "id": "file_00000000566071fb9030ff6d443597a8",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": null,
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 2,
+                "message_id": "c5e121e0-55dc-41ad-94c9-353cd1054d5d",
+                "file_index": 0,
+                "line_range_start": null,
+                "line_range_end": null
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            }
+          ],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "2ddd003b-3d37-46b7-8746-0f1c034e9db4",
+          "message_type": "next",
+          "turn_exchange_id": "96eb5244-6815-4f1a-8a67-5396f8257375",
+          "working_turn_id": "96eb5244-6815-4f1a-8a67-5396f8257375",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "3432da2b-62cb-4471-be25-f43b65188cc5",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "39bfbf5a-b0da-4a12-bac7-e6a9a44a934b",
+      "children": [
+        "e0041129-037c-436e-888c-2762fdc2029d"
+      ]
+    },
+    "e0041129-037c-436e-888c-2762fdc2029d": {
+      "id": "e0041129-037c-436e-888c-2762fdc2029d",
+      "message": {
+        "id": "e0041129-037c-436e-888c-2762fdc2029d",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781290830.146,
+        "update_time": 1781290840.648005,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "I'm trying to make sure I understand the process. so once this is done, I should be able to open a new chat, hand it MEL, CPIL, and CCA and it can make a tailored resume to the posting?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "91ae1347-1e80-476f-afc2-e43d3508239f",
+          "message_source": null,
+          "turn_exchange_id": "3d12b319-11df-492e-94af-342c59800a24",
+          "working_turn_id": "3d12b319-11df-492e-94af-342c59800a24",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "c541238d-0574-4b10-992e-94938e46f299",
+      "children": [
+        "3e840871-cb2c-4d33-8bd0-12284985aca8"
+      ]
+    },
+    "3e840871-cb2c-4d33-8bd0-12284985aca8": {
+      "id": "3e840871-cb2c-4d33-8bd0-12284985aca8",
+      "message": {
+        "id": "3e840871-cb2c-4d33-8bd0-12284985aca8",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781290830.650019,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yes. In fact, that's the entire reason this architecture is valuable.\n\nRight now, most people do:\n\n**Work History → Resume**\n\nwhich forces every new resume to re-answer all the same questions:\n\n- Who am I professionally?\n- What am I good at?\n- What experiences matter?\n- What should be emphasized?\n- What should be omitted?\n\nEvery resume becomes a fresh interpretation exercise.\n\nYour architecture separates those questions into authoritative layers:\n\n```\nMEL\n↓\nCPIL\n↓\nCCA\n↓\nResume\n```\n\nWhere:\n\n### MEL\n\nAnswers:\n\n> What happened?\n\nAuthoritative facts.\n\n### CPIL\n\nAnswers:\n\n> What recurring professional patterns explain the history?\n\nAuthoritative identity interpretation.\n\n### CCA\n\nAnswers:\n\n> What capabilities are repeatedly demonstrated?\n\nAuthoritative capability architecture.\n\n### Resume\n\nAnswers:\n\n> Which facts, identity elements, and capabilities are most relevant to this specific opportunity?\n\nDerivative artifact.\n\n---\n\nSo once MEL, CPIL, and CCA are complete, a future resume chat becomes much simpler.\n\nYou could start a new chat with:\n\n```\nInputs:\n\nMEL\nCPIL\nCCA\n\nTarget Posting:\n[paste posting]\n\nMission:\n\nGenerate a tailored resume.\n\nRules:\n\nDo not modify MEL.\nDo not modify CPIL.\nDo not modify CCA.\n\nResume must be traceable to source artifacts.\nResume may prioritize and reorganize information.\nResume may not invent facts, capabilities, or experience.\n```\n\nThen the model's job is no longer:\n\n> Figure out who Blaine is.\n\nThat work is already done.\n\nIts job becomes:\n\n> Given authoritative facts, identity, and capabilities, create the best representation for this opportunity.\n\n---\n\nThe really important consequence is this:\n\nIf you discover a mistake later, you fix it **once**.\n\nExample:\n\n```\nMEL corrected\n↓\nCPIL updated if necessary\n↓\nCCA updated if necessary\n↓\nEvery future resume improves automatically\n```\n\nInstead of fixing the same issue in twenty different resumes.\n\n---\n\nThere is also a second-order benefit.\n\nRight now, when you ask a model for a resume, it tends to drift toward:\n\n- marketing language\n- hiring optimization\n- keyword stuffing\n- capability inflation\n- invented narratives\n\nBecause it has no authoritative source structure.\n\nWith MEL + CPIL + CCA already established, the resume generation step becomes constrained.\n\nThe model isn't deciding who you are.\n\nIt's selecting from already-governed artifacts.\n\nThat is a much smaller and safer problem.\n\nSo yes—the intended end state is:\n\n**New Chat + MEL + CPIL + CCA + Job Posting = Tailored Resume**\n\nwithout having to reconstruct your professional history, professional identity, or capability architecture every single time."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "91ae1347-1e80-476f-afc2-e43d3508239f",
+          "message_type": "next",
+          "turn_exchange_id": "3d12b319-11df-492e-94af-342c59800a24",
+          "working_turn_id": "3d12b319-11df-492e-94af-342c59800a24",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "c87a12d7-f86a-4586-859b-f773094d592b",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "e0041129-037c-436e-888c-2762fdc2029d",
+      "children": [
+        "b443017f-7c23-4707-9ae3-a5b821c6a8d2"
+      ]
+    },
+    "b443017f-7c23-4707-9ae3-a5b821c6a8d2": {
+      "id": "b443017f-7c23-4707-9ae3-a5b821c6a8d2",
+      "message": {
+        "id": "b443017f-7c23-4707-9ae3-a5b821c6a8d2",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781293861.341,
+        "update_time": 1781293872.400201,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "I'm ready for the RGF hand-off"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "388edef5-2af7-4c2a-87e7-2a4b3f19b923",
+          "message_source": null,
+          "turn_exchange_id": "a109220c-c383-4278-8ef1-b0bb567ae03d",
+          "working_turn_id": "a109220c-c383-4278-8ef1-b0bb567ae03d",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "3e840871-cb2c-4d33-8bd0-12284985aca8",
+      "children": [
+        "964ec391-1eab-4876-848a-7cb978b7d0d2"
+      ]
+    },
+    "964ec391-1eab-4876-848a-7cb978b7d0d2": {
+      "id": "964ec391-1eab-4876-848a-7cb978b7d0d2",
+      "message": {
+        "id": "964ec391-1eab-4876-848a-7cb978b7d0d2",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781293861.957524,
+        "update_time": 1781293922.086497,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ":::writing{variant=\"document\" id=\"62418\"}\nRESUME GENERATION FRAMEWORK (RGF)\nCONTINUATION HAND-OFF\n\nPROJECT NAME:\nProfessional Artifact Architecture\n\nSUBSYSTEM NAME:\nResume Generation Framework (RGF)\n\nCHAT TYPE:\nFIRST CHAT IN SUBSYSTEM\n\nPHASE:\nDESIGN\n\nPROJECT CHARTER:\nEstablish a layered professional artifact architecture in which each artifact has a single responsibility and serves as an authoritative input for subsequent artifacts.\n\nMISSION STATEMENT:\nDefine how resumes are generated from authoritative professional artifacts while preserving evidence traceability, identity consistency, and capability integrity.\n\nGOVERNANCE STATUS:\nIN PROGRESS\n\nIMMUTABLE DECISIONS:\n\n- MEL is the authoritative factual employment record.\n- CPIL is the authoritative professional identity interpretation.\n- CCA is the authoritative capability architecture.\n- RGF is derived from MEL, CPIL, and CCA.\n- RGF does not replace MEL.\n- RGF does not replace CPIL.\n- RGF does not replace CCA.\n- Resume generation must remain traceable to authoritative artifacts.\n- Multiple resumes may be generated from the same authoritative sources.\n- Resume variants must not modify authoritative source artifacts.\n- Generated resumes are derivative artifacts.\n- Generated resumes never become authoritative sources.\n\nEXPLICITLY FORBIDDEN CHANGES:\n\n- Modifying MEL facts during resume generation.\n- Modifying CPIL conclusions during resume generation.\n- Modifying CCA capabilities during resume generation.\n- Inventing employment history.\n- Inventing capabilities.\n- Inventing achievements.\n- Inventing responsibilities.\n- Inventing education.\n- Inventing certifications.\n- Creating unsupported claims.\n- Altering evidence to improve hiring outcomes.\n- Treating generated resumes as authoritative artifacts.\n\nAUTHORITY BOUNDARIES — MAY:\n\n- Define resume generation methodology.\n- Define source-to-resume mapping rules.\n- Define tailoring methodology.\n- Define resume validation requirements.\n- Define resume variant structures.\n- Define prioritization rules.\n- Define presentation rules.\n- Generate resumes from authoritative artifacts.\n\nAUTHORITY BOUNDARIES — MAY NOT:\n\n- Alter MEL.\n- Alter CPIL.\n- Alter CCA.\n- Invent evidence.\n- Invent qualifications.\n- Invent accomplishments.\n- Override authoritative artifacts.\n- Convert generated resumes into authoritative artifacts.\n\nCURRENT AUTHORITATIVE STATE:\n\nThe Master Employment Library (MEL) is the authoritative factual employment record.\n\nThe Canonical Professional Identity Layer (CPIL) is the authoritative professional identity interpretation.\n\nThe Canonical Capability Architecture (CCA) is the authoritative capability architecture.\n\nThe Resume Generation Framework (RGF) has not yet been designed.\n\nCURRENT DESCRIPTIVE CONTEXT:\n\nThe professional artifact architecture intentionally separates:\n\n1. Facts (MEL)\n2. Identity (CPIL)\n3. Capabilities (CCA)\n4. Resume Generation (RGF)\n\nThis separation prevents hiring optimization from contaminating factual records, identity interpretation, and capability architecture.\n\nThe purpose of RGF is not to determine who the professional is.\n\nThe purpose of RGF is to determine how authoritative artifacts are transformed into resume artifacts.\n\nOPEN AMBIGUITIES:\n\n- Resume variant taxonomy.\n- Resume tailoring methodology.\n- Capability prioritization methodology.\n- Resume validation methodology.\n- Resume assembly workflow.\n- Target-posting integration methodology.\n\nDRIFT RISKS:\n\n- Resume outputs becoming de facto source artifacts.\n- Hiring optimization overriding evidence.\n- Capability inflation.\n- Identity distortion.\n- Unsupported claims.\n- Tailoring becoming fabrication.\n- Resume-specific language influencing authoritative artifacts.\n\nNEXT VALID ACTION:\n\nDefine the Resume Generation Framework.\n\nRequired outputs:\n\n1. Resume Generation Principles\n2. Artifact Input Requirements\n3. Source-to-Resume Mapping Rules\n4. Resume Assembly Methodology\n5. Resume Tailoring Methodology\n6. Resume Validation Requirements\n7. Resume Variant Framework\n8. Resume Governance Rules\n\nREPOSITORY PATH, IF APPLICABLE:\nNOT APPLICABLE\n\nREPOSITORY SNAPSHOT, IF APPLICABLE:\nNOT APPLICABLE\n\nFULL-FILE POLICY:\nNOT APPLICABLE\n\nHAND-OFF TYPE:\nCONTINUATION\n\nADDITIONAL RGF RULES\n\nAUTHORITATIVE INPUTS:\n\n- Master Employment Library (MEL)\n- Canonical Professional Identity Layer (CPIL)\n- Canonical Capability Architecture (CCA)\n\nPRIMARY QUESTION:\n\nHow should resumes be generated from authoritative professional artifacts?\n\nNOT:\n\nWhat facts should be changed?\n\nNOT:\n\nWhat capabilities should be added?\n\nNOT:\n\nWhat narrative sounds most impressive?\n\nNOT:\n\nWhat would maximize hiring outcomes regardless of evidence?\n\nTRACEABILITY RULE:\n\nEvery resume statement must be traceable to one or more authoritative artifacts.\n\nSOURCE HIERARCHY:\n\n1. MEL\n2. CPIL\n3. CCA\n4. Generated Resume\n\nResume artifacts may derive from authoritative artifacts.\n\nAuthoritative artifacts may never derive from resume artifacts.\n\nPRESERVATION RULE:\n\nResume generation may:\n\n- Reorganize information.\n- Prioritize information.\n- Summarize information.\n- Omit non-relevant information.\n\nResume generation may not:\n\n- Alter information.\n- Invent information.\n- Contradict authoritative artifacts.\n\nEVIDENCE RULE:\n\nIf evidence does not exist:\n\nRecord UNKNOWN.\n\nDo not infer.\n\nDo not speculate.\n\nDo not fabricate.\n\nCONTINUATION HAND-OFF COMPLETE — AWAITING NEXT CHAT\n:::\n\nThis hand-off is ready to be pasted into the new RGF chat as the starting governance artifact."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "388edef5-2af7-4c2a-87e7-2a4b3f19b923",
+          "message_type": "next",
+          "turn_exchange_id": "a109220c-c383-4278-8ef1-b0bb567ae03d",
+          "working_turn_id": "a109220c-c383-4278-8ef1-b0bb567ae03d",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "867e98a0-648d-44f8-95a5-1ce22b3d38e4",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "b443017f-7c23-4707-9ae3-a5b821c6a8d2",
+      "children": [
+        "1b2b38de-dee4-49ba-89aa-0da147c44f6f"
+      ]
+    },
+    "1b2b38de-dee4-49ba-89aa-0da147c44f6f": {
+      "id": "1b2b38de-dee4-49ba-89aa-0da147c44f6f",
+      "message": {
+        "id": "1b2b38de-dee4-49ba-89aa-0da147c44f6f",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781293897.884,
+        "update_time": 1781293903.739828,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "what is the best way to do this, give the hand-off first, then provide the other 3?"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "d0b65374-6dfb-4c0b-b091-dffeac29be9b",
+          "message_source": null,
+          "turn_exchange_id": "8dfeba86-0f5b-44fe-89c3-f5bf192272f4",
+          "working_turn_id": "8dfeba86-0f5b-44fe-89c3-f5bf192272f4",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "964ec391-1eab-4876-848a-7cb978b7d0d2",
+      "children": [
+        "2267cd69-f03c-4987-b980-668104624904"
+      ]
+    },
+    "2267cd69-f03c-4987-b980-668104624904": {
+      "id": "2267cd69-f03c-4987-b980-668104624904",
+      "message": {
+        "id": "2267cd69-f03c-4987-b980-668104624904",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781293898.544564,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Yes. For the architecture you've built, I would do it in this order:\n\n### 1. Paste the RGF Hand-Off First\n\nThe hand-off establishes:\n\n- Mission\n- Scope\n- Authority boundaries\n- Inputs\n- Forbidden actions\n- Current state\n- Next valid action\n\nThis tells the new chat **what it is allowed to do** before it sees any source material.\n\nThink of it as loading the governance layer first.\n\n---\n\n### 2. Paste MEL Second\n\nThis establishes:\n\n> What happened?\n\nThe factual record.\n\nThe RGF chat should know the facts before it sees identity or capabilities.\n\n---\n\n### 3. Paste CPIL Third\n\nThis establishes:\n\n> What recurring patterns explain the history?\n\nNow the chat understands the professional identity interpretation that was derived from MEL.\n\n---\n\n### 4. Paste CCA Fourth\n\nThis establishes:\n\n> What capabilities are repeatedly demonstrated?\n\nNow the chat understands the capability architecture.\n\n---\n\n### 5. Give the First Design Instruction\n\nSomething simple like:\n\n```text\nThe attached artifacts are authoritative.\n\nDo not modify MEL.\nDo not modify CPIL.\nDo not modify CCA.\n\nYour task is to design the Resume Generation Framework (RGF).\n\nFollow the governance rules contained within the hand-off.\n\nStart with the first required output only.\n\nDo not advance beyond one design step at a time.\n```\n\n---\n\nThe reason I would not reverse the order is that if you paste MEL/CPIL/CCA first, the model starts forming opinions before it knows the governance boundaries.\n\nYour architecture is specifically designed to prevent that.\n\nSo the ideal load order is:\n\n```text\n1. RGF Hand-Off\n2. MEL\n3. CPIL\n4. CCA\n5. Instruction\n```\n\nThat mirrors the authority hierarchy you've been building:\n\n```text\nGovernance\n    ↓\nFacts\n    ↓\nIdentity\n    ↓\nCapabilities\n    ↓\nResume Framework\n```\n\nThat is the cleanest way to initialize the RGF chat and minimize drift."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [],
+          "content_references": [],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "code_blocks": {
+            "0": {
+              "id": "ukqz67",
+              "edited": false,
+              "previewable": false,
+              "preview_language": null
+            },
+            "1": {
+              "id": "m3dlle",
+              "edited": false,
+              "previewable": false,
+              "preview_language": null
+            },
+            "2": {
+              "id": "sa6915",
+              "edited": false,
+              "previewable": false,
+              "preview_language": null
+            }
+          },
+          "search_result_groups": [],
+          "request_id": "d0b65374-6dfb-4c0b-b091-dffeac29be9b",
+          "message_type": "next",
+          "turn_exchange_id": "8dfeba86-0f5b-44fe-89c3-f5bf192272f4",
+          "working_turn_id": "8dfeba86-0f5b-44fe-89c3-f5bf192272f4",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "1b2b38de-dee4-49ba-89aa-0da147c44f6f",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "1b2b38de-dee4-49ba-89aa-0da147c44f6f",
+      "children": []
+    }
+  },
+  "current_node": "2267cd69-f03c-4987-b980-668104624904",
+  "context_truncation_continuation": null
+}

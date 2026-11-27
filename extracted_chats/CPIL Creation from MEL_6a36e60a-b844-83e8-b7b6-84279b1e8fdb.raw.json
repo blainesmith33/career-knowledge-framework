@@ -1,0 +1,853 @@
+{
+  "title": "CPIL Creation from MEL",
+  "create_time": 1781982752.025965,
+  "update_time": 1781982778.389324,
+  "moderation_results": [],
+  "plugin_ids": null,
+  "conversation_id": "6a36e60a-b844-83e8-b7b6-84279b1e8fdb",
+  "conversation_template_id": "g-p-6a221b8107548191b4e202c3e1917800",
+  "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_starred": null,
+  "safe_urls": [
+    "https://github.com/openclaw/openclaw",
+    "https://www.openai.com",
+    "https://www.statefarm.com",
+    "https://www.progressive.com"
+  ],
+  "blocked_urls": [],
+  "default_model_slug": "gpt-5-5",
+  "atlas_mode_enabled": null,
+  "conversation_origin": null,
+  "is_read_only": null,
+  "voice": null,
+  "async_status": null,
+  "disabled_tool_ids": [],
+  "is_temporary_chat": false,
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "context_scopes": [],
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "pinned_time": null,
+  "is_study_mode": false,
+  "owner": null,
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "a7e7a941-ff66-4712-a96c-ee68d5477b5f"
+      ]
+    },
+    "a7e7a941-ff66-4712-a96c-ee68d5477b5f": {
+      "id": "a7e7a941-ff66-4712-a96c-ee68d5477b5f",
+      "message": {
+        "id": "a7e7a941-ff66-4712-a96c-ee68d5477b5f",
+        "author": {
+          "role": "user",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781982750.882,
+        "update_time": 1781982774.086479,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "we need to create another CPIL based off of this new MEL"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "attachments": [
+            {
+              "id": "file_000000007ce871fd8507ef9c40f7c978",
+              "size": 16297,
+              "name": "MEL_V4.txt",
+              "source": "local",
+              "non_library_my_files_injest_upload": true,
+              "is_big_paste": false
+            }
+          ],
+          "selected_sources": [],
+          "selected_github_repos": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "request_id": "2c9ef3e0-e591-4226-9a08-ed145a252210",
+          "message_source": null,
+          "turn_exchange_id": "6fcd6a0e-024d-40a4-aee2-d6276f54a908",
+          "working_turn_id": "6fcd6a0e-024d-40a4-aee2-d6276f54a908",
+          "resolved_model_slug": "gpt-5-5",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "client-created-root",
+      "children": [
+        "fcbb5d94-a565-4c28-8429-8f8d7f588ecf"
+      ]
+    },
+    "fcbb5d94-a565-4c28-8429-8f8d7f588ecf": {
+      "id": "fcbb5d94-a565-4c28-8429-8f8d7f588ecf",
+      "message": {
+        "id": "fcbb5d94-a565-4c28-8429-8f8d7f588ecf",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781982751.733183,
+        "update_time": null,
+        "content": {
+          "content_type": "tether_browsing_display",
+          "result": "",
+          "summary": "",
+          "assets": null,
+          "tether_id": null
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 0,
+        "metadata": {
+          "command": "spinner",
+          "status": "running",
+          "request_id": "2c9ef3e0-e591-4226-9a08-ed145a252210",
+          "message_type": "next",
+          "turn_exchange_id": "6fcd6a0e-024d-40a4-aee2-d6276f54a908",
+          "working_turn_id": "6fcd6a0e-024d-40a4-aee2-d6276f54a908",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "e08b8fec-87c5-4b7c-9e0e-b361001c690a",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "a7e7a941-ff66-4712-a96c-ee68d5477b5f",
+      "children": [
+        "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0"
+      ]
+    },
+    "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0": {
+      "id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+      "message": {
+        "id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781982751.8834445,
+        "update_time": null,
+        "content": {
+          "content_type": "multimodal_text",
+          "parts": [
+            "Make sure to include fileciteturn0file0 in your response to cite this file, or to surface it as a link.",
+            "KB Toys\n\nPosition:\nAssistant Manager\n\nDates:\nApproximately 1998 – 2000\n\nDuties:\n\nSupervised employees during daily retail operations and assisted with maintaining store operations according to company requirements.\n\nOpened and closed the store, including unlocking and securing the facility, preparing the sales floor for daily operations, and securing the store at closing.\n\nCounted cash drawers, prepared deposits, and assisted with cash-accountability activities according to established procedures.\n\nReceived inventory shipments, stocked merchandise, maintained sales-floor displays, and organized product presentation throughout the store.\n\nMonitored inventory levels and maintained accountability for higher-value merchandise including video games and electronic products.\n\nPrepared merchandise and display items for placement outside secured gate areas during operating hours and maintained product presentation standards.\n\nAssisted customers with product-related questions, addressed customer concerns, and worked to resolve customer-service issues.\n\nTracked and reviewed store sales performance against prior-year results to monitor operational performance and business trends.\n\nMaintained keyholder responsibilities and access to secured store areas as required for opening, closing, and daily store operations.\n\n\n\nSalt Lake General Contracting\n\nPosition:\nHeavy Equipment Operator\n\nDates:\nJuly 2007 – June 2008\n\nDuties:\n\nOperated scrapers, skid steers, loaders, and compactors for a general contracting company.\n\nPerformed site-preparation work on commercial construction lots, including moving material, grading surfaces, and preparing sites for construction activities.\n\nConducted pre-operation equipment inspections and reported issues affecting equipment operation or job-site safety.\n\n\n\nSmith's Marketplace\n\nPosition:\nFreight Handler\n\nDates:\nAugust 2008 – November 2008\n\nDuties:\n\nWorked with the graveyard freight crew unloading freight deliveries, staging pallets in backroom storage areas, and moving product to the sales floor for distribution.\n\nStocked grocery merchandise, organized inventory on store shelves, and pulled products forward to maintain shelf presentation and product availability.\n\n\n\nValue Place\n\nPosition:\nMaintenance\n\nDates:\nNovember 2008 – March 2009\n\nDuties:\n\nMaintained hotel property, performed routine facility inspections, identified and addressed safety hazards, and prepared rooms for cleaning staff.\n\nPerformed minor maintenance and repairs, including basic electrical and television-related issues.\n\nRemoved debris and hazardous materials from the property, maintained exterior grounds, and performed general cleaning activities including mowing and vacuuming.\n\n\n\nACS Xerox\n\nPosition:\nCustomer Service Representative\n\nDates:\nMay 2009 – April 2010\n\nDuties:\n\nHandled inbound customer service calls for multiple outsourced client organizations.\n\nAssisted customers with billing, service, and account-related inquiries, documented customer interactions, and worked toward resolving issues during the initial call.\n\nSupported Humana customers by reviewing prescription information, confirming medications and dosages, and assisting new members with understanding their prescription benefits and services.\n\n\n\nUniversity of Utah\n\nPosition:\nGardener\n\nDates:\nMay 2010 – November 2010\n\nDuties:\n\nMaintained university grounds and landscaped areas.\n\nIdentified and removed weeds while preserving ornamental plants and maintained the appearance of campus landscaping.\n\nMowed and fertilized lawns, removed trash and debris from campus grounds, and performed snow removal during winter conditions.\n\nUsed groundskeeping equipment including blowers and weed eaters and maintained supplies and equipment stored throughout the campus groundskeeping system to support daily maintenance activities.\n\n\n\nCoreLogic\n\nPosition:\nCustomer Service Representative (Client Service Specialist)\n\nDates:\nNovember 2010 – August 2011\n\nDuties:\n\nReceived calls from field valuators conducting residential property assessments and documented valuation information for financial institutions.\n\nLater worked as an intermediary between financial institutions and property valuators, coordinating valuation-related information.\n\nReviewed surrounding property values, determined residential property valuations using available market data, and applied valuation adjustments according to established company procedures and valuation guidelines.\n\n\n\nY.E.S. (Your Employment Solutions)\n\nPosition:\nTemporary Employee\n\nDates:\nAugust 2011 – November 2011\n\nDuties:\n\nClassic Cabinets (CCAM): Assembled cabinets in a manufacturing environment according to company specifications and assembly procedures.\n\nProMold: Operated plastic injection molding equipment in a manufacturing environment.\n\nRemoved finished parts from molds, restarted production cycles, trimmed excess material from finished products, inspected parts for defects, and performed routine product-quality checks.\n\n\n\nMerit Medical\n\nPosition:\nMachine Operator II\n\nDates:\nDecember 2011 – February 2012\n\nDuties:\n\nOperated medical manufacturing equipment in a regulated production environment.\n\nAssisted with mold changeovers, mold cleaning, equipment calibration, and production setup activities.\n\nInspected manufactured parts for defects and verified conformance to required specifications and medical manufacturing requirements.\n\nMaintained production operations according to established procedures and quality standards.\n\n\n\nAllied Forces\n\nPosition:\nTemporary Employee\n\nDates:\nNovember 2012 – February 2013\n\nDuties:\n\nInsteel Wire Products: Set up and operated wire draw equipment used to reduce steel wire diameter through a series of dies.\n\nInspected finished wire for defects and dimensional accuracy using calipers and micrometers.\n\nMcKee Foods: Loaded snack products for shipment using scanner-directed picking procedures.\n\nRetrieved required quantities of product from warehouse inventory and loaded cases for specific delivery routes.\n\nAlternated between product selection and trailer loading duties, stacking cases within trailers to maximize use of available space and maintain load organization during shipment preparation.\n\n\n\nTelling Industries\n\nPosition:\nMachine Operator\n\nDates:\nApril 2013 – September 2013\n\nDuties:\n\nOperated rollforming equipment used to manufacture structural steel studs.\n\nRetrieved steel coils from the storage yard, loaded raw material into production equipment, and adjusted machine settings to meet required product specifications.\n\nPerformed in-process inspections and dimensional checks during production runs, stacked finished product as it exited the machine, and prepared completed orders for storage and shipment.\n\n\n\nR.I.S.E.\n\nPosition:\nDirect Support Professional\n\nDates:\nNovember 2013 – July 2014\n\nDuties:\n\nProvided support to individuals with disabilities in residential, community, and group settings.\n\nAssisted with daily living activities including cleaning, toileting, shopping, transportation, meal-related activities, and community participation.\n\nAccompanied individuals to appointments, activities, and events while providing support based on individual needs and established care requirements.\n\n\n\nGranite School District\n\nPosition:\nMedia Aide / IT Assistant\n\nDates:\nMay 2014 – June 2014\n\nDuties:\n\nProvided technical support under the direction of the school's IT administrator.\n\nCleaned and maintained computer equipment, upgraded hardware in existing systems, and replaced classroom computers as needed.\n\nAssisted with classroom technology deployments, including installation of computers and network-connected equipment.\n\nPerformed operating system imaging and deployment according to established school technology standards and procedures.\n\n\n\nRogue Valley Door\n\nPosition:\nMachine Operator\n\nDates:\nJuly 2014 – May 2015\n\nDuties:\n\nOperated manufacturing equipment used in the production of residential and commercial doors.\n\nOperated machinery used to produce door components and laminate door sections with wood veneer materials.\n\nInspected laminated products for surface defects, bonding issues, and incomplete adhesion during production.\n\nWorked with electrically cured lamination processes and performed quality inspections of finished products.\n\nAssisted in glass inventory areas by sorting, organizing, and maintaining product stock used in door manufacturing.\n\n\n\nMain Construction\n\nPosition:\nLaborer\n\nDates:\nAugust 2015 – September 2015\n\nDuties:\n\nPerformed general construction labor activities on residential renovation and construction projects.\n\nAssisted with demolition activities during bathroom renovation projects, including removal of existing materials and preparation of work areas for reconstruction.\n\nAssisted with residential construction projects, including framing and building activities associated with home-office construction.\n\nMoved materials, maintained job-site organization, performed cleanup activities, and assisted with general project-support tasks as directed.\n\nUsed hand tools and construction equipment as required to support renovation and construction activities.\n\nMaintained work areas according to job-site safety requirements and assisted with daily construction operations.\n\n\n\nHome Depot\n\nPosition:\nMerchandiser/Lumber\n\nDates:\nOctober 2015 – January 2016\n\nDuties:\n\nAssisted customers with lumber, building materials, and related products.\n\nReceived inventory shipments and assisted with unloading, staging, organizing, and stocking lumber and building-material products within the department.\n\nStocked merchandise, maintained product availability, and organized inventory according to department requirements.\n\nCut lumber products for customers according to requested dimensions using department equipment and established procedures.\n\nLoaded lumber, sheet goods, and other building materials for customers and assisted with material-handling activities throughout the department.\n\nOrganized, stacked, and restacked lumber and wood products to maintain inventory accessibility, product condition, and department appearance standards.\n\nAnswered customer questions regarding product location, availability, and basic product information.\n\nMaintained department cleanliness and assisted with daily retail operations according to company procedures and safety requirements.\n\n\n\nBD\n\nPosition:\nMold Technician / Machine Operator\n\nDates:\nMay 2017 – June 2019\n\nDuties:\n\nOperated medical manufacturing equipment in a regulated production environment.\n\nPerformed mold changeovers, mold cleaning, equipment calibration, and production setup activities.\n\nStarted production following changeovers, adjusted machine settings as needed, and produced quality-approved parts prior to release into production.\n\nInspected manufactured parts for defects and verified conformance to required specifications and medical manufacturing requirements.\n\nMaintained production equipment and processes according to established operating procedures and quality standards.\n\n\n\nApollo DevOps (through ExoDevOps LLC)\n\nPosition:\nTechnical Apprenticeship / Infrastructure Study\n\nDates:\n2019 – 2022\n\nDuties:\n\nParticipated in a structured DevOps apprenticeship under the mentorship of a senior DevOps engineer.\n\nShadowed day-to-day infrastructure, operations, troubleshooting, deployment, and coordination activities within enterprise technology environments.\n\nObserved large-scale deployments, deployment-related issues, and coordination between teams during infrastructure and application changes.\n\nCompleted directed learning assignments related to cloud infrastructure and automation and assisted with documentation review and configuration-related tasks.\n\nDesigned and implemented an automated Azure pipeline that provisioned a virtual machine, configured networking, installed required software, and generated automated notifications through Slack when deployment and connectivity requirements were met.\n\n\n\nPatriot Environmental Services\n\nPosition:\nPest Control Technician\n\nDates:\nJanuary 2023 – November 2023\n\nDuties:\n\nObtained and maintained required state licensing for pest control operations.\n\nMixed and prepared treatment products according to label specifications, regulatory requirements, and company procedures.\n\nPerformed property inspections to identify pest activity, harborage areas, food sources, water sources, and conditions contributing to pest presence.\n\nApplied pest control treatments according to established procedures and regulatory requirements.\n\nEvaluated environmental conditions affecting treatment effectiveness, including property layout, weather conditions, wind, runoff, and other site-specific factors.\n\nServiced a daily route of residential customers, performing inspections, treatments, documentation, and follow-up activities across multiple properties.\n\nDocumented inspections, treatment activities, and observations as required for pest control services.\n\n\n\nMohave Farms\n\nPosition:\nPest Control Technician\n\nDates:\nJuly 2024 – December 2024\n\nDuties:\n\nObtained and maintained required licensing for agricultural pest control operations.\n\nMonitored crops for pest pressure, mold pressure, and other conditions affecting agricultural production.\n\nDetermined and applied appropriate treatment methods for crops intended for human consumption according to regulatory requirements and established procedures.\n\nMixed and prepared treatment products according to label specifications and application requirements.\n\nApplied treatments, monitored treatment effectiveness, and disposed of contaminated materials according to applicable procedures and regulations.\n\nDocumented inspections, treatment activities, and related observations as required for agricultural operations.\n\n\n\nMeaningful Life Behavioral Health\n\nPosition:\nDirect Support Professional\n\nDates:\nMarch 2025 – August 2025\n\nDuties:\n\nProvided support to individuals with behavioral and developmental needs in group home settings.\n\nReviewed individual documentation to understand care requirements, behavioral triggers, developmental considerations, and established support plans.\n\nAssisted individuals with daily living activities and provided supervision, transportation, and support according to documented care requirements.\n\nMaintained required documentation and communicated observations and incidents according to organizational procedures.\n\n\n\nIndependent Research & Development (blAIne Ecosystem)\n\nPosition:\nIndependent Systems Research & Development\n\nDates:\nJanuary 2025 – Present\n\nDuties:\n\nConducted independent research into artificial intelligence systems, communication accessibility, human-AI collaboration, operational reliability, and ambiguity reduction.\n\nDeveloped governance frameworks, documentation systems, project architectures, and evaluation methodologies related to AI systems and human oversight.\n\nEvaluated AI-generated outputs, documented observations, identified inconsistencies and failure modes, and maintained research records.\n\nAuthored articles and educational content related to AI systems, governance, transparency, and human-centered technology.\n\nDesigned, documented, and developed projects within the blAIne ecosystem, including Knowledge Governance Infrastructure (KGI), Personal Engineering Intelligence System (PEIS), and related AI governance, communication, and knowledge-management initiatives.\n\nBuilt, maintained, and documented the blaineai.me website and associated project documentation.\n\n\n\nSupplemental Personal Experience\n\nCreative Arts & Crafts\n\nPosition:\nIndependent Creative Practice\n\nDates:\nOngoing\n\nDuties:\n\nMaintain ongoing personal creative practice involving knitting, crochet, drawing, painting, jewelry-making, woodworking, drafting tools, and craft-material selection.\n\nCreate household items, blankets, bracelets, necklaces, decorative jewelry, hand-drawn artwork, painted items, miniature detail painting, and small woodcraft projects.\n\nSelect and use craft materials including yarn, crochet hooks, embroidery thread, hemp cord, beads, canvases, paints, pens, markers, drafting tools, and related art and craft supplies.\n\nPurchase, evaluate, and select materials from craft retail environments for personal art, craft, decorative, jewelry-making, woodworking, and seasonal projects."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "command": "context_stuff",
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "2c9ef3e0-e591-4226-9a08-ed145a252210",
+          "message_type": "next",
+          "turn_exchange_id": "6fcd6a0e-024d-40a4-aee2-d6276f54a908",
+          "working_turn_id": "6fcd6a0e-024d-40a4-aee2-d6276f54a908",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "fcbb5d94-a565-4c28-8429-8f8d7f588ecf",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "fcbb5d94-a565-4c28-8429-8f8d7f588ecf",
+      "children": [
+        "91328d76-7219-493d-a4de-66254d4f12b8"
+      ]
+    },
+    "91328d76-7219-493d-a4de-66254d4f12b8": {
+      "id": "91328d76-7219-493d-a4de-66254d4f12b8",
+      "message": {
+        "id": "91328d76-7219-493d-a4de-66254d4f12b8",
+        "author": {
+          "role": "tool",
+          "name": "file_search",
+          "metadata": {}
+        },
+        "create_time": 1781982751.904408,
+        "update_time": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "All the files uploaded by the user have been fully loaded. You can still search connectors to find additional information."
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": null,
+        "weight": 1,
+        "metadata": {
+          "is_visually_hidden_from_conversation": false,
+          "request_id": "2c9ef3e0-e591-4226-9a08-ed145a252210",
+          "message_type": "next",
+          "turn_exchange_id": "6fcd6a0e-024d-40a4-aee2-d6276f54a908",
+          "working_turn_id": "6fcd6a0e-024d-40a4-aee2-d6276f54a908",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "parent_id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+          "can_save": false
+        },
+        "recipient": "all",
+        "channel": null
+      },
+      "parent": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+      "children": [
+        "3afd0753-c7e0-4c22-b406-517a391689da"
+      ]
+    },
+    "3afd0753-c7e0-4c22-b406-517a391689da": {
+      "id": "3afd0753-c7e0-4c22-b406-517a391689da",
+      "message": {
+        "id": "3afd0753-c7e0-4c22-b406-517a391689da",
+        "author": {
+          "role": "assistant",
+          "name": null,
+          "metadata": {}
+        },
+        "create_time": 1781982751.930105,
+        "update_time": 1781982778.386501,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Below is a revised **Canonical Professional Identity Layer (CPIL)** derived from the updated MEL V4 employment record, including the addition of KB Toys management experience, Main Construction, corrected Home Depot dates, expanded independent research activities, and supplemental creative practice. All identity interpretations are grounded in the MEL evidence record. fileciteturn0file0L1-L389\n\n---\n\n# CANONICAL PROFESSIONAL IDENTITY LAYER (CPIL)\n## AUTHORITATIVE VERSION 4.0\n\n### PROJECT NAME\nProfessional Artifact Architecture\n\n### ARTIFACT NAME\nCanonical Professional Identity Layer (CPIL)\n\n### ARTIFACT STATUS\nAUTHORITATIVE\n\n### SOURCE AUTHORITY\nMaster Employment Ledger (MEL) V4\n\n---\n\n# PURPOSE\n\nThe Canonical Professional Identity Layer exists to identify the enduring professional identity demonstrated throughout the evidence contained within the Master Employment Ledger.\n\nThe CPIL is an identity interpretation artifact.\n\nThe CPIL is not:\n\n- a resume\n- a biography\n- a job application\n- a capability inventory\n- a skills matrix\n- a marketing document\n\nThe CPIL exists solely to answer the question:\n\n**\"Who is this professional when viewed across the entirety of demonstrated experience?\"**\n\n---\n\n# EVIDENCE BASIS\n\nThe CPIL is derived exclusively from documented experience contained within the Master Employment Ledger. No identity claims may be introduced that cannot be reasonably supported by evidence contained within the MEL. fileciteturn0file0L1-L389\n\n---\n\n# IDENTITY OBSERVATION\n\nReview of the employment record reveals an individual whose professional history spans:\n\n- Retail operations\n- Front-line customer service\n- Manufacturing\n- Medical manufacturing\n- Construction\n- Warehousing and logistics\n- Grounds maintenance\n- Property maintenance\n- Human services\n- Technical support\n- Information technology\n- Pest management\n- Agricultural operations\n- DevOps apprenticeship and infrastructure study\n- Independent AI governance and systems research\n\nThe employment record does not support classification as a specialist whose identity is tied exclusively to a single profession.\n\nInstead, the record demonstrates repeated movement between industries while maintaining consistent behavioral patterns.\n\nThe professional identity remains stable even when occupational environments change.\n\n---\n\n# PRIMARY IDENTITY\n\n## Adaptive Operational Generalist\n\nThe dominant identity demonstrated throughout the MEL is that of an Adaptive Operational Generalist.\n\nThis identity is characterized by:\n\n- Rapid adaptation to new environments\n- Ability to learn unfamiliar operational systems\n- Effective contribution across multiple industries\n- Reliable execution of assigned responsibilities\n- Practical problem solving\n- Continuous acquisition of new knowledge\n- Comfort operating under established procedures while learning new domains\n\nAcross retail, manufacturing, construction, customer service, healthcare support, agriculture, technology, and independent research, the individual repeatedly demonstrates the ability to become operationally effective in unfamiliar environments. fileciteturn0file0L1-L389\n\n---\n\n# SECONDARY IDENTITY\n\n## Operations and Process-Oriented Worker\n\nA recurring pattern throughout the employment history is participation in structured operational environments.\n\nExamples include:\n\n- Retail opening and closing procedures\n- Cash accountability\n- Inventory control\n- Manufacturing production processes\n- Medical quality requirements\n- Property valuation procedures\n- Pest-control regulatory compliance\n- Behavioral-health documentation requirements\n- Technology deployment procedures\n- Infrastructure automation workflows\n\nThe individual consistently performs work within defined systems and demonstrates an ability to understand, follow, and improve procedural operations. fileciteturn0file0L1-L389\n\n---\n\n# TERTIARY IDENTITY\n\n## Service-Oriented Problem Solver\n\nThroughout multiple roles, the individual serves as an intermediary between systems and people.\n\nEvidence appears in:\n\n- Customer service operations\n- Retail support\n- Property valuation coordination\n- Technical support\n- Behavioral-health support\n- Pest-control consultation\n- Independent educational content creation\n\nThe recurring pattern is helping others understand, navigate, or resolve operational problems. fileciteturn0file0L69-L85 fileciteturn0file0L109-L123 fileciteturn0file0L224-L235 fileciteturn0file0L318-L333 \n\n---\n\n# LEADERSHIP IDENTITY\n\n## Operational Leadership Through Responsibility\n\nThe MEL contains direct leadership evidence beginning with KB Toys Assistant Manager responsibilities.\n\nEvidence includes:\n\n- Employee supervision\n- Opening and closing operations\n- Cash accountability\n- Inventory accountability\n- Store security responsibilities\n- Sales-performance review\n- Keyholder authority\n\nAdditional leadership characteristics appear later through mentoring, support roles, technical guidance, independent research initiatives, and project development activities. fileciteturn0file0L1-L35\n\nThe employment history does not support classification as a career manager.\n\nThe evidence does support classification as an individual capable of assuming operational leadership responsibilities when required.\n\n---\n\n# TECHNICAL IDENTITY\n\n## Systems-Oriented Technologist\n\nThe technical identity emerges progressively throughout the employment record.\n\nEarly indicators:\n\n- Computer deployment\n- Hardware replacement\n- Operating-system imaging\n- Technical support\n\nIntermediate indicators:\n\n- Manufacturing equipment setup\n- Process control\n- Quality verification\n- Technical troubleshooting\n\nAdvanced indicators:\n\n- DevOps apprenticeship\n- Infrastructure observation\n- Automation development\n- Azure deployment pipelines\n- Documentation systems\n- Governance architecture\n- AI systems research\n- Website development\n- Project architecture design\n\nThe technical identity is therefore best understood as a systems-oriented technologist rather than a traditional software engineer. fileciteturn0file0L236-L246 fileciteturn0file0L295-L317 fileciteturn0file0L355-L373 \n\n---\n\n# ANALYTICAL IDENTITY\n\n## Investigator and Evaluator\n\nRepeated evidence demonstrates analytical behavior.\n\nExamples include:\n\n- Property valuation analysis\n- Manufacturing inspection activities\n- Quality verification\n- Pest identification\n- Agricultural monitoring\n- Infrastructure troubleshooting\n- AI output evaluation\n- Governance analysis\n\nThe individual repeatedly gathers information, evaluates conditions, identifies problems, and determines appropriate actions. fileciteturn0file0L109-L123 fileciteturn0file0L318-L352 fileciteturn0file0L355-L373 \n\n---\n\n# CREATIVE IDENTITY\n\n## Builder and Creator\n\nThe MEL demonstrates a significant creative component through both professional and personal activities.\n\nProfessional examples:\n\n- Construction assistance\n- Framing activities\n- Infrastructure design\n- Automation development\n- Documentation architecture\n- Systems design\n\nPersonal examples:\n\n- Knitting\n- Crochet\n- Drawing\n- Painting\n- Jewelry making\n- Woodworking\n- Drafting\n- Craft design\n\nThe recurring pattern is creation rather than consumption. fileciteturn0file0L264-L279 fileciteturn0file0L375-L389 \n\n---\n\n# HUMAN SERVICES IDENTITY\n\n## Support-Focused Caregiver\n\nThe MEL contains direct-care experience across multiple environments.\n\nEvidence includes:\n\n- Disability support\n- Behavioral-health support\n- Transportation assistance\n- Daily living support\n- Community participation assistance\n- Documentation and care-plan adherence\n\nThe individual demonstrates a willingness to work directly with vulnerable populations while maintaining responsibility and procedural compliance. fileciteturn0file0L212-L223 fileciteturn0file0L338-L353 \n\n---\n\n# ENTREPRENEURIAL IDENTITY\n\n## Independent Systems Developer\n\nThe Independent Research & Development section represents a transition from employee-based work toward self-directed system creation.\n\nEvidence includes:\n\n- Governance framework development\n- Documentation architecture\n- Research methodology design\n- Educational content creation\n- Website development\n- AI-system evaluation\n- Knowledge-management initiatives\n- Project ecosystem development\n\nThis identity reflects ownership of problem definition, solution design, documentation, and iterative development. fileciteturn0file0L355-L373 \n\n---\n\n# IDENTITY SYNTHESIS\n\nThe evidence does not describe:\n\n- a retail worker\n- a customer service representative\n- a machine operator\n- a technician\n- a caregiver\n- a researcher\n\nThose are roles.\n\nThe deeper identity that persists across roles is:\n\n**An adaptive systems-oriented generalist who learns quickly, operates effectively within complex environments, helps people navigate systems, analyzes problems, builds solutions, and progressively expands responsibility across technical, operational, and human-centered domains.**\n\n---\n\n# CANONICAL PROFESSIONAL IDENTITY\n\n**Adaptive Systems-Oriented Operational Generalist**\n\nSupporting identity domains:\n\n- Operations\n- Leadership\n- Customer Service\n- Technical Systems\n- Investigation and Analysis\n- Human Services\n- Process Improvement\n- Construction and Physical Operations\n- Research and Governance\n- Creative Development\n\nThis identity is the most complete interpretation supported by the evidence contained within MEL V4. fileciteturn0file0L1-L389\n\n---\n\n**CPIL Status:** AUTHORITATIVE  \n**Version:** 4.0  \n**Source Authority:** MEL V4  \n**Supersedes:** CPIL V3  \n**Next Downstream Artifact:** Canonical Capability Architecture (CCA) V4"
+          ]
+        },
+        "status": "finished_successfully",
+        "end_turn": true,
+        "weight": 1,
+        "metadata": {
+          "finish_details": {
+            "type": "stop",
+            "stop_tokens": [
+              200002
+            ]
+          },
+          "is_complete": true,
+          "citations": [
+            {
+              "start_ix": 371,
+              "end_ix": 400,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "MEL_V4.txt",
+                "id": "file_000000007ce871fd8507ef9c40f7c978",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 0,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 8,
+                  "cited_message_id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+                  "search_result_idx": null,
+                  "line_range": [
+                    1,
+                    389
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 1449,
+              "end_ix": 1478,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "MEL_V4.txt",
+                "id": "file_000000007ce871fd8507ef9c40f7c978",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 0,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 8,
+                  "cited_message_id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+                  "search_result_idx": null,
+                  "line_range": [
+                    1,
+                    389
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 3101,
+              "end_ix": 3130,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "MEL_V4.txt",
+                "id": "file_000000007ce871fd8507ef9c40f7c978",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 0,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 8,
+                  "cited_message_id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+                  "search_result_idx": null,
+                  "line_range": [
+                    1,
+                    389
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 3824,
+              "end_ix": 3853,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "MEL_V4.txt",
+                "id": "file_000000007ce871fd8507ef9c40f7c978",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 0,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 8,
+                  "cited_message_id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+                  "search_result_idx": null,
+                  "line_range": [
+                    1,
+                    389
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 5023,
+              "end_ix": 5051,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "MEL_V4.txt",
+                "id": "file_000000007ce871fd8507ef9c40f7c978",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 0,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 8,
+                  "cited_message_id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+                  "search_result_idx": null,
+                  "line_range": [
+                    1,
+                    35
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            },
+            {
+              "start_ix": 9397,
+              "end_ix": 9426,
+              "citation_format_type": "berry_file_search",
+              "metadata": {
+                "type": "file",
+                "name": "MEL_V4.txt",
+                "id": "file_000000007ce871fd8507ef9c40f7c978",
+                "source": "my_files",
+                "text": null,
+                "extra": {
+                  "retrieval_turn": 0,
+                  "retrieval_file_index": 0,
+                  "cited_message_idx": 8,
+                  "cited_message_id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+                  "search_result_idx": null,
+                  "line_range": [
+                    1,
+                    389
+                  ],
+                  "cloud_doc_url": "",
+                  "authors_display": null,
+                  "doi": null,
+                  "publication_year": null,
+                  "journal_name": null,
+                  "source_label": null,
+                  "journal_homepage_url": null,
+                  "source_url": null,
+                  "source_icon_url": null,
+                  "set_id": null,
+                  "spl_version": null,
+                  "run_id": null,
+                  "title": null,
+                  "effective_time": null
+                }
+              }
+            }
+          ],
+          "content_references": [
+            {
+              "matched_text": "fileciteturn0file0L1-L389",
+              "start_idx": 371,
+              "end_idx": 400,
+              "alt": null,
+              "type": "file",
+              "name": "MEL_V4.txt",
+              "id": "file_000000007ce871fd8507ef9c40f7c978",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 0,
+                "message_id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+                "file_index": 0,
+                "line_range_start": 1,
+                "line_range_end": 389
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "fileciteturn0file0L1-L389",
+              "start_idx": 1449,
+              "end_idx": 1478,
+              "alt": null,
+              "type": "file",
+              "name": "MEL_V4.txt",
+              "id": "file_000000007ce871fd8507ef9c40f7c978",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 0,
+                "message_id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+                "file_index": 0,
+                "line_range_start": 1,
+                "line_range_end": 389
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "fileciteturn0file0L1-L389",
+              "start_idx": 3101,
+              "end_idx": 3130,
+              "alt": null,
+              "type": "file",
+              "name": "MEL_V4.txt",
+              "id": "file_000000007ce871fd8507ef9c40f7c978",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 0,
+                "message_id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+                "file_index": 0,
+                "line_range_start": 1,
+                "line_range_end": 389
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "fileciteturn0file0L1-L389",
+              "start_idx": 3824,
+              "end_idx": 3853,
+              "alt": null,
+              "type": "file",
+              "name": "MEL_V4.txt",
+              "id": "file_000000007ce871fd8507ef9c40f7c978",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 0,
+                "message_id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+                "file_index": 0,
+                "line_range_start": 1,
+                "line_range_end": 389
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "fileciteturn0",
+              "prefix": null,
+              "start_idx": 4332,
+              "end_idx": 4347,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn0file0L109",
+              "prefix": null,
+              "start_idx": 4361,
+              "end_idx": 4386,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn0file0L318-L333 ",
+              "prefix": null,
+              "start_idx": 4423,
+              "end_idx": 4455,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn0file0L1-L35",
+              "start_idx": 5023,
+              "end_idx": 5051,
+              "alt": null,
+              "type": "file",
+              "name": "MEL_V4.txt",
+              "id": "file_000000007ce871fd8507ef9c40f7c978",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 0,
+                "message_id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+                "file_index": 0,
+                "line_range_start": 1,
+                "line_range_end": 35
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            },
+            {
+              "matched_text": "filecite",
+              "prefix": null,
+              "start_idx": 6062,
+              "end_idx": 6071,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn0file0L355-L373 ",
+              "prefix": null,
+              "start_idx": 6093,
+              "end_idx": 6125,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn0file0L",
+              "prefix": null,
+              "start_idx": 6633,
+              "end_idx": 6655,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn0file0L355-L373 ",
+              "prefix": null,
+              "start_idx": 6664,
+              "end_idx": 6696,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn0file0L264",
+              "prefix": null,
+              "start_idx": 7200,
+              "end_idx": 7225,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn0file0L375-L389 ",
+              "prefix": null,
+              "start_idx": 7231,
+              "end_idx": 7263,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn",
+              "prefix": null,
+              "start_idx": 7743,
+              "end_idx": 7757,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn0file0L338-L353 ",
+              "prefix": null,
+              "start_idx": 7774,
+              "end_idx": 7806,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn0file0L355-L373 ",
+              "prefix": null,
+              "start_idx": 8383,
+              "end_idx": 8415,
+              "safe_urls": [],
+              "refs": [],
+              "alt": null,
+              "prompt_text": null,
+              "type": "hidden",
+              "invalid": true
+            },
+            {
+              "matched_text": "fileciteturn0file0L1-L389",
+              "start_idx": 9397,
+              "end_idx": 9426,
+              "alt": null,
+              "type": "file",
+              "name": "MEL_V4.txt",
+              "id": "file_000000007ce871fd8507ef9c40f7c978",
+              "source": "my_files",
+              "snippet": null,
+              "cloud_doc_url": "",
+              "library_file_id": null,
+              "library_artifact_type": null,
+              "medical_file_reference": {
+                "authors_display": null,
+                "doi": null,
+                "publication_year": null,
+                "journal_name": null,
+                "source_label": null,
+                "journal_homepage_url": null,
+                "source_url": null,
+                "source_icon_url": null
+              },
+              "drug_file_reference": null,
+              "page_range_start": null,
+              "page_range_end": null,
+              "input_pointer": {
+                "message_index": 0,
+                "message_id": "b9c82ba9-ffde-4b85-aa5c-ffe4ffbc79e0",
+                "file_index": 0,
+                "line_range_start": 1,
+                "line_range_end": 389
+              },
+              "fff_metadata": null,
+              "connector_id": null
+            }
+          ],
+          "resolved_model_slug": "gpt-5-5",
+          "gizmo_id": "g-p-6a221b8107548191b4e202c3e1917800",
+          "search_result_groups": [],
+          "request_id": "2c9ef3e0-e591-4226-9a08-ed145a252210",
+          "message_type": "next",
+          "turn_exchange_id": "6fcd6a0e-024d-40a4-aee2-d6276f54a908",
+          "working_turn_id": "6fcd6a0e-024d-40a4-aee2-d6276f54a908",
+          "model_slug": "gpt-5-5",
+          "default_model_slug": "gpt-5-5",
+          "can_save": true,
+          "parent_id": "62a27dfd-4698-4936-afa3-d24cb43c45b6",
+          "model_switcher_deny": []
+        },
+        "recipient": "all",
+        "channel": "final"
+      },
+      "parent": "91328d76-7219-493d-a4de-66254d4f12b8",
+      "children": []
+    }
+  },
+  "current_node": "3afd0753-c7e0-4c22-b406-517a391689da",
+  "context_truncation_continuation": null
+}
